@@ -6,26 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "openai/gpt-oss-120b"
-name = "GPT OSS 120B"
-context = 131072
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-05"
-
-[models.cost]
-input = 0.05
-output = 0.25
-cache_read = 0.05
-
-[[models]]
 id = "openai/gpt-oss-20b"
 name = "GPT OSS 20B"
 context = 131072
@@ -717,3 +697,28 @@ release_date = "2026-04-02"
 input = 0.325
 output = 1.95
 cache_write = 0.40625
+
+[[models]]
+id = "qwen/qwen3.7-flash"
+name = "Qwen3.7 Flash"
+context = 1000000
+input_limit = 991808
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-07-15"
+
+[models.budget]
+min = 0
+
+[models.cost]
+input = 0.03
+output = 0.13
+cache_read = 0.006
+cache_write = 0.038

@@ -62,22 +62,6 @@ output = 0.18
 cache_read = 0.012
 
 [[models]]
-id = "inclusionai/ling-3.0-tiny"
-name = "Ling 3.0 Tiny"
-context = 262144
-output = 250000
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-08-07"
-
-[models.cost]
-input = 0.015
-output = 0.045
-cache_read = 0.003
-
-[[models]]
 id = "inclusionai/ling-3.1-flash"
 name = "Ling 3.1 Flash"
 context = 1048576
@@ -769,3 +753,16 @@ release_date = "2026-04-28"
 [models.cost]
 input = 1.5
 output = 7.5
+
+[[models]]
+id = "mistralai/mistral-nemo"
+name = "Mistral Nemo"
+context = 131072
+output = 16384
+input = ["text"]
+produces = ["text"]
+release_date = "2024-07-18"
+
+[models.cost]
+input = 0.029
+output = 0.03

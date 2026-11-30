@@ -6,31 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen3.7-flash"
-name = "Qwen3.7 Flash"
-context = 1000000
-input_limit = 991808
-output = 65536
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-07-15"
-
-[models.budget]
-min = 0
-
-[models.cost]
-input = 0.03
-output = 0.13
-cache_read = 0.006
-cache_write = 0.038
-
-[[models]]
 id = "qwen/qwen3.7-max"
 name = "Qwen3.7 Max"
 context = 1000000
@@ -896,3 +871,24 @@ release_date = "2026-09-21"
 input = 2.0
 output = 6.0
 cache_read = 0.5
+
+[[models]]
+id = "xiaomi/mimo-v2.6-flash"
+name = "MiMo-V2.6-Flash"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-22"
+
+[models.cost]
+input = 0.14
+output = 0.28
+cache_read = 0.0028
