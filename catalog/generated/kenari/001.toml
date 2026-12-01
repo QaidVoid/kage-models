@@ -399,8 +399,8 @@ thinks = true
 [[models]]
 id = "step-5-preview"
 name = "Step 5 Preview"
-context = 1000000
-output = 64000
+context = 262144
+output = 32768
 input = [
     "text",
     "image",

@@ -63,26 +63,6 @@ output = 1.2
 cache_read = 0.007
 
 [[models]]
-id = "glm-5-2"
-name = "GLM-5.2"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-    "max",
-]
-release_date = "2026-06-13"
-
-[models.cost]
-input = 1.4
-output = 4.4
-cache_read = 0.14
-
-[[models]]
 id = "magistral-medium-latest"
 name = "Magistral Medium (latest)"
 context = 262144
@@ -404,26 +384,6 @@ release_date = "2025-07-15"
 [models.cost]
 input = 0.1
 output = 0.3
-
-[[models]]
-id = "zai-glm-5-2"
-name = "GLM-5.2"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-    "max",
-]
-release_date = "2026-06-13"
-
-[models.cost]
-input = 1.4
-output = 4.4
-cache_read = 0.14
 
 [[models]]
 id = "zai-glm-5-3"

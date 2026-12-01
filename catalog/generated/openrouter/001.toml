@@ -6,20 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "deepseek/deepseek-r1-0528"
-name = "DeepSeek R1 0528"
-context = 163840
-output = 32768
-input = ["text"]
-produces = ["text"]
-thinks = true
-release_date = "2025-05-28"
-
-[models.cost]
-input = 0.5
-output = 2.18
-
-[[models]]
 id = "deepseek/deepseek-v3.1-terminus"
 name = "DeepSeek V3.1 Terminus"
 context = 163840
@@ -148,15 +134,15 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.888188
-output = 1.5069
+input = 0.84683
+output = 1.5369
 cache_read = 0.2
 
 [[models]]
 id = "deepseek/deepseek-v4-pro-0813"
 name = "DeepSeek V4 Pro 0813"
 context = 1048576
-output = 393216
+output = 384000
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -169,9 +155,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.0999
-output = 5.0
-cache_read = 0.0999
+input = 0.111
+output = 4.3
+cache_read = 0.097
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
@@ -201,7 +187,7 @@ cache_read = 0.018
 id = "deepseek/deepseek-v4.1-flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
 context = 1048576
-output = 393216
+output = 384000
 input = [
     "text",
     "image",
@@ -217,9 +203,9 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.003
+input = 0.02
+output = 0.2
+cache_read = 0.001
 
 [[models]]
 id = "elorian/glimpse"
@@ -234,7 +220,7 @@ input = [
 produces = ["text"]
 thinks = true
 toggle = true
-release_date = "2026-10-17"
+release_date = "2026-10-16"
 
 [models.cost]
 input = 0.6
@@ -266,29 +252,6 @@ output = 15.0
 cache_read = 0.3
 
 [[models]]
-id = "google/gemini-2.5-flash"
-name = "Gemini 2.5 Flash"
-context = 1048576
-output = 65535
-input = [
-    "text",
-    "image",
-    "pdf",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-06-17"
-
-[models.cost]
-input = 0.3
-output = 2.5
-cache_read = 0.03
-cache_write = 0.083333
-
-[[models]]
 id = "google/gemini-2.5-flash-lite"
 name = "Gemini 2.5 Flash-Lite"
 context = 1048576
@@ -310,32 +273,6 @@ input = 0.1
 output = 0.4
 cache_read = 0.01
 cache_write = 0.083333
-
-[[models]]
-id = "google/gemini-2.5-pro"
-name = "Gemini 2.5 Pro"
-context = 1048576
-output = 65536
-input = [
-    "text",
-    "image",
-    "pdf",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-release_date = "2025-06-17"
-
-[models.budget]
-min = 128
-max = 32768
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.125
-cache_write = 0.375
 
 [[models]]
 id = "google/gemini-2.5-pro-preview"
@@ -688,10 +625,10 @@ efforts = [
 release_date = "2026-10-13"
 
 [models.cost]
-input = 2.0
-output = 10.0
-cache_read = 0.1
-cache_write = 0.1875
+input = 4.0
+output = 20.0
+cache_read = 0.2
+cache_write = 0.375
 
 [[models]]
 id = "google/gemini-4-carbon"
@@ -715,10 +652,10 @@ efforts = [
 release_date = "2026-11-10"
 
 [models.cost]
-input = 2.0
-output = 10.0
-cache_read = 0.1
-cache_write = 0.1875
+input = 4.0
+output = 20.0
+cache_read = 0.2
+cache_write = 0.375
 
 [[models]]
 id = "google/gemini-4-hydrogen"
@@ -821,7 +758,7 @@ output = 0.15
 id = "google/gemma-3-27b-it"
 name = "Gemma 3 27B IT"
 context = 131072
-output = 16384
+output = 131072
 input = [
     "text",
     "image",
@@ -831,7 +768,8 @@ release_date = "2025-03-12"
 
 [models.cost]
 input = 0.08
-output = 0.16
+output = 0.45
+cache_read = 0.04
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it"
@@ -909,3 +847,75 @@ release_date = "2026-04-02"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "ibm-granite/granite-4.2-8b"
+name = "Granite 4.2 8B"
+context = 131072
+output = 117964
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+]
+release_date = "2026-08-25"
+
+[models.cost]
+input = 0.06
+output = 0.15
+cache_read = 0.015
+
+[[models]]
+id = "inclusionai/ling-3.0-flash"
+name = "Ling 3.0 Flash"
+context = 262144
+output = 32768
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-07-23"
+
+[models.cost]
+input = 0.021
+output = 0.063
+cache_read = 0.0042
+
+[[models]]
+id = "inclusionai/ling-3.0-flash-vl"
+name = "Ling 3.0 Flash VL"
+context = 131072
+output = 32768
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-10"
+
+[models.cost]
+input = 0.06
+output = 0.18
+cache_read = 0.012
+
+[[models]]
+id = "inclusionai/ling-3.1-flash"
+name = "Ling 3.1 Flash"
+context = 1048576
+output = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-29"
+
+[models.cost]
+input = 0.075
+output = 0.225
+cache_read = 0.015

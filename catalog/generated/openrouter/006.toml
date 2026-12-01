@@ -6,213 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen3.7-max"
-name = "Qwen3.7 Max"
-context = 1000000
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-05-21"
-
-[models.cost]
-input = 1.475
-output = 4.425
-cache_read = 0.295
-cache_write = 1.84375
-
-[[models]]
-id = "qwen/qwen3.7-plus"
-name = "Qwen3.7 Plus"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-06-02"
-
-[models.cost]
-input = 0.32
-output = 1.28
-cache_read = 0.064
-cache_write = 0.4
-
-[[models]]
-id = "qwen/qwen3.8-2.4t-a95b"
-name = "Qwen3.8 2.4T A95B"
-context = 1000000
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-08-12"
-
-[models.cost]
-input = 2.0
-output = 6.0
-cache_read = 0.25
-
-[[models]]
-id = "qwen/qwen3.8-27b"
-name = "Qwen3.8 27B"
-context = 1024000
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-08-14"
-
-[models.cost]
-input = 0.06
-output = 1.96
-cache_read = 0.059
-
-[[models]]
-id = "qwen/qwen3.8-flash"
-name = "Qwen3.8 Flash"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-08-26"
-
-[models.budget]
-min = 0
-
-[models.cost]
-input = 0.15
-output = 0.47
-cache_read = 0.016
-
-[[models]]
-id = "qwen/qwen3.8-max-0902"
-name = "Qwen3.8 Max 0902"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-09-02"
-
-[models.cost]
-input = 2.0
-output = 6.0
-cache_read = 0.25
-
-[[models]]
-id = "qwen/qwen3.8-max-prime"
-name = "Qwen 3.8 Max Prime"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-09-23"
-
-[models.cost]
-input = 4.0
-output = 12.0
-cache_read = 0.5
-
-[[models]]
-id = "qwen/qwen3.8-omni-flash"
-name = "Qwen3.8 Omni Flash"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-17"
-
-[models.budget]
-min = 0
-
-[models.cost]
-input = 0.15
-output = 0.47
-cache_read = 0.016
-
-[[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125
-
-[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose 27B"
 context = 262144
@@ -268,9 +61,9 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.3
+input = 0.25
 output = 1.0
-cache_read = 0.04
+cache_read = 0.05
 
 [[models]]
 id = "rekaai/reka-edge"
@@ -413,6 +206,19 @@ output = 4.0
 cache_read = 0.15
 
 [[models]]
+id = "scaledown/toolcall:free"
+name = "Toolcall (free)"
+context = 1000000
+output = 900000
+input = ["text"]
+produces = ["text"]
+release_date = "2026-12-01"
+
+[models.cost]
+input = 0.0
+output = 0.0
+
+[[models]]
 id = "stepfun/step-3.7-flash"
 name = "Step 3.7 Flash"
 context = 256000
@@ -438,11 +244,37 @@ output = 1.15
 cache_read = 0.04
 
 [[models]]
-id = "stepfun/step-5-preview"
-name = "Step 5 Preview"
+id = "stepfun/step-5"
+name = "Step 5"
 context = 1000000
 input_limit = 1000000
 output = 64000
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-01"
+
+[models.cost]
+input = 1.0
+output = 2.7
+cache_read = 0.1
+
+[[models]]
+id = "stepfun/step-5-preview"
+name = "Step 5 Preview"
+context = 262144
+output = 32768
 input = [
     "text",
     "image",
@@ -523,9 +355,9 @@ toggle = true
 release_date = "2026-11-16"
 
 [models.cost]
-input = 0.035
-output = 0.1405
-cache_read = 0.0015
+input = 0.07
+output = 0.281
+cache_read = 0.003
 
 [[models]]
 id = "tencent/hy4-preview"
@@ -607,7 +439,7 @@ cache_read = 0.012
 id = "thinkingmachines/inkling-2-small"
 name = "Inkling 2 Small"
 context = 1048576
-output = 131072
+output = 262144
 input = [
     "text",
     "image",
@@ -892,3 +724,153 @@ release_date = "2026-09-22"
 input = 0.14
 output = 0.28
 cache_read = 0.0028
+
+[[models]]
+id = "xiaomi/mimo-v2.6-flash-mopd"
+name = "MiMo-V2.6-Flash-MOPD"
+context = 1048576
+output = 32768
+input = [
+    "text",
+    "image",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-27"
+
+[models.cost]
+input = 0.5
+output = 1.0
+cache_read = 0.05
+
+[[models]]
+id = "xiaomi/mimo-v2.6-pro"
+name = "MiMo-V2.6-Pro"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-22"
+
+[models.cost]
+input = 0.435
+output = 0.87
+cache_read = 0.0036
+
+[[models]]
+id = "xiaomi/mimo-v2.6-pro-ultraspeed"
+name = "MiMo-V2.6-Pro-UltraSpeed"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-22"
+
+[models.cost]
+input = 4.35
+output = 8.7
+cache_read = 0.036
+
+[[models]]
+id = "z-ai/glm-4.5"
+name = "GLM-4.5"
+context = 131072
+output = 98304
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-07-28"
+
+[models.cost]
+input = 0.6
+output = 2.2
+cache_read = 0.11
+
+[[models]]
+id = "z-ai/glm-4.5-air"
+name = "GLM-4.5-Air"
+context = 131072
+output = 98304
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-07-28"
+
+[models.cost]
+input = 0.2
+output = 1.1
+cache_read = 0.03
+
+[[models]]
+id = "z-ai/glm-4.5v"
+name = "GLM-4.5V"
+context = 65536
+output = 16384
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-08-11"
+
+[models.cost]
+input = 0.6
+output = 1.8
+cache_read = 0.11
+
+[[models]]
+id = "z-ai/glm-4.6"
+name = "GLM-4.6"
+context = 202752
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-09-30"
+
+[models.cost]
+input = 0.5
+output = 2.0
+cache_read = 0.1
+
+[[models]]
+id = "z-ai/glm-4.6v"
+name = "GLM-4.6V"
+context = 131072
+output = 32768
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-12-08"
+
+[models.cost]
+input = 0.3
+output = 0.9
+cache_read = 0.05

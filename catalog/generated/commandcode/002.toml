@@ -106,8 +106,8 @@ input = ["text"]
 produces = ["text"]
 
 [[models]]
-id = "stepfun/Step-5-Preview"
-name = "Step 5 Preview"
+id = "stepfun/Step-5"
+name = "Step 5"
 context = 1000000
 input = ["text"]
 produces = ["text"]
@@ -116,6 +116,8 @@ efforts = [
     "low",
     "medium",
     "high",
+    "xhigh",
+    "max",
 ]
 
 [[models]]

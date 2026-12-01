@@ -179,7 +179,7 @@ cache_read = 0.015
 id = "accounts/fireworks/models/inkling-2-small"
 name = "Inkling 2 Small"
 context = 1048576
-output = 131072
+output = 262144
 input = [
     "text",
     "image",

@@ -6,156 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "xiaomi/mimo-v2.6-flash-mopd"
-name = "MiMo-V2.6-Flash-MOPD"
-context = 1048576
-output = 32768
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-27"
-
-[models.cost]
-input = 0.5
-output = 1.0
-cache_read = 0.05
-
-[[models]]
-id = "xiaomi/mimo-v2.6-pro"
-name = "MiMo-V2.6-Pro"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-22"
-
-[models.cost]
-input = 0.435
-output = 0.87
-cache_read = 0.0036
-
-[[models]]
-id = "xiaomi/mimo-v2.6-pro-ultraspeed"
-name = "MiMo-V2.6-Pro-UltraSpeed"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-22"
-
-[models.cost]
-input = 4.35
-output = 8.7
-cache_read = 0.036
-
-[[models]]
-id = "z-ai/glm-4.5"
-name = "GLM-4.5"
-context = 131072
-output = 98304
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-07-28"
-
-[models.cost]
-input = 0.6
-output = 2.2
-cache_read = 0.11
-
-[[models]]
-id = "z-ai/glm-4.5-air"
-name = "GLM-4.5-Air"
-context = 131072
-output = 98304
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-07-28"
-
-[models.cost]
-input = 0.2
-output = 1.1
-cache_read = 0.03
-
-[[models]]
-id = "z-ai/glm-4.5v"
-name = "GLM-4.5V"
-context = 65536
-output = 16384
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-08-11"
-
-[models.cost]
-input = 0.6
-output = 1.8
-cache_read = 0.11
-
-[[models]]
-id = "z-ai/glm-4.6"
-name = "GLM-4.6"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-09-30"
-
-[models.cost]
-input = 0.5
-output = 2.0
-cache_read = 0.1
-
-[[models]]
-id = "z-ai/glm-4.6v"
-name = "GLM-4.6V"
-context = 131072
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-12-08"
-
-[models.cost]
-input = 0.3
-output = 0.9
-cache_read = 0.05
-
-[[models]]
 id = "z-ai/glm-4.7"
 name = "GLM-4.7"
 context = 204800
@@ -257,7 +107,7 @@ interleaved = "reasoning_content"
 
 [models.cost]
 input = 0.007
-output = 6.8
+output = 5.8
 cache_read = 0.006
 
 [[models]]
@@ -505,7 +355,7 @@ cache_write = 2.5
 id = "~deepseek/deepseek-flash-latest"
 name = "DeepSeek Flash Latest"
 context = 1048576
-output = 943718
+output = 384000
 input = [
     "text",
     "image",
@@ -521,9 +371,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.036
-output = 0.5
-cache_read = 0.01
+input = 0.02
+output = 0.2
+cache_read = 0.001
 
 [[models]]
 id = "~deepseek/deepseek-pro-latest"
@@ -543,14 +393,14 @@ release_date = "2026-09-14"
 
 [models.cost]
 input = 0.0999
-output = 5.0
+output = 4.4
 cache_read = 0.0999
 
 [[models]]
 id = "~deepseek/deepseek-v4-flash-latest"
 name = "DeepSeek V4 Flash Latest"
 context = 1048576
-output = 943718
+output = 131072
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -563,9 +413,36 @@ efforts = [
 release_date = "2026-08-01"
 
 [models.cost]
-input = 0.0456
-output = 0.27
-cache_read = 0.035
+input = 0.04532
+output = 0.13596
+cache_read = 0.001442
+
+[[models]]
+id = "~google/gemini-carbon-latest"
+name = "Gemini Carbon Latest"
+context = 1048576
+output = 943718
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]
+release_date = "2026-11-30"
+
+[models.cost]
+input = 4.0
+output = 20.0
+cache_read = 0.2
+cache_write = 0.375
 
 [[models]]
 id = "~google/gemini-flash-latest"
@@ -596,6 +473,62 @@ cache_read = 0.075
 cache_write = 0.083333
 
 [[models]]
+id = "~google/gemini-hydrogen-latest"
+name = "Gemini Hydrogen Latest"
+context = 1048576
+output = 943718
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-30"
+
+[models.cost]
+input = 1.5
+output = 7.5
+cache_read = 0.075
+cache_write = 0.083333
+
+[[models]]
+id = "~google/gemini-neon-latest"
+name = "Gemini Neon Latest"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-30"
+
+[models.cost]
+input = 3.0
+output = 15.0
+cache_read = 0.15
+cache_write = 0.083333
+
+[[models]]
 id = "~google/gemini-pro-latest"
 name = "Gemini Pro Latest"
 context = 1048576
@@ -617,10 +550,10 @@ efforts = [
 release_date = "2026-04-27"
 
 [models.cost]
-input = 2.0
-output = 10.0
-cache_read = 0.1
-cache_write = 0.1875
+input = 4.0
+output = 20.0
+cache_read = 0.2
+cache_write = 0.375
 
 [[models]]
 id = "~moonshotai/kimi-latest"
@@ -646,6 +579,31 @@ release_date = "2026-04-27"
 input = 0.1453
 output = 12.2894
 cache_read = 0.14
+
+[[models]]
+id = "~moonshotai/kimi-pro-latest"
+name = "Kimi Pro Latest"
+context = 1048576
+output = 943718
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-30"
+
+[models.cost]
+input = 0.2403
+output = 8.1523
+cache_read = 0.2
 
 [[models]]
 id = "~openai/gpt-astra-latest"

@@ -46,9 +46,9 @@ efforts = [
 release_date = "2025-08-05"
 
 [models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.075
+input = 0.33
+output = 0.71
+cache_read = 0.17
 
 [[models]]
 id = "openai/gpt-oss-20b"
@@ -66,9 +66,9 @@ efforts = [
 release_date = "2025-08-05"
 
 [models.cost]
-input = 0.075
-output = 0.3
-cache_read = 0.0375
+input = 0.17
+output = 0.36
+cache_read = 0.09
 
 [[models]]
 id = "openai/gpt-oss-safeguard-20b"
@@ -86,28 +86,9 @@ efforts = [
 release_date = "2025-10-29"
 
 [models.cost]
-input = 0.075
-output = 0.3
-cache_read = 0.0375
-
-[[models]]
-id = "qwen/qwen3.6-27b"
-name = "Qwen3.6 27B"
-context = 131072
-output = 16384
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = ["none"]
-release_date = "2026-04-22"
-
-[models.cost]
-input = 0.6
-output = 3.0
-cache_read = 0.3
+input = 0.17
+output = 0.36
+cache_read = 0.09
 
 [[models]]
 id = "qwen/qwen3.8-27b"
