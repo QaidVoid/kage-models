@@ -8,7 +8,7 @@ api = "https://api.z.ai/api/coding/paas/v4"
 [[models]]
 id = "glm-4.7"
 name = "GLM-4.7"
-context = 204800
+context = 202752
 output = 131072
 input = ["text"]
 produces = ["text"]
@@ -26,7 +26,7 @@ cache_write = 0.0
 [[models]]
 id = "glm-5-turbo"
 name = "GLM-5-Turbo"
-context = 200000
+context = 202752
 output = 131072
 input = ["text"]
 produces = ["text"]

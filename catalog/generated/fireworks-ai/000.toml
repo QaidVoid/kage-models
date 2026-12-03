@@ -508,3 +508,28 @@ interleaved = "reasoning_content"
 input = 0.15
 output = 0.6
 cache_read = 0.003
+
+[[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot"
+name = "DeepSeek V4.1 Flash 1017 Spot"
+context = 1000000
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-10-17"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.15
+output = 0.6
+cache_read = 0.003

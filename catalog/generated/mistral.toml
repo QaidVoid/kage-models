@@ -428,3 +428,23 @@ release_date = "2026-08-26"
 input = 0.15
 output = 0.5
 cache_read = 0.03
+
+[[models]]
+id = "zai-glm-5-4"
+name = "GLM-5.4"
+context = 1048576
+output = 128000
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-23"
+
+[models.cost]
+input = 1.4
+output = 4.4
+cache_read = 0.14

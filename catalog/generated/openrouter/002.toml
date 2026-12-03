@@ -6,6 +6,22 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "inclusionai/ling-3.1-flash"
+name = "Ling 3.1 Flash"
+context = 1048576
+output = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-29"
+
+[models.cost]
+input = 0.075
+output = 0.225
+cache_read = 0.015
+
+[[models]]
 id = "inclusionai/ling-3.2-air"
 name = "Ling 3.2 Air"
 context = 262144
@@ -23,25 +39,6 @@ release_date = "2026-11-25"
 input = 0.5
 output = 1.0
 cache_read = 0.05
-
-[[models]]
-id = "inclusionai/ling-3.2-flash"
-name = "Ling 3.2 Flash"
-context = 1048576
-output = 262144
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-11-05"
-
-[models.cost]
-input = 0.3
-output = 0.9
-cache_read = 0.06
 
 [[models]]
 id = "inclusionai/lingsante-3.1-air-vl"
@@ -224,13 +221,12 @@ release_date = "2026-11-09"
 input = 0.1
 output = 0.5
 cache_read = 0.004
-cache_write = 0.125
 
 [[models]]
 id = "meta/muse-glimmer-30b"
 name = "Muse Glimmer 30B"
 context = 131072
-output = 16384
+output = 131072
 input = [
     "text",
     "image",
@@ -246,9 +242,9 @@ efforts = [
 release_date = "2026-08-10"
 
 [models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.04
+input = 0.25
+output = 1.1
+cache_read = 0.03
 
 [[models]]
 id = "meta/muse-spark-1.1"
@@ -515,9 +511,9 @@ efforts = [
 release_date = "2026-10-19"
 
 [models.cost]
-input = 0.075
-output = 0.3
-cache_read = 0.0075
+input = 0.11
+output = 0.44
+cache_read = 0.011
 
 [[models]]
 id = "mistralai/codestral-2508"

@@ -855,9 +855,9 @@ efforts = [
 release_date = "2025-08-05"
 
 [models.cost]
-input = 0.05
-output = 0.25
-cache_read = 0.05
+input = 0.03
+output = 0.187
+cache_read = 0.03
 
 [[models]]
 id = "openai/gpt-oss-20b"
@@ -1003,13 +1003,15 @@ output = 0.5
 cache_read = 0.03
 
 [[models]]
-id = "particle-ai/particle-1:free"
-name = "Particle-1 (free)"
-context = 1048576
-output = 943718
+id = "perceptron/perceptron-mk1.5"
+name = "Perceptron Mk1.5"
+context = 36864
+output = 8192
 input = [
     "text",
     "image",
+    "audio",
+    "video",
 ]
 produces = ["text"]
 thinks = true
@@ -1019,11 +1021,9 @@ efforts = [
     "low",
     "medium",
     "high",
-    "xhigh",
-    "max",
 ]
-release_date = "2026-10-28"
+release_date = "2026-09-25"
 
 [models.cost]
-input = 0.0
-output = 0.0
+input = 0.15
+output = 1.5

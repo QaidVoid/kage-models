@@ -6,30 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "radixark/daisyrose-27b"
-name = "DaisyRose 27B"
-context = 262144
-output = 235929
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-11-21"
-
-[models.cost]
-input = 0.15
-output = 1.875
-cache_read = 0.0375
-
-[[models]]
 id = "recursive/flint-v1.0:free"
 name = "Flint (free)"
 context = 262144
@@ -742,9 +718,9 @@ toggle = true
 release_date = "2026-09-27"
 
 [models.cost]
-input = 0.5
-output = 1.0
-cache_read = 0.05
+input = 0.25
+output = 0.5
+cache_read = 0.025
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro"
@@ -874,3 +850,20 @@ release_date = "2025-12-08"
 input = 0.3
 output = 0.9
 cache_read = 0.05
+
+[[models]]
+id = "z-ai/glm-4.7"
+name = "GLM-4.7"
+context = 202752
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-12-22"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.4
+output = 1.75
+cache_read = 0.08

@@ -6,32 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "perceptron/perceptron-mk1.5"
-name = "Perceptron Mk1.5"
-context = 36864
-output = 8192
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2026-09-25"
-
-[models.cost]
-input = 0.15
-output = 1.5
-
-[[models]]
 id = "prism-ml/ternary-bonsai-2-27b"
 name = "Ternary Bonsai 2 27B"
 context = 262144
@@ -388,9 +362,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.083
-output = 0.122
-cache_read = 0.074
+input = 0.085
+output = 0.125
+cache_read = 0.0765
 
 [[models]]
 id = "qwen/qwen3.5-flash-02-23"
@@ -485,9 +459,9 @@ toggle = true
 release_date = "2026-04-17"
 
 [models.cost]
-input = 0.1
-output = 0.89
-cache_read = 0.035
+input = 0.117
+output = 0.875
+cache_read = 0.105
 
 [[models]]
 id = "qwen/qwen3.6-flash"
@@ -760,3 +734,27 @@ input = 1.425
 output = 4.275
 cache_read = 0.07125
 cache_write = 1.78125
+
+[[models]]
+id = "radixark/daisyrose-27b"
+name = "DaisyRose 27B"
+context = 262144
+output = 235929
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "xhigh",
+]
+release_date = "2026-11-21"
+
+[models.cost]
+input = 0.15
+output = 1.875
+cache_read = 0.0375

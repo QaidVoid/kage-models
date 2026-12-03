@@ -6,10 +6,25 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "deepseek/deepseek-v3.1-terminus"
-name = "DeepSeek V3.1 Terminus"
+id = "deepseek/deepseek-r1-0528"
+name = "DeepSeek R1 0528"
 context = 163840
-output = 147456
+output = 32768
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2025-05-28"
+
+[models.cost]
+input = 0.5
+output = 2.15
+cache_read = 0.35
+
+[[models]]
+id = "deepseek/deepseek-v3.1-terminus"
+name = "DeepSeek-V3.1-Terminus"
+context = 163840
+output = 163840
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -38,9 +53,9 @@ cache_read = 0.13
 
 [[models]]
 id = "deepseek/deepseek-v3.2-exp"
-name = "DeepSeek V3.2 Exp"
+name = "DeepSeek-V3.2-Exp"
 context = 163840
-output = 147456
+output = 163840
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -55,7 +70,7 @@ output = 0.41
 id = "deepseek/deepseek-v4-flash"
 name = "DeepSeek V4 Flash"
 context = 1048576
-output = 393216
+output = 384000
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -68,9 +83,9 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.09
-output = 0.18
-cache_read = 0.018
+input = 0.12
+output = 0.17
+cache_read = 0.024
 
 [[models]]
 id = "deepseek/deepseek-v4-flash-0731"
@@ -134,9 +149,9 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.84683
-output = 1.5369
-cache_read = 0.2
+input = 0.7336
+output = 1.5181
+cache_read = 0.21
 
 [[models]]
 id = "deepseek/deepseek-v4-pro-0813"
@@ -155,9 +170,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.111
+input = 0.275
 output = 4.3
-cache_read = 0.097
+cache_read = 0.274
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
@@ -180,7 +195,7 @@ release_date = "2026-09-10"
 
 [models.cost]
 input = 0.051
-output = 0.567
+output = 0.48
 cache_read = 0.018
 
 [[models]]
@@ -903,19 +918,3 @@ release_date = "2026-09-10"
 input = 0.06
 output = 0.18
 cache_read = 0.012
-
-[[models]]
-id = "inclusionai/ling-3.1-flash"
-name = "Ling 3.1 Flash"
-context = 1048576
-output = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-29"
-
-[models.cost]
-input = 0.075
-output = 0.225
-cache_read = 0.015
