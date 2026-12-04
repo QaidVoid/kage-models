@@ -46,13 +46,6 @@ input = ["text"]
 produces = ["text"]
 
 [[models]]
-id = "recursive/flint-v1.0:free"
-name = "Flint"
-context = 262144
-input = ["text"]
-produces = ["text"]
-
-[[models]]
 id = "sakana/fugu-ultra"
 name = "Fugu Ultra"
 context = 1000000

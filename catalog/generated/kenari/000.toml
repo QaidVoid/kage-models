@@ -501,3 +501,23 @@ efforts = [
     "xhigh",
 ]
 release_date = "2026-08-12"
+
+[[models]]
+id = "grok-4-7"
+name = "Grok 4.7"
+context = 500000
+output = 500000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-09-21"

@@ -434,7 +434,10 @@ id = "zai-glm-5-4"
 name = "GLM-5.4"
 context = 1048576
 output = 128000
-input = ["text"]
+input = [
+    "text",
+    "image",
+]
 produces = ["text"]
 thinks = true
 efforts = [
