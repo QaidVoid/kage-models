@@ -6,14 +6,89 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "recursive/flint-v1.0:free"
-name = "Flint (free)"
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen4 35B-A3B"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.06
+output = 0.36
+cache_read = 0.003
+
+[[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125
+
+[[models]]
+id = "radixark/daisyrose-27b"
+name = "DaisyRose 27B"
+context = 262144
+output = 235929
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "xhigh",
+]
+release_date = "2026-11-21"
+
+[models.cost]
+input = 0.15
+output = 1.875
+cache_read = 0.0375
+
+[[models]]
+id = "recursive/flint-v1.1:free"
+name = "Flint 1.1 (free)"
 context = 262144
 output = 235929
 input = ["text"]
 produces = ["text"]
 thinks = true
-release_date = "2026-10-21"
+release_date = "2026-12-02"
 
 [models.cost]
 input = 0.0
@@ -37,9 +112,9 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.25
+input = 0.3
 output = 1.0
-cache_read = 0.05
+cache_read = 0.04
 
 [[models]]
 id = "rekaai/reka-edge"
@@ -70,22 +145,6 @@ release_date = "2025-12-08"
 [models.cost]
 input = 1.0
 output = 3.0
-
-[[models]]
-id = "ricursiveai/ripple-65b-preview"
-name = "Ripple 65B Preview"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-11-04"
-
-[models.cost]
-input = 0.1
-output = 0.3
-cache_read = 0.025
 
 [[models]]
 id = "sakana/fugu-max"
@@ -177,9 +236,9 @@ efforts = [
 release_date = "2026-08-03"
 
 [models.cost]
-input = 0.95
-output = 4.0
-cache_read = 0.15
+input = 1.9
+output = 6.0
+cache_read = 0.3
 
 [[models]]
 id = "scaledown/toolcall:free"
@@ -189,6 +248,27 @@ output = 900000
 input = ["text"]
 produces = ["text"]
 release_date = "2026-12-01"
+
+[models.cost]
+input = 0.0
+output = 0.0
+
+[[models]]
+id = "stealth/tinsel-alpha"
+name = "Tinsel Alpha"
+context = 1048576
+output = 943718
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = ["max"]
+release_date = "2026-12-04"
 
 [models.cost]
 input = 0.0
@@ -222,9 +302,9 @@ cache_read = 0.04
 [[models]]
 id = "stepfun/step-5"
 name = "Step 5"
-context = 1000000
+context = 1048576
 input_limit = 1000000
-output = 64000
+output = 65536
 input = [
     "text",
     "image",
@@ -240,30 +320,6 @@ efforts = [
     "max",
 ]
 release_date = "2026-12-01"
-
-[models.cost]
-input = 1.0
-output = 2.7
-cache_read = 0.1
-
-[[models]]
-id = "stepfun/step-5-preview"
-name = "Step 5 Preview"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2026-09-16"
 
 [models.cost]
 input = 1.0
@@ -311,9 +367,9 @@ efforts = [
 release_date = "2026-11-04"
 
 [models.cost]
-input = 0.417
-output = 1.2505
-cache_read = 0.021
+input = 0.834
+output = 2.501
+cache_read = 0.042
 
 [[models]]
 id = "tencent/hy4-flash"
@@ -467,7 +523,7 @@ cache_read = 0.1
 
 [[models]]
 id = "upstage/solar-mini-4-5"
-name = "Solar Mini 4.5 (Preview)"
+name = "Solar Mini 4.5"
 context = 524288
 output = 131072
 input = ["text"]
@@ -488,30 +544,6 @@ release_date = "2026-11-24"
 input = 0.01
 output = 0.04
 cache_read = 0.001
-
-[[models]]
-id = "upstage/solar-mini4"
-name = "Solar Mini 4"
-context = 524288
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-22"
-
-[models.cost]
-input = 0.05
-output = 0.2
-cache_read = 0.005
 
 [[models]]
 id = "upstage/solar-pro-4-contributor"
@@ -700,27 +732,6 @@ release_date = "2026-09-22"
 input = 0.14
 output = 0.28
 cache_read = 0.0028
-
-[[models]]
-id = "xiaomi/mimo-v2.6-flash-mopd"
-name = "MiMo-V2.6-Flash-MOPD"
-context = 1048576
-output = 32768
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-27"
-
-[models.cost]
-input = 0.25
-output = 0.5
-cache_read = 0.025
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro"

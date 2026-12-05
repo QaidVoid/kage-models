@@ -151,6 +151,30 @@ output = 0.25
 cache_read = 0.015
 
 [[models]]
+id = "accounts/fireworks/routers/glm-5p3-flash-us"
+name = "GLM 5.3 Flash (US)"
+context = 1048573
+output = 131072
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.225
+output = 0.75
+cache_read = 0.045
+
+[[models]]
 id = "accounts/fireworks/routers/glm-5p3-flex"
 name = "GLM 5.3 Flex"
 context = 1048573

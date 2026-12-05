@@ -6,6 +6,26 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
+id = "grok-4-7"
+name = "Grok 4.7"
+context = 500000
+output = 500000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-09-21"
+
+[[models]]
 id = "hy3"
 name = "Hy3"
 context = 196608
@@ -159,7 +179,7 @@ thinks = true
 id = "minimax-m3"
 name = "MiniMax-M3"
 context = 1048576
-output = 262144
+output = 512000
 input = [
     "text",
     "image",
@@ -404,23 +424,9 @@ produces = ["text"]
 thinks = true
 
 [[models]]
-id = "qwen3-8-omni-flash"
-context = 1000000
+id = "qwen4-35b-a3b-uncensored"
+context = 1048576
 output = 131072
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-
-[[models]]
-id = "step-5-preview"
-name = "Step 5 Preview"
-context = 262144
-output = 32768
 input = [
     "text",
     "image",
@@ -429,8 +435,10 @@ input = [
 produces = ["text"]
 thinks = true
 efforts = [
+    "none",
     "low",
     "medium",
     "high",
+    "xhigh",
 ]
-release_date = "2026-09-16"
+toggle = true

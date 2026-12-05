@@ -6,6 +6,38 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "mistralai/mistral-small-3.1-24b-instruct"
+name = "Mistral Small 3.1 24B"
+context = 128000
+output = 102400
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-03-17"
+
+[models.cost]
+input = 0.351
+output = 0.555
+
+[[models]]
+id = "mistralai/mistral-small-3.2-24b-instruct"
+name = "Mistral Small 3.2 24B"
+context = 256000
+output = 16384
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-06-20"
+
+[models.cost]
+input = 0.075
+output = 0.2
+
+[[models]]
 id = "mistralai/mixtral-8x22b-instruct"
 name = "Mixtral 8x22B Instruct"
 context = 65536
@@ -41,23 +73,10 @@ output = 0.3
 cache_read = 0.01
 
 [[models]]
-id = "moonshotai/kimi-k2-0905"
-name = "Kimi K2 Instruct 0905"
-context = 262144
-output = 98304
-input = ["text"]
-produces = ["text"]
-release_date = "2025-09-05"
-
-[models.cost]
-input = 0.6
-output = 2.5
-
-[[models]]
 id = "moonshotai/kimi-k2.5"
 name = "Kimi K2.5"
 context = 262144
-output = 131072
+output = 262144
 input = [
     "text",
     "image",
@@ -69,8 +88,9 @@ release_date = "2026-01-27"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 0.6
-output = 3.0
+input = 0.5
+output = 2.5
+cache_read = 0.15
 
 [[models]]
 id = "moonshotai/kimi-k2.6"
@@ -88,9 +108,9 @@ release_date = "2026-04-20"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 0.65
-output = 3.41
-cache_read = 0.15
+input = 0.95
+output = 4.0
+cache_read = 0.16
 
 [[models]]
 id = "moonshotai/kimi-k2.7-code"
@@ -132,7 +152,7 @@ release_date = "2026-07-16"
 
 [models.cost]
 input = 0.192
-output = 16.0
+output = 15.9
 cache_read = 0.182
 
 [[models]]
@@ -270,8 +290,8 @@ output = 0.0
 [[models]]
 id = "nvidia/nemotron-3.5-lightning"
 name = "Nemotron 3.5 Lightning 30B A3B"
-context = 1048576
-output = 262144
+context = 262144
+output = 32768
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -279,9 +299,9 @@ toggle = true
 release_date = "2026-08-11"
 
 [models.cost]
-input = 0.05
+input = 0.06
 output = 0.16
-cache_read = 0.01
+cache_read = 0.03
 
 [[models]]
 id = "nvidia/nemotron-3.5-lightning:free"
@@ -749,31 +769,6 @@ produces = ["text"]
 thinks = true
 efforts = [
     "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2025-12-11"
-
-[models.cost]
-input = 1.75
-output = 14.0
-cache_read = 0.175
-
-[[models]]
-id = "openai/gpt-5.2-codex"
-name = "GPT-5.2 Codex"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
     "low",
     "medium",
     "high",

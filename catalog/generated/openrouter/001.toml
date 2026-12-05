@@ -47,9 +47,9 @@ toggle = true
 release_date = "2025-12-01"
 
 [models.cost]
-input = 0.26
-output = 0.38
-cache_read = 0.13
+input = 0.259
+output = 0.8
+cache_read = 0.14
 
 [[models]]
 id = "deepseek/deepseek-v3.2-exp"
@@ -70,7 +70,7 @@ output = 0.41
 id = "deepseek/deepseek-v4-flash"
 name = "DeepSeek V4 Flash"
 context = 1048576
-output = 384000
+output = 393216
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -83,9 +83,9 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.12
-output = 0.17
-cache_read = 0.024
+input = 0.09
+output = 0.18
+cache_read = 0.018
 
 [[models]]
 id = "deepseek/deepseek-v4-flash-0731"
@@ -104,7 +104,7 @@ efforts = [
 release_date = "2026-07-31"
 
 [models.cost]
-input = 0.0456
+input = 0.0458
 output = 0.27
 cache_read = 0.035
 
@@ -149,15 +149,15 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.7336
-output = 1.5181
-cache_read = 0.21
+input = 0.27054
+output = 1.5638
+cache_read = 0.24
 
 [[models]]
 id = "deepseek/deepseek-v4-pro-0813"
 name = "DeepSeek V4 Pro 0813"
 context = 1048576
-output = 384000
+output = 393216
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -170,9 +170,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.275
-output = 4.3
-cache_read = 0.274
+input = 0.1307
+output = 4.4
+cache_read = 0.13
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
@@ -194,7 +194,7 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.051
+input = 0.0503
 output = 0.48
 cache_read = 0.018
 
@@ -221,6 +221,30 @@ release_date = "2026-10-17"
 input = 0.02
 output = 0.2
 cache_read = 0.001
+
+[[models]]
+id = "deepseek/deepseek-v4.1-flash-1017:tee"
+name = "DeepSeek V4.1 Flash 1017 (TEE)"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-10-17"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.006
 
 [[models]]
 id = "elorian/glimpse"
@@ -802,9 +826,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.09
-output = 0.3
-cache_read = 0.05
+input = 0.0675
+output = 0.225
+cache_read = 0.0375
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -898,23 +922,3 @@ release_date = "2026-07-23"
 input = 0.021
 output = 0.063
 cache_read = 0.0042
-
-[[models]]
-id = "inclusionai/ling-3.0-flash-vl"
-name = "Ling 3.0 Flash VL"
-context = 131072
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-10"
-
-[models.cost]
-input = 0.06
-output = 0.18
-cache_read = 0.012

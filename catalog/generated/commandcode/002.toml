@@ -6,19 +6,6 @@ name = "Command Code"
 api = "https://api.commandcode.ai/provider/v1"
 
 [[models]]
-id = "moonshotai/Kimi-K3.1-Pro"
-name = "Kimi K3.1 Pro"
-context = 1048576
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-
-[[models]]
 id = "nvidia/nemotron-3-ultra-550b-a55b"
 name = "Nemotron 3 Ultra"
 context = 1000000
@@ -44,6 +31,28 @@ name = "Ornith 1.5 122B"
 context = 262144
 input = ["text"]
 produces = ["text"]
+
+[[models]]
+id = "recursive/flint-v1.1:free"
+name = "Flint 1.1"
+context = 262144
+input = ["text"]
+produces = ["text"]
+
+[[models]]
+id = "reflection/beam-contributor:free"
+name = "Beam 1.0 Contributor"
+context = 1048576
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
 
 [[models]]
 id = "sakana/fugu-ultra"
@@ -97,6 +106,19 @@ efforts = [
     "medium",
     "high",
     "xhigh",
+    "max",
+]
+
+[[models]]
+id = "subquadratic/subq-savant-1.4"
+name = "SubQ Savant 1.4"
+context = 4194304
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
     "max",
 ]
 
@@ -164,6 +186,20 @@ efforts = [
     "max",
 ]
 toggle = true
+
+[[models]]
+id = "thinkingmachines/inkling-2-small"
+name = "Inkling 2 Small"
+context = 1000000
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "max",
+]
 
 [[models]]
 id = "thinkingmachines/inkling-small"
