@@ -790,14 +790,14 @@ output = 0.15
 id = "deepseek/deepseek-chat"
 name = "DeepSeek Chat"
 context = 163840
-output = 16000
+output = 16384
 input = ["text"]
 produces = ["text"]
 release_date = "2025-12-01"
 
 [models.cost]
-input = 0.2574
-output = 1.0287
+input = 0.32
+output = 0.89
 
 [[models]]
 id = "deepseek/deepseek-chat-v3-0324"
@@ -811,19 +811,3 @@ release_date = "2025-03-24"
 [models.cost]
 input = 0.25
 output = 1.0
-
-[[models]]
-id = "deepseek/deepseek-chat-v3.1"
-name = "DeepSeek V3.1"
-context = 163840
-output = 32768
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-08-21"
-
-[models.cost]
-input = 0.25
-output = 0.95
-cache_read = 0.13

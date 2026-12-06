@@ -6,57 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen4-35b-a3b"
-name = "Qwen4 35B-A3B"
-context = 1048576
-output = 65536
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-12-04"
-
-[models.cost]
-input = 0.06
-output = 0.36
-cache_read = 0.003
-
-[[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125
-
-[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose 27B"
 context = 262144
@@ -732,6 +681,27 @@ release_date = "2026-09-22"
 input = 0.14
 output = 0.28
 cache_read = 0.0028
+
+[[models]]
+id = "xiaomi/mimo-v2.6-flash-mopd"
+name = "MiMo-V2.6-Flash-MOPD"
+context = 1048576
+output = 32768
+input = [
+    "text",
+    "image",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-09-27"
+
+[models.cost]
+input = 0.25
+output = 0.5
+cache_read = 0.025
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro"

@@ -534,3 +534,27 @@ interleaved = "reasoning_content"
 input = 0.0
 output = 0.0
 cache_read = 0.0
+
+[[models]]
+id = "subq-savant-1.4-free"
+name = "SubQ Savant 1.4 Free"
+context = 4194304
+output = 4194304
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-06"
+
+[models.cost]
+input = 0.0
+output = 0.0
+cache_read = 0.0

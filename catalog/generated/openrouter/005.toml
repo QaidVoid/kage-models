@@ -6,81 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "particle-ai/particle-1:free"
-name = "Particle-1 (free)"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-10-28"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
-id = "perceptron/perceptron-mk1.5"
-name = "Perceptron Mk1.5"
-context = 36864
-output = 8192
-input = [
-    "text",
-    "image",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2026-09-25"
-
-[models.cost]
-input = 0.15
-output = 1.5
-
-[[models]]
-id = "prism-ml/ternary-bonsai-2-27b"
-name = "Ternary Bonsai 2 27B"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-09-18"
-
-[models.cost]
-input = 0.075
-output = 0.5
-cache_read = 0.0375
-
-[[models]]
 id = "prism-ml/ternary-bonsai-2-9b"
 name = "Ternary Bonsai 2 9B"
 context = 262144
@@ -512,9 +437,9 @@ toggle = true
 release_date = "2026-04-17"
 
 [models.cost]
-input = 0.109
-output = 0.815
-cache_read = 0.098
+input = 0.12
+output = 0.9
+cache_read = 0.108
 
 [[models]]
 id = "qwen/qwen3.6-flash"
@@ -761,3 +686,54 @@ min = 0
 input = 0.15
 output = 0.47
 cache_read = 0.016
+
+[[models]]
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen4 35B-A3B"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.06
+output = 0.36
+cache_read = 0.003
+
+[[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125

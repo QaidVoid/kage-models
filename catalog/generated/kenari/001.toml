@@ -425,6 +425,7 @@ thinks = true
 
 [[models]]
 id = "qwen4-35b-a3b-uncensored"
+name = "Qwen4 35B A3B Uncensored"
 context = 1048576
 output = 131072
 input = [
@@ -442,3 +443,4 @@ efforts = [
     "xhigh",
 ]
 toggle = true
+release_date = "2026-12-04"
