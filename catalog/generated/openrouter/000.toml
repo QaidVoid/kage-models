@@ -604,8 +604,8 @@ cache_read = 0.1
 cache_write = 2.5
 
 [[models]]
-id = "baidu/ernie-5.5-flash-preview:free"
-name = "ERNIE-5.5-Flash-Preview (free)"
+id = "baidu/ernie-5.5-flash-preview"
+name = "ERNIE-5.5-Flash-Preview"
 context = 1024000
 output = 921600
 input = ["text"]
@@ -620,8 +620,9 @@ efforts = [
 release_date = "2026-11-10"
 
 [models.cost]
-input = 0.0
-output = 0.0
+input = 0.28
+output = 1.13
+cache_read = 0.028
 
 [[models]]
 id = "baidu/ernie-light-dt-1.0-intl"

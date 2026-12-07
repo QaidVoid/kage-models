@@ -345,7 +345,7 @@ id = "tencent/hy4-preview"
 name = "Hy4 preview"
 context = 1048576
 input_limit = 983040
-output = 64000
+output = 262144
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -699,9 +699,9 @@ toggle = true
 release_date = "2026-09-27"
 
 [models.cost]
-input = 0.25
-output = 0.5
-cache_read = 0.025
+input = 0.5
+output = 1.0
+cache_read = 0.05
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro"

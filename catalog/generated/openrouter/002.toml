@@ -111,9 +111,9 @@ toggle = true
 release_date = "2026-11-19"
 
 [models.cost]
-input = 0.06
-output = 0.18
-cache_read = 0.012
+input = 0.12
+output = 0.36
+cache_read = 0.024
 
 [[models]]
 id = "kt/midm-k-3.0-pro"
@@ -154,7 +154,7 @@ output = 8192
 input = ["text"]
 produces = ["text"]
 thinks = true
-release_date = "2026-11-06"
+release_date = "2026-10-27"
 
 [models.cost]
 input = 0.08
@@ -169,7 +169,7 @@ output = 8192
 input = ["text"]
 produces = ["text"]
 thinks = true
-release_date = "2026-11-06"
+release_date = "2026-10-27"
 
 [models.cost]
 input = 0.0

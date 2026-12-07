@@ -133,8 +133,8 @@ efforts = [
 release_date = "2026-08-26"
 
 [models.cost]
-input = 0.15
-output = 0.5
+input = 0.0356
+output = 0.0815
 cache_read = 0.03
 
 [[models]]
@@ -448,9 +448,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.1307
+input = 0.3
 output = 4.4
-cache_read = 0.13
+cache_read = 0.3
 
 [[models]]
 id = "~deepseek/deepseek-v4-flash-latest"
