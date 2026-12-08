@@ -97,6 +97,25 @@ output = 1.0
 cache_read = 0.05
 
 [[models]]
+id = "inclusionai/ling-3.2-flash"
+name = "Ling 3.2 Flash"
+context = 262144
+output = 32768
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-11-05"
+
+[models.cost]
+input = 0.3
+output = 0.9
+cache_read = 0.06
+
+[[models]]
 id = "inclusionai/lingsante-3.1-air-vl"
 name = "LingSante 3.1 Air VL"
 context = 131072
@@ -277,6 +296,7 @@ release_date = "2026-11-09"
 input = 0.1
 output = 0.5
 cache_read = 0.004
+cache_write = 0.125
 
 [[models]]
 id = "meta/muse-glimmer-30b"

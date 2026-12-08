@@ -6,39 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-4.7-flash"
-name = "GLM-4.7-Flash"
-context = 131072
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-01-19"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.0605
-output = 0.4
-
-[[models]]
-id = "z-ai/glm-5"
-name = "GLM-5"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.0
-output = 3.2
-cache_read = 0.2
-
-[[models]]
 id = "z-ai/glm-5-turbo"
 name = "GLM-5-Turbo"
 context = 202752
@@ -71,6 +38,23 @@ interleaved = "reasoning_content"
 input = 1.4
 output = 4.4
 cache_read = 0.26
+
+[[models]]
+id = "z-ai/glm-5.1:tee"
+name = "GLM 5.1 (TEE)"
+context = 202752
+output = 65535
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-07"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.85
+output = 2.75
+cache_read = 0.085
 
 [[models]]
 id = "z-ai/glm-5.2"
@@ -133,8 +117,8 @@ efforts = [
 release_date = "2026-08-26"
 
 [models.cost]
-input = 0.0356
-output = 0.0815
+input = 0.0399
+output = 0.0784
 cache_read = 0.03
 
 [[models]]
@@ -843,8 +827,8 @@ efforts = [
 release_date = "2026-08-27"
 
 [models.cost]
-input = 0.0356
-output = 0.0815
+input = 0.0399
+output = 0.0784
 cache_read = 0.03
 
 [[models]]

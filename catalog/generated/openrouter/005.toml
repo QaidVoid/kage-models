@@ -6,38 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "prism-ml/ternary-bonsai-2-9b"
-name = "Ternary Bonsai 2 9B"
-context = 262144
-output = 65536
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-10-16"
-
-[models.cost]
-input = 0.08
-output = 0.13
-cache_read = 0.04
-
-[[models]]
-id = "qwen/qwen-2.5-72b-instruct"
-name = "Qwen2.5 72B Instruct"
-context = 32768
-output = 16384
-input = ["text"]
-produces = ["text"]
-release_date = "2024-09-19"
-
-[models.cost]
-input = 0.36
-output = 0.4
-
-[[models]]
 id = "qwen/qwen-plus"
 name = "Qwen Plus"
 context = 1000000
@@ -418,7 +386,7 @@ release_date = "2026-04-22"
 
 [models.cost]
 input = 0.25
-output = 2.0
+output = 2.43
 cache_read = 0.025
 
 [[models]]
@@ -538,10 +506,10 @@ toggle = true
 release_date = "2026-06-02"
 
 [models.cost]
-input = 0.32
-output = 1.28
-cache_read = 0.064
-cache_write = 0.4
+input = 0.2208
+output = 0.8808
+cache_read = 0.0448
+cache_write = 0.2752
 
 [[models]]
 id = "qwen/qwen3.8-2.4t-a95b"
@@ -607,9 +575,10 @@ release_date = "2026-08-26"
 min = 0
 
 [models.cost]
-input = 0.15
-output = 0.47
-cache_read = 0.016
+input = 0.113
+output = 0.382
+cache_read = 0.014
+cache_write = 0.177
 
 [[models]]
 id = "qwen/qwen3.8-max-0902"
@@ -713,6 +682,31 @@ output = 0.36
 cache_read = 0.003
 
 [[models]]
+id = "qwen/qwen4-35b-a3b:tee"
+name = "Qwen4 35B A3B (TEE)"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.039
+output = 0.29
+cache_read = 0.002925
+
+[[models]]
 id = "qwen/qwen4-max"
 name = "Qwen4 Max"
 context = 1000000
@@ -737,3 +731,41 @@ input = 1.425
 output = 4.275
 cache_read = 0.07125
 cache_write = 1.78125
+
+[[models]]
+id = "radixark/daisyrose-27b"
+name = "DaisyRose-27B"
+context = 262144
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "xhigh",
+]
+release_date = "2026-11-18"
+
+[models.cost]
+input = 0.15
+output = 1.875
+cache_read = 0.0375
+
+[[models]]
+id = "recursive/flint-v1.1:free"
+name = "Flint 1.1 (free)"
+context = 262144
+output = 235929
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-12-02"
+
+[models.cost]
+input = 0.0
+output = 0.0

@@ -457,6 +457,7 @@ efforts = [
     "high",
 ]
 release_date = "2026-11-04"
+interleaved = "reasoning_content"
 
 [models.cost]
 input = 0.834
@@ -516,6 +517,7 @@ input = ["text"]
 produces = ["text"]
 thinks = true
 release_date = "2026-10-24"
+interleaved = "reasoning_details"
 
 [models.cost]
 input = 0.0

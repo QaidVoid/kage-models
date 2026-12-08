@@ -6,26 +6,6 @@ name = "Command Code"
 api = "https://api.commandcode.ai/provider/v1"
 
 [[models]]
-id = "nvidia/nemotron-3-ultra-550b-a55b"
-name = "Nemotron 3 Ultra"
-context = 1000000
-input = ["text"]
-produces = ["text"]
-
-[[models]]
-id = "nvidia/nemotron-3.5-super-vl"
-name = "Nemotron 3.5 Super VL"
-context = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-
-[[models]]
 id = "ornith/ornith-1.5-122b"
 name = "Ornith 1.5 122B"
 context = 262144
@@ -79,6 +59,13 @@ efforts = [
     "high",
     "xhigh",
 ]
+
+[[models]]
+id = "stealth/tinsel-alpha:free"
+name = "Tinsel Alpha"
+context = 1048576
+input = ["text"]
+produces = ["text"]
 
 [[models]]
 id = "stepfun/Step-3.5-Flash"

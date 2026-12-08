@@ -8,7 +8,7 @@ api = "https://openrouter.ai/api/v1"
 [[models]]
 id = "mistralai/mistral-small-3.2-24b-instruct"
 name = "Mistral Small 3.2 24B"
-context = 256000
+context = 131072
 output = 16384
 input = [
     "text",
@@ -233,8 +233,8 @@ release_date = "2026-06-04"
 min = 0
 
 [models.cost]
-input = 0.5
-output = 2.15
+input = 0.25
+output = 2.0
 cache_read = 0.1
 
 [[models]]
@@ -257,7 +257,7 @@ output = 0.0
 [[models]]
 id = "nvidia/nemotron-3.5-lightning"
 name = "Nemotron 3.5 Lightning 30B A3B"
-context = 262144
+context = 1048576
 output = 32768
 input = ["text"]
 produces = ["text"]
@@ -811,3 +811,30 @@ release_date = "2026-03-05"
 input = 2.5
 output = 15.0
 cache_read = 0.25
+
+[[models]]
+id = "openai/gpt-5.4-mini"
+name = "GPT-5.4 mini"
+context = 400000
+input_limit = 272000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-03-17"
+
+[models.cost]
+input = 0.75
+output = 4.5
+cache_read = 0.075

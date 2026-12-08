@@ -6,22 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "deepseek/deepseek-chat-v3.1"
-name = "DeepSeek V3.1"
-context = 163840
-output = 32768
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-08-21"
-
-[models.cost]
-input = 0.25
-output = 0.95
-cache_read = 0.13
-
-[[models]]
 id = "deepseek/deepseek-r1-0528"
 name = "DeepSeek R1 0528"
 context = 163840
@@ -120,9 +104,9 @@ efforts = [
 release_date = "2026-07-31"
 
 [models.cost]
-input = 0.06
-output = 0.18
-cache_read = 0.015
+input = 0.0458
+output = 0.27
+cache_read = 0.035
 
 [[models]]
 id = "deepseek/deepseek-v4-flash-vision-exp"
@@ -841,9 +825,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.09
-output = 0.27
-cache_read = 0.045
+input = 0.04455
+output = 0.16335
+cache_read = 0.0125
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -863,6 +847,26 @@ release_date = "2026-04-02"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "google/gemma-4-26b-a4b-it:tee"
+name = "Gemma 4 26B A4B  (TEE)"
+context = 262144
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-02"
+
+[models.cost]
+input = 0.045
+output = 0.165
+cache_read = 0.0045
 
 [[models]]
 id = "google/gemma-4-31b-it"
@@ -901,3 +905,23 @@ release_date = "2026-04-02"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "google/gemma-4-31b-it:tee"
+name = "Gemma 4 31B (TEE)"
+context = 131072
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-02"
+
+[models.cost]
+input = 0.096
+output = 0.296
+cache_read = 0.0096

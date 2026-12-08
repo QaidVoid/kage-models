@@ -6,20 +6,6 @@ name = "Command Code"
 api = "https://api.commandcode.ai/provider/v1"
 
 [[models]]
-id = "gpt-5.4"
-name = "GPT-5.4"
-context = 400000
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-
-[[models]]
 id = "gpt-5.4-mini"
 name = "GPT-5.4 Mini"
 context = 400000
@@ -437,4 +423,24 @@ efforts = [
     "low",
     "high",
     "max",
+]
+
+[[models]]
+id = "nvidia/nemotron-3-ultra-550b-a55b"
+name = "Nemotron 3 Ultra"
+context = 1000000
+input = ["text"]
+produces = ["text"]
+
+[[models]]
+id = "nvidia/nemotron-3.5-super-vl"
+name = "Nemotron 3.5 Super VL"
+context = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
 ]

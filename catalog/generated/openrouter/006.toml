@@ -6,44 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "radixark/daisyrose-27b"
-name = "DaisyRose 27B"
-context = 262144
-output = 235929
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-11-21"
-
-[models.cost]
-input = 0.15
-output = 1.875
-cache_read = 0.0375
-
-[[models]]
-id = "recursive/flint-v1.1:free"
-name = "Flint 1.1 (free)"
-context = 262144
-output = 235929
-input = ["text"]
-produces = ["text"]
-thinks = true
-release_date = "2026-12-02"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
 id = "reflection/beam-1.0-501b-a23b"
 name = "Beam 1.0 501B A23B"
 context = 1048576
@@ -412,9 +374,35 @@ release_date = "2026-11-20"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.06
-output = 0.24
-cache_read = 0.012
+input = 0.02475
+output = 0.099
+cache_read = 0.01176
+
+[[models]]
+id = "thinkingmachines/inkling-2-mini:tee"
+name = "Inkling 2 Mini (TEE)"
+context = 262144
+output = 65536
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "max",
+]
+release_date = "2026-11-20"
+
+[models.cost]
+input = 0.025
+output = 0.1
+cache_read = 0.0025
 
 [[models]]
 id = "thinkingmachines/inkling-2-small"
@@ -487,7 +475,7 @@ efforts = [
     "xhigh",
     "max",
 ]
-release_date = "2026-11-24"
+release_date = "2026-12-03"
 
 [models.cost]
 input = 0.01
@@ -848,3 +836,36 @@ interleaved = "reasoning_details"
 input = 0.4
 output = 1.75
 cache_read = 0.08
+
+[[models]]
+id = "z-ai/glm-4.7-flash"
+name = "GLM-4.7-Flash"
+context = 131072
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-01-19"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.0605
+output = 0.4
+
+[[models]]
+id = "z-ai/glm-5"
+name = "GLM-5"
+context = 204800
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-02-12"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.0
+output = 3.2
+cache_read = 0.2
