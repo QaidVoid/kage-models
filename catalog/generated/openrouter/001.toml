@@ -149,8 +149,8 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.89
-output = 1.5069
+input = 0.8688
+output = 1.5217
 cache_read = 0.2
 
 [[models]]
@@ -170,15 +170,15 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.3
+input = 0.1805
 output = 4.4
-cache_read = 0.3
+cache_read = 0.18
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
 name = "DeepSeek V4.1 Flash"
 context = 1048576
-output = 384000
+output = 393216
 input = [
     "text",
     "image",
@@ -194,9 +194,9 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.0503
+input = 0.12
 output = 0.48
-cache_read = 0.018
+cache_read = 0.0024
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017"
@@ -778,6 +778,31 @@ input = 1.5
 output = 7.5
 
 [[models]]
+id = "google/gemini-nano-banana-3"
+name = "Nano Banana 3"
+context = 131072
+output = 65536
+input = [
+    "text",
+    "image",
+]
+produces = [
+    "text",
+    "image",
+]
+thinks = true
+efforts = [
+    "none",
+    "minimal",
+    "high",
+]
+release_date = "2026-12-08"
+
+[models.cost]
+input = 1.5
+output = 7.5
+
+[[models]]
 id = "google/gemma-3-12b-it"
 name = "Gemma 3 12B IT"
 context = 131072
@@ -825,9 +850,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.04455
-output = 0.16335
-cache_read = 0.0125
+input = 0.09
+output = 0.27
+cache_read = 0.045
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -864,9 +889,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.045
-output = 0.165
-cache_read = 0.0045
+input = 0.0433
+output = 0.159
+cache_read = 0.011691
 
 [[models]]
 id = "google/gemma-4-31b-it"
@@ -905,23 +930,3 @@ release_date = "2026-04-02"
 [models.cost]
 input = 0.0
 output = 0.0
-
-[[models]]
-id = "google/gemma-4-31b-it:tee"
-name = "Gemma 4 31B (TEE)"
-context = 131072
-output = 65536
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-02"
-
-[models.cost]
-input = 0.096
-output = 0.296
-cache_read = 0.0096

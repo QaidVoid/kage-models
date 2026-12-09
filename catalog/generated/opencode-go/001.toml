@@ -6,23 +6,6 @@ name = "OpenCode Go"
 api = "https://opencode.ai/inference/go/openai/v1"
 
 [[models]]
-id = "longcat-2.0"
-name = "LongCat-2.0"
-context = 1000000
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-06-30"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.006
-
-[[models]]
 id = "longcat-2.5"
 name = "LongCat-2.5"
 context = 1000000
@@ -277,6 +260,34 @@ interleaved = "reasoning_content"
 input = 0.8
 output = 3.1
 cache_read = 0.05
+
+[[models]]
+id = "muse-ember-1.1-free"
+name = "Muse Ember 1.1 Free"
+context = 1048576
+output = 270000
+input = [
+    "text",
+    "image",
+    "pdf",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-09"
+
+[models.cost]
+input = 0.0
+output = 0.0
+cache_read = 0.0
 
 [[models]]
 id = "muse-spark-1.2-contributor"

@@ -2,7 +2,7 @@
 # Upstream-published data for xai. Do not edit by hand: the fields
 # no upstream publishes live in catalog/curated/xai.toml.
 
-name = "xAI"
+name = "SpaceXSI"
 
 [[models]]
 id = "grok-4.20-0309-non-reasoning"

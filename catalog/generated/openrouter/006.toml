@@ -6,6 +6,120 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen4 35B-A3B"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.024
+output = 0.144
+cache_read = 0.0012
+
+[[models]]
+id = "qwen/qwen4-35b-a3b:tee"
+name = "Qwen4 35B A3B (TEE)"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.039
+output = 0.29
+cache_read = 0.002925
+
+[[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125
+
+[[models]]
+id = "radixark/daisyrose-27b"
+name = "DaisyRose-27B"
+context = 262144
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "xhigh",
+]
+release_date = "2026-11-18"
+
+[models.cost]
+input = 0.15
+output = 1.875
+cache_read = 0.0375
+
+[[models]]
+id = "recursive/flint-v1.1:free"
+name = "Flint 1.1 (free)"
+context = 262144
+output = 235929
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-12-02"
+
+[models.cost]
+input = 0.0
+output = 0.0
+
+[[models]]
 id = "reflection/beam-1.0-501b-a23b"
 name = "Beam 1.0 501B A23B"
 context = 1048576
@@ -165,27 +279,6 @@ input = 0.0
 output = 0.0
 
 [[models]]
-id = "stealth/tinsel-alpha"
-name = "Tinsel Alpha"
-context = 1048576
-output = 943718
-input = [
-    "text",
-    "image",
-    "pdf",
-    "audio",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = ["max"]
-release_date = "2026-12-04"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
 id = "stepfun/step-3.7-flash"
 name = "Step 3.7 Flash"
 context = 256000
@@ -303,27 +396,6 @@ output = 0.281
 cache_read = 0.003
 
 [[models]]
-id = "tencent/hy4-preview"
-name = "Hy4 preview"
-context = 1048576
-input_limit = 983040
-output = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-]
-release_date = "2026-08-28"
-
-[models.cost]
-input = 0.834
-output = 2.501
-cache_read = 0.042
-
-[[models]]
 id = "thinkingmachines/inkling"
 name = "Inkling"
 context = 1048576
@@ -374,9 +446,9 @@ release_date = "2026-11-20"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.02475
-output = 0.099
-cache_read = 0.01176
+input = 0.06
+output = 0.24
+cache_read = 0.012
 
 [[models]]
 id = "thinkingmachines/inkling-2-mini:tee"
@@ -400,9 +472,9 @@ efforts = [
 release_date = "2026-11-20"
 
 [models.cost]
-input = 0.025
-output = 0.1
-cache_read = 0.0025
+input = 0.0241
+output = 0.0965
+cache_read = 0.006989
 
 [[models]]
 id = "thinkingmachines/inkling-2-small"
@@ -819,53 +891,3 @@ release_date = "2025-12-08"
 input = 0.3
 output = 0.9
 cache_read = 0.05
-
-[[models]]
-id = "z-ai/glm-4.7"
-name = "GLM-4.7"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-12-22"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.4
-output = 1.75
-cache_read = 0.08
-
-[[models]]
-id = "z-ai/glm-4.7-flash"
-name = "GLM-4.7-Flash"
-context = 131072
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-01-19"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.0605
-output = 0.4
-
-[[models]]
-id = "z-ai/glm-5"
-name = "GLM-5"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.0
-output = 3.2
-cache_read = 0.2

@@ -120,12 +120,19 @@ output = 131072
 input = ["text"]
 produces = ["text"]
 thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
 release_date = "2026-12-01"
 
 [models.cost]
 input = 0.765
 output = 2.385
-cache_read = 0.027005
+cache_read = 0.025628
 
 [[models]]
 id = "amazon/nova-2-lite-v1"
@@ -647,7 +654,7 @@ cache_read = 0.113
 id = "bytedance-seed/seed-2-1-turbo"
 name = "Seed 2.1 Turbo"
 context = 262144
-output = 256000
+output = 262144
 input = [
     "text",
     "image",
@@ -666,7 +673,7 @@ output = 2.5
 id = "bytedance-seed/seed-2.0-lite"
 name = "Seed 2.0 Lite"
 context = 262144
-input_limit = 224000
+input_limit = 229376
 output = 131072
 input = [
     "text",
@@ -692,7 +699,7 @@ output = 2.0
 id = "bytedance-seed/seed-2.0-mini"
 name = "Seed 2.0 Mini"
 context = 262144
-input_limit = 224000
+input_limit = 229376
 output = 131072
 input = [
     "text",

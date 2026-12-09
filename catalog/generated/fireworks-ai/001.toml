@@ -6,31 +6,6 @@ name = "Fireworks AI"
 api = "https://api.fireworks.ai/inference/v1/"
 
 [[models]]
-id = "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast"
-name = "DeepSeek V4.1 Flash 1017 Ultra-fast"
-context = 1000000
-output = 384000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-10-17"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.2
-output = 4.8
-cache_read = 0.024
-
-[[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us"
 name = "DeepSeek V4.1 Flash 1017 (US)"
 context = 1048576
@@ -196,6 +171,27 @@ output = 2.2
 cache_read = 0.13
 
 [[models]]
+id = "accounts/fireworks/routers/glm-5p3-flex-spot"
+name = "GLM 5.3 Flex Spot"
+context = 1048573
+output = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.35
+output = 1.1
+cache_read = 0.065
+
+[[models]]
 id = "accounts/fireworks/routers/glm-5p3-spot"
 name = "GLM 5.3 Spot"
 context = 1048573
@@ -212,9 +208,9 @@ release_date = "2026-08-14"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.7
-output = 2.2
-cache_read = 0.13
+input = 0.35
+output = 1.1
+cache_read = 0.065
 
 [[models]]
 id = "accounts/fireworks/routers/glm-5p3-us"

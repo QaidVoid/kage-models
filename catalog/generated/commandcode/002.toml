@@ -47,6 +47,16 @@ efforts = [
 ]
 
 [[models]]
+id = "stealth/crux-alpha:free"
+name = "Crux Alpha"
+context = 1048576
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = ["high"]
+toggle = true
+
+[[models]]
 id = "stealth/glyph-cluster:free"
 name = "Glyph Cluster"
 context = 256000
@@ -59,13 +69,6 @@ efforts = [
     "high",
     "xhigh",
 ]
-
-[[models]]
-id = "stealth/tinsel-alpha:free"
-name = "Tinsel Alpha"
-context = 1048576
-input = ["text"]
-produces = ["text"]
 
 [[models]]
 id = "stepfun/Step-3.5-Flash"
@@ -242,6 +245,9 @@ name = "MiMo V2.6 Flash"
 context = 1048576
 input = ["text"]
 produces = ["text"]
+thinks = true
+efforts = ["high"]
+toggle = true
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro"
@@ -249,6 +255,9 @@ name = "MiMo V2.6 Pro"
 context = 1048576
 input = ["text"]
 produces = ["text"]
+thinks = true
+efforts = ["high"]
+toggle = true
 
 [[models]]
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -256,6 +265,9 @@ name = "MiMo V2.6 Pro UltraSpeed"
 context = 1048576
 input = ["text"]
 produces = ["text"]
+thinks = true
+efforts = ["high"]
+toggle = true
 
 [[models]]
 id = "z-ai/glm-5.3-flash"

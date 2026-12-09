@@ -6,6 +6,26 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "google/gemma-4-31b-it:tee"
+name = "Gemma 4 31B (TEE)"
+context = 131072
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-02"
+
+[models.cost]
+input = 0.096
+output = 0.296
+cache_read = 0.05664
+
+[[models]]
 id = "ibm-granite/granite-4.2-8b"
 name = "Granite 4.2 8B"
 context = 131072
@@ -297,6 +317,34 @@ input = 0.1
 output = 0.5
 cache_read = 0.004
 cache_write = 0.125
+
+[[models]]
+id = "meta/muse-ember-1.1:free"
+name = "Muse Ember 1.1 (free)"
+context = 1048576
+output = 524288
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-08"
+
+[models.cost]
+input = 0.0
+output = 0.0
 
 [[models]]
 id = "meta/muse-glimmer-30b"
@@ -760,41 +808,3 @@ release_date = "2024-07-18"
 [models.cost]
 input = 0.029
 output = 0.03
-
-[[models]]
-id = "mistralai/mistral-small-2603"
-name = "Mistral Small 4"
-context = 262144
-output = 209715
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-]
-release_date = "2026-03-16"
-
-[models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.015
-
-[[models]]
-id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral Small 3.1 24B"
-context = 128000
-output = 102400
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-release_date = "2025-03-17"
-
-[models.cost]
-input = 0.351
-output = 0.555

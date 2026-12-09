@@ -6,6 +6,26 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
+id = "grok-4-6"
+name = "Grok 4.6"
+context = 500000
+output = 500000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-08-12"
+
+[[models]]
 id = "grok-4-7"
 name = "Grok 4.7"
 context = 500000
@@ -24,21 +44,6 @@ efforts = [
     "xhigh",
 ]
 release_date = "2026-09-21"
-
-[[models]]
-id = "hy3"
-name = "Hy3"
-context = 196608
-output = 128000
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-]
-release_date = "2026-07-06"
 
 [[models]]
 id = "hy4"
@@ -70,20 +75,6 @@ input = [
 produces = ["text"]
 thinks = true
 release_date = "2026-11-16"
-
-[[models]]
-id = "inkling-2-mini-uncensored"
-name = "Inkling 2 Mini Uncensored"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-11-20"
 
 [[models]]
 id = "kimi-k2-6"
@@ -134,7 +125,7 @@ release_date = "2026-07-16"
 id = "kimi-k3-1-pro"
 name = "Kimi K3.1 Pro"
 context = 1048576
-output = 1048576
+output = 770000
 input = [
     "text",
     "image",
@@ -251,6 +242,28 @@ efforts = [
     "max",
 ]
 release_date = "2026-11-09"
+
+[[models]]
+id = "muse-ember-1-1"
+name = "Muse Ember 1.1"
+context = 1048576
+output = 524288
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-08"
 
 [[models]]
 id = "muse-spark-1-2"
@@ -392,24 +405,6 @@ input = [
 produces = ["text"]
 thinks = true
 release_date = "2026-06-02"
-
-[[models]]
-id = "qwen3-8-27b-uncensored"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-toggle = true
 
 [[models]]
 id = "qwen3-8-flash"

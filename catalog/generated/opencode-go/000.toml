@@ -571,3 +571,20 @@ input = 2.0
 output = 10.0
 cache_read = 0.2
 cache_write = 2.0
+
+[[models]]
+id = "longcat-2.0"
+name = "LongCat-2.0"
+context = 1000000
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-06-30"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.006
