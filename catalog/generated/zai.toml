@@ -237,7 +237,7 @@ input = ["text"]
 produces = ["text"]
 thinks = true
 toggle = true
-release_date = "2026-03-16"
+release_date = "2026-03-15"
 interleaved = "reasoning_content"
 
 [models.cost]
@@ -277,7 +277,7 @@ efforts = [
     "max",
 ]
 toggle = true
-release_date = "2026-06-13"
+release_date = "2026-06-16"
 interleaved = "reasoning_content"
 
 [models.cost]
@@ -430,7 +430,7 @@ input = [
 produces = ["text"]
 thinks = true
 toggle = true
-release_date = "2026-04-01"
+release_date = "2026-04-02"
 interleaved = "reasoning_content"
 
 [models.cost]

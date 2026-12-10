@@ -6,46 +6,6 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
-id = "grok-4-6"
-name = "Grok 4.6"
-context = 500000
-output = 500000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-08-12"
-
-[[models]]
-id = "grok-4-7"
-name = "Grok 4.7"
-context = 500000
-output = 500000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-09-21"
-
-[[models]]
 id = "hy4"
 name = "Hy4"
 context = 1048576
@@ -142,6 +102,7 @@ release_date = "2026-10-23"
 
 [[models]]
 id = "mimo-v2-6-flash"
+name = "MiMo-V2.6-Flash"
 context = 1048576
 output = 131072
 input = [
@@ -152,6 +113,8 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+toggle = true
+release_date = "2026-09-22"
 
 [[models]]
 id = "mimo-v2-6-pro"

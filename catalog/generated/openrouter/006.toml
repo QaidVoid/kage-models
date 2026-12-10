@@ -6,31 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen4-35b-a3b"
-name = "Qwen4 35B-A3B"
-context = 1048576
-output = 65536
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-12-04"
-
-[models.cost]
-input = 0.024
-output = 0.144
-cache_read = 0.0012
-
-[[models]]
 id = "qwen/qwen4-35b-a3b:tee"
 name = "Qwen4 35B A3B (TEE)"
 context = 1048576
@@ -419,9 +394,9 @@ release_date = "2026-07-15"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 1.0
-output = 4.05
-cache_read = 0.17
+input = 1.25
+output = 5.0625
+cache_read = 0.2125
 
 [[models]]
 id = "thinkingmachines/inkling-2-mini"
@@ -891,3 +866,20 @@ release_date = "2025-12-08"
 input = 0.3
 output = 0.9
 cache_read = 0.05
+
+[[models]]
+id = "z-ai/glm-4.7"
+name = "GLM-4.7"
+context = 202752
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-12-22"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.4
+output = 1.75
+cache_read = 0.08

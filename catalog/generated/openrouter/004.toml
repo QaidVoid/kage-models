@@ -951,32 +951,6 @@ output = 0.5
 cache_read = 0.03
 
 [[models]]
-id = "particle-ai/particle-1:free"
-name = "Particle-1 (free)"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-10-28"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
 id = "perceptron/perceptron-mk1.5"
 name = "Perceptron Mk1.5"
 context = 36864
@@ -1024,3 +998,22 @@ release_date = "2026-09-18"
 input = 0.075
 output = 0.5
 cache_read = 0.0375
+
+[[models]]
+id = "prism-ml/ternary-bonsai-2-9b"
+name = "Ternary Bonsai 2 9B"
+context = 262144
+output = 65536
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-10-16"
+
+[models.cost]
+input = 0.08
+output = 0.13
+cache_read = 0.04

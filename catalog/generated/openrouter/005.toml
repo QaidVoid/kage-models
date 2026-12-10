@@ -6,25 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "prism-ml/ternary-bonsai-2-9b"
-name = "Ternary Bonsai 2 9B"
-context = 262144
-output = 65536
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-10-16"
-
-[models.cost]
-input = 0.08
-output = 0.13
-cache_read = 0.04
-
-[[models]]
 id = "qwen/qwen-2.5-72b-instruct"
 name = "Qwen2.5 72B Instruct"
 context = 32768
@@ -326,7 +307,7 @@ cache_read = 0.05
 id = "qwen/qwen3.5-397b-a17b"
 name = "Qwen3.5 397B-A17B"
 context = 262144
-output = 65536
+output = 81920
 input = [
     "text",
     "image",
@@ -338,9 +319,9 @@ toggle = true
 release_date = "2026-02-15"
 
 [models.cost]
-input = 0.5
-output = 3.6
-cache_read = 0.3
+input = 0.45
+output = 3.0
+cache_read = 0.22
 
 [[models]]
 id = "qwen/qwen3.5-9b"
@@ -476,9 +457,9 @@ toggle = true
 release_date = "2026-04-17"
 
 [models.cost]
-input = 0.116
-output = 0.867
-cache_read = 0.104
+input = 0.12
+output = 0.9
+cache_read = 0.108
 
 [[models]]
 id = "qwen/qwen3.6-flash"
@@ -751,3 +732,28 @@ min = 0
 input = 0.15
 output = 0.47
 cache_read = 0.016
+
+[[models]]
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen4 35B-A3B"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-04"
+
+[models.cost]
+input = 0.024
+output = 0.144
+cache_read = 0.0012

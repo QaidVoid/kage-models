@@ -486,7 +486,14 @@ input = [
 ]
 produces = ["text"]
 thinks = true
-release_date = "2026-11-30"
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-01"
 interleaved = "reasoning_content"
 
 [models.cost]

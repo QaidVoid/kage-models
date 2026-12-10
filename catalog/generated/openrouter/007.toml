@@ -6,23 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-4.7"
-name = "GLM-4.7"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-12-22"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.4
-output = 1.75
-cache_read = 0.08
-
-[[models]]
 id = "z-ai/glm-4.7-flash"
 name = "GLM-4.7-Flash"
 context = 131072
@@ -64,7 +47,7 @@ input = ["text"]
 produces = ["text"]
 thinks = true
 toggle = true
-release_date = "2026-03-16"
+release_date = "2026-03-15"
 interleaved = "reasoning_content"
 
 [models.cost]
@@ -119,7 +102,7 @@ efforts = [
     "high",
     "xhigh",
 ]
-release_date = "2026-06-13"
+release_date = "2026-06-16"
 interleaved = "reasoning_content"
 
 [models.cost]
@@ -167,9 +150,9 @@ efforts = [
 release_date = "2026-08-26"
 
 [models.cost]
-input = 0.042
-output = 0.184
-cache_read = 0.041
+input = 0.105
+output = 0.34
+cache_read = 0.02
 
 [[models]]
 id = "z-ai/glm-5.3-flash:tee"
@@ -301,7 +284,7 @@ input = [
 produces = ["text"]
 thinks = true
 toggle = true
-release_date = "2026-04-01"
+release_date = "2026-04-02"
 
 [models.cost]
 input = 1.2
@@ -482,9 +465,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.1805
-output = 4.4
-cache_read = 0.18
+input = 0.1386
+output = 0.4158
+cache_read = 0.00441
 
 [[models]]
 id = "~deepseek/deepseek-v4-flash-latest"
@@ -666,9 +649,9 @@ efforts = [
 release_date = "2026-04-27"
 
 [models.cost]
-input = 0.1453
-output = 12.2894
-cache_read = 0.14
+input = 0.192
+output = 15.9
+cache_read = 0.182
 
 [[models]]
 id = "~moonshotai/kimi-pro-latest"
@@ -877,7 +860,7 @@ efforts = [
 release_date = "2026-08-27"
 
 [models.cost]
-input = 0.0399
+input = 0.0356
 output = 0.0784
 cache_read = 0.03
 
@@ -909,7 +892,7 @@ cache_read = 0.012
 id = "~z-ai/glm-latest"
 name = "GLM Latest"
 context = 1048576
-output = 131072
+output = 943718
 input = [
     "text",
     "image",
