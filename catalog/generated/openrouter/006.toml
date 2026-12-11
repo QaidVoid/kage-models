@@ -6,81 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen4-35b-a3b:tee"
-name = "Qwen4 35B A3B (TEE)"
-context = 1048576
-output = 65536
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-12-04"
-
-[models.cost]
-input = 0.039
-output = 0.29
-cache_read = 0.002925
-
-[[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125
-
-[[models]]
-id = "radixark/daisyrose-27b"
-name = "DaisyRose-27B"
-context = 262144
-output = 262144
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "xhigh",
-]
-release_date = "2026-11-18"
-
-[models.cost]
-input = 0.15
-output = 1.875
-cache_read = 0.0375
-
-[[models]]
 id = "recursive/flint-v1.1:free"
 name = "Flint 1.1 (free)"
 context = 262144
@@ -283,7 +208,7 @@ id = "stepfun/step-5"
 name = "Step 5"
 context = 1048576
 input_limit = 1000000
-output = 65536
+output = 64000
 input = [
     "text",
     "image",
@@ -306,27 +231,6 @@ output = 2.7
 cache_read = 0.1
 
 [[models]]
-id = "tencent/hy3"
-name = "Hy3"
-context = 262144
-input_limit = 192000
-output = 128000
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-]
-release_date = "2026-07-06"
-
-[models.cost]
-input = 0.132
-output = 0.528
-cache_read = 0.033
-
-[[models]]
 id = "tencent/hy4"
 name = "Hy4"
 context = 1048576
@@ -346,9 +250,9 @@ efforts = [
 release_date = "2026-11-04"
 
 [models.cost]
-input = 0.834
-output = 2.501
-cache_read = 0.042
+input = 0.417
+output = 1.2505
+cache_read = 0.021
 
 [[models]]
 id = "tencent/hy4-flash"
@@ -449,7 +353,7 @@ release_date = "2026-11-20"
 [models.cost]
 input = 0.0241
 output = 0.0965
-cache_read = 0.006989
+cache_read = 0.011399
 
 [[models]]
 id = "thinkingmachines/inkling-2-small"
@@ -883,3 +787,70 @@ interleaved = "reasoning_details"
 input = 0.4
 output = 1.75
 cache_read = 0.08
+
+[[models]]
+id = "z-ai/glm-4.7-flash"
+name = "GLM-4.7-Flash"
+context = 131072
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-01-19"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.0605
+output = 0.4
+
+[[models]]
+id = "z-ai/glm-5"
+name = "GLM-5"
+context = 204800
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-02-12"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.0
+output = 3.2
+cache_read = 0.2
+
+[[models]]
+id = "z-ai/glm-5-turbo"
+name = "GLM-5-Turbo"
+context = 202752
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-03-15"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.2
+output = 4.0
+cache_read = 0.24
+
+[[models]]
+id = "z-ai/glm-5.1"
+name = "GLM-5.1"
+context = 204800
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-07"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.9394
+output = 2.9524
+cache_read = 0.17446

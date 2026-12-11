@@ -6,33 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "openai/gpt-5.4"
-name = "GPT-5.4"
-context = 1050000
-input_limit = 922000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-03-05"
-
-[models.cost]
-input = 2.5
-output = 15.0
-cache_read = 0.25
-
-[[models]]
 id = "openai/gpt-5.4-mini"
 name = "GPT-5.4 mini"
 context = 400000
@@ -848,45 +821,6 @@ output = 0.36
 cache_read = 0.09
 
 [[models]]
-id = "openai/o3"
-name = "o3"
-context = 200000
-output = 100000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-04-16"
-
-[models.cost]
-input = 2.0
-output = 8.0
-cache_read = 0.5
-
-[[models]]
-id = "openai/o3-pro"
-name = "o3-pro"
-context = 200000
-output = 100000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-06-10"
-
-[models.cost]
-input = 20.0
-output = 80.0
-
-[[models]]
 id = "openrouter/auto"
 name = "Auto Router"
 context = 2000000
@@ -1017,3 +951,46 @@ release_date = "2026-10-16"
 input = 0.08
 output = 0.13
 cache_read = 0.04
+
+[[models]]
+id = "qwen/qwen-2.5-72b-instruct"
+name = "Qwen2.5 72B Instruct"
+context = 32768
+output = 16384
+input = ["text"]
+produces = ["text"]
+release_date = "2024-09-19"
+
+[models.cost]
+input = 0.36
+output = 0.4
+
+[[models]]
+id = "qwen/qwen-plus"
+name = "Qwen Plus"
+context = 1000000
+output = 32768
+input = ["text"]
+produces = ["text"]
+release_date = "2024-01-25"
+
+[models.cost]
+input = 0.26
+output = 0.78
+cache_read = 0.052
+cache_write = 0.325
+
+[[models]]
+id = "qwen/qwen3-14b"
+name = "Qwen3 14B"
+context = 40960
+output = 16384
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-04-28"
+
+[models.cost]
+input = 0.12
+output = 0.24

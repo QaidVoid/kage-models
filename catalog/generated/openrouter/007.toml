@@ -6,73 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-4.7-flash"
-name = "GLM-4.7-Flash"
-context = 131072
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-01-19"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.0605
-output = 0.4
-
-[[models]]
-id = "z-ai/glm-5"
-name = "GLM-5"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.0
-output = 3.2
-cache_read = 0.2
-
-[[models]]
-id = "z-ai/glm-5-turbo"
-name = "GLM-5-Turbo"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-03-15"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.2
-output = 4.0
-cache_read = 0.24
-
-[[models]]
-id = "z-ai/glm-5.1"
-name = "GLM-5.1"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-07"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.9394
-output = 2.9524
-cache_read = 0.17446
-
-[[models]]
 id = "z-ai/glm-5.1:tee"
 name = "GLM 5.1 (TEE)"
 context = 202752
@@ -87,7 +20,7 @@ interleaved = "reasoning_content"
 [models.cost]
 input = 0.94
 output = 2.95
-cache_read = 0.141
+cache_read = 0.17014
 
 [[models]]
 id = "z-ai/glm-5.2"
@@ -420,9 +353,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.02
-output = 0.2
-cache_read = 0.001
+input = 0.026
+output = 0.26
+cache_read = 0.0013
 
 [[models]]
 id = "~deepseek/deepseek-flash-latest:tee"
@@ -465,9 +398,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.1386
-output = 0.4158
-cache_read = 0.00441
+input = 0.54912
+output = 1.64736
+cache_read = 0.017472
 
 [[models]]
 id = "~deepseek/deepseek-v4-flash-latest"

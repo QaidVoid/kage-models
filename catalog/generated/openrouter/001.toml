@@ -149,9 +149,9 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.72515
-output = 1.5228
-cache_read = 0.21
+input = 0.60347
+output = 1.5016
+cache_read = 0.22
 
 [[models]]
 id = "deepseek/deepseek-v4-pro-0813"
@@ -178,7 +178,7 @@ cache_read = 0.3
 id = "deepseek/deepseek-v4.1-flash"
 name = "DeepSeek V4.1 Flash"
 context = 1048576
-output = 393216
+output = 384000
 input = [
     "text",
     "image",
@@ -194,9 +194,9 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.12
+input = 0.05
 output = 0.48
-cache_read = 0.0024
+cache_read = 0.018
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017"
@@ -889,9 +889,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.0433
-output = 0.159
-cache_read = 0.011691
+input = 0.032
+output = 0.117
+cache_read = 0.00864
 
 [[models]]
 id = "google/gemma-4-31b-it"

@@ -119,7 +119,7 @@ cache_read = 0.05
 [[models]]
 id = "inclusionai/ling-3.2-flash"
 name = "Ling 3.2 Flash"
-context = 1048576
+context = 262144
 output = 32768
 input = [
     "text",
