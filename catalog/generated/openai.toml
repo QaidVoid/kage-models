@@ -111,100 +111,6 @@ output = 0.6
 cache_read = 0.075
 
 [[models]]
-id = "gpt-5"
-name = "GPT-5"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.125
-
-[[models]]
-id = "gpt-5-mini"
-name = "GPT-5 Mini"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 0.25
-output = 2.0
-cache_read = 0.025
-
-[[models]]
-id = "gpt-5-nano"
-name = "GPT-5 Nano"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 0.05
-output = 0.4
-cache_read = 0.005
-
-[[models]]
-id = "gpt-5-pro"
-name = "GPT-5 Pro"
-context = 400000
-input_limit = 272000
-output = 272000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = ["high"]
-release_date = "2025-10-06"
-
-[models.cost]
-input = 15.0
-output = 120.0
-
-[[models]]
 id = "gpt-5.1"
 name = "GPT-5.1"
 context = 400000
@@ -659,6 +565,35 @@ cache_read = 0.01
 cache_write = 0.125
 
 [[models]]
+id = "gpt-6-luna-healthcare"
+name = "GPT-6 Luna Healthcare"
+context = 1050000
+input_limit = 922000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-11"
+
+[models.cost]
+input = 0.1
+output = 0.5
+cache_read = 0.01
+cache_write = 0.125
+
+[[models]]
 id = "gpt-6-sol"
 name = "GPT-6 Sol"
 context = 1050000
@@ -764,6 +699,35 @@ efforts = [
     "max",
 ]
 release_date = "2026-10-26"
+
+[models.cost]
+input = 1.0
+output = 5.0
+cache_read = 0.05
+cache_write = 1.25
+
+[[models]]
+id = "gpt-6.1-terra-healthcare"
+name = "GPT-6.1 Terra Healthcare"
+context = 1050000
+input_limit = 922000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-11"
 
 [models.cost]
 input = 1.0
@@ -913,6 +877,35 @@ cache_read = 0.4
 cache_write = 10.0
 
 [[models]]
+id = "gpt-6.3-astra-healthcare"
+name = "GPT-6.3 Astra Healthcare"
+context = 1050000
+input_limit = 922000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-11"
+
+[models.cost]
+input = 8.0
+output = 40.0
+cache_read = 0.4
+cache_write = 10.0
+
+[[models]]
 id = "gpt-daybreak-blue-latest"
 name = "Daybreak Blue"
 context = 1050000
@@ -968,47 +961,3 @@ input = 12.5
 output = 75.0
 cache_read = 1.25
 cache_write = 15.625
-
-[[models]]
-id = "o3"
-context = 200000
-output = 100000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-04-16"
-
-[models.cost]
-input = 2.0
-output = 8.0
-cache_read = 0.5
-
-[[models]]
-id = "o3-pro"
-context = 200000
-output = 100000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-06-10"
-
-[models.cost]
-input = 20.0
-output = 80.0

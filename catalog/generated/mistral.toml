@@ -78,7 +78,7 @@ efforts = [
     "none",
     "high",
 ]
-release_date = "2025-03-17"
+release_date = "2026-04-28"
 
 [models.cost]
 input = 1.5

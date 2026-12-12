@@ -6,6 +6,30 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "radixark/daisyrose-27b"
+name = "DaisyRose-27B"
+context = 262144
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "xhigh",
+]
+release_date = "2026-11-18"
+
+[models.cost]
+input = 0.15
+output = 1.875
+cache_read = 0.0375
+
+[[models]]
 id = "recursive/flint-v1.1:free"
 name = "Flint 1.1 (free)"
 context = 262144
@@ -278,7 +302,7 @@ cache_read = 0.003
 id = "thinkingmachines/inkling"
 name = "Inkling"
 context = 1048576
-output = 524288
+output = 262144
 input = [
     "text",
     "image",
@@ -298,9 +322,9 @@ release_date = "2026-07-15"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 1.25
-output = 5.0625
-cache_read = 0.2125
+input = 1.2
+output = 5.0
+cache_read = 0.27
 
 [[models]]
 id = "thinkingmachines/inkling-2-mini"
@@ -377,8 +401,8 @@ release_date = "2026-11-05"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.15
-output = 0.5
+input = 0.3
+output = 1.0
 cache_read = 0.03
 
 [[models]]
@@ -837,20 +861,3 @@ interleaved = "reasoning_content"
 input = 1.2
 output = 4.0
 cache_read = 0.24
-
-[[models]]
-id = "z-ai/glm-5.1"
-name = "GLM-5.1"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-07"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.9394
-output = 2.9524
-cache_read = 0.17446

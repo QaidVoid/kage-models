@@ -130,9 +130,9 @@ efforts = [
 release_date = "2026-12-01"
 
 [models.cost]
-input = 0.765
-output = 2.385
-cache_read = 0.025628
+input = 0.6375
+output = 1.9875
+cache_read = 0.021356
 
 [[models]]
 id = "amazon/nova-2-lite-v1"
