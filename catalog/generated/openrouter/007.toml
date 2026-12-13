@@ -56,9 +56,9 @@ release_date = "2026-06-16"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.007
-output = 5.8
-cache_read = 0.006
+input = 0.62
+output = 2.42
+cache_read = 0.14
 
 [[models]]
 id = "z-ai/glm-5.3"
@@ -607,7 +607,7 @@ cache_read = 0.182
 id = "~moonshotai/kimi-pro-latest"
 name = "Kimi Pro Latest"
 context = 1048576
-output = 943718
+output = 693000
 input = [
     "text",
     "image",
@@ -624,9 +624,9 @@ efforts = [
 release_date = "2026-11-30"
 
 [models.cost]
-input = 0.2403
-output = 8.1523
-cache_read = 0.2
+input = 0.253
+output = 8.1
+cache_read = 0.18
 
 [[models]]
 id = "~openai/gpt-astra-latest"
@@ -812,7 +812,7 @@ release_date = "2026-08-27"
 
 [models.cost]
 input = 0.0356
-output = 0.0784
+output = 0.0815
 cache_read = 0.03
 
 [[models]]

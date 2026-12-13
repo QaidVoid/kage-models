@@ -150,7 +150,7 @@ output = 1.1
 id = "qwen/qwen3-vl-235b-a22b-instruct"
 name = "Qwen3 VL 235B A22B Instruct"
 context = 262144
-output = 32768
+output = 16384
 input = [
     "text",
     "image",
@@ -159,9 +159,9 @@ produces = ["text"]
 release_date = "2025-09-23"
 
 [models.cost]
-input = 0.21
-output = 1.9
-cache_read = 0.1
+input = 0.2
+output = 0.88
+cache_read = 0.11
 
 [[models]]
 id = "qwen/qwen3-vl-30b-a3b-instruct"
@@ -278,7 +278,7 @@ cache_read = 0.05
 id = "qwen/qwen3.5-397b-a17b"
 name = "Qwen3.5 397B-A17B"
 context = 262144
-output = 81920
+output = 64000
 input = [
     "text",
     "image",
@@ -290,9 +290,9 @@ toggle = true
 release_date = "2026-02-15"
 
 [models.cost]
-input = 0.45
-output = 3.0
-cache_read = 0.22
+input = 0.6
+output = 3.6
+cache_read = 0.12
 
 [[models]]
 id = "qwen/qwen3.5-9b"
@@ -751,9 +751,9 @@ efforts = [
 release_date = "2026-12-04"
 
 [models.cost]
-input = 0.039
-output = 0.29
-cache_read = 0.002925
+input = 0.029
+output = 0.175
+cache_read = 0.00145
 
 [[models]]
 id = "qwen/qwen4-max"

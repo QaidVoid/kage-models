@@ -808,9 +808,9 @@ release_date = "2025-12-22"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 0.4
-output = 1.75
-cache_read = 0.08
+input = 0.6
+output = 2.2
+cache_read = 0.11
 
 [[models]]
 id = "z-ai/glm-4.7-flash"
