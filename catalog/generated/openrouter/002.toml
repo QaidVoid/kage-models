@@ -6,6 +6,25 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "google/gemma-4-31b-it:free"
+name = "Gemma 4 31B (free)"
+context = 262144
+output = 32768
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-02"
+
+[models.cost]
+input = 0.0
+output = 0.0
+
+[[models]]
 id = "google/gemma-4-31b-it:tee"
 name = "Gemma 4 31B (TEE)"
 context = 131072
@@ -350,7 +369,7 @@ output = 0.0
 id = "meta/muse-glimmer-30b"
 name = "Muse Glimmer 30B"
 context = 131072
-output = 16384
+output = 131072
 input = [
     "text",
     "image",
@@ -366,9 +385,9 @@ efforts = [
 release_date = "2026-08-10"
 
 [models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.04
+input = 0.13
+output = 0.9
+cache_read = 0.02
 
 [[models]]
 id = "meta/muse-spark-1.1"
@@ -795,16 +814,3 @@ release_date = "2026-04-28"
 [models.cost]
 input = 1.5
 output = 7.5
-
-[[models]]
-id = "mistralai/mistral-nemo"
-name = "Mistral Nemo"
-context = 131072
-output = 16384
-input = ["text"]
-produces = ["text"]
-release_date = "2024-07-18"
-
-[models.cost]
-input = 0.029
-output = 0.03

@@ -152,7 +152,7 @@ cache_read = 0.022
 
 [[models]]
 id = "deepseek-v4.1-flash"
-name = "DeepSeek V4.1 Flash 1017"
+name = "DeepSeek V4.1 Flash 1214"
 context = 1000000
 output = 384000
 input = [
@@ -166,7 +166,7 @@ efforts = [
     "high",
     "max",
 ]
-release_date = "2026-10-17"
+release_date = "2026-12-14"
 interleaved = "reasoning_content"
 
 [models.cost]

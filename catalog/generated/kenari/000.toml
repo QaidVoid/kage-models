@@ -6,8 +6,7 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
-id = "deepseek-v4-1-flash"
-name = "DeepSeek V4.1 Flash"
+id = "deepseek-v4-1-flash-1017"
 context = 1000000
 output = 384000
 input = [
@@ -22,22 +21,21 @@ efforts = [
     "high",
     "max",
 ]
-release_date = "2026-09-10"
+toggle = true
 
 [[models]]
-id = "deepseek-v4-flash"
-name = "DeepSeek V4 Flash"
+id = "deepseek-v4-flash-0731"
 context = 1000000
 output = 384000
 input = ["text"]
 produces = ["text"]
 thinks = true
 efforts = [
+    "none",
     "low",
     "high",
     "max",
 ]
-release_date = "2026-04-24"
 
 [[models]]
 id = "deepseek-v4-pro"
@@ -63,7 +61,6 @@ input = [
     "text",
     "image",
     "pdf",
-    "audio",
     "video",
 ]
 produces = ["text"]

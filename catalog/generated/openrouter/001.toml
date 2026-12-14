@@ -149,9 +149,9 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.89
-output = 1.5069
-cache_read = 0.2
+input = 0.762212
+output = 1.5625
+cache_read = 0.29
 
 [[models]]
 id = "deepseek/deepseek-v4-pro-0813"
@@ -178,7 +178,7 @@ cache_read = 0.3
 id = "deepseek/deepseek-v4.1-flash"
 name = "DeepSeek V4.1 Flash"
 context = 1048576
-output = 393216
+output = 384000
 input = [
     "text",
     "image",
@@ -194,15 +194,15 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.14
-output = 0.42
-cache_read = 0.0042
+input = 0.05
+output = 0.48
+cache_read = 0.018
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
 context = 1048576
-output = 393216
+output = 384000
 input = [
     "text",
     "image",
@@ -218,9 +218,9 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.003
+input = 0.026
+output = 0.26
+cache_read = 0.0013
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
@@ -245,6 +245,30 @@ release_date = "2026-10-17"
 input = 0.3
 output = 1.2
 cache_read = 0.006
+
+[[models]]
+id = "deepseek/deepseek-v4.1-flash-1214"
+name = "DeepSeek V4.1 Flash 1214"
+context = 1048576
+output = 393216
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-14"
+
+[models.cost]
+input = 0.15
+output = 0.6
+cache_read = 0.003
 
 [[models]]
 id = "elorian/glimpse"
@@ -850,9 +874,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.0675
-output = 0.2025
-cache_read = 0.03375
+input = 0.09
+output = 0.27
+cache_read = 0.045
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -911,22 +935,3 @@ release_date = "2026-04-02"
 [models.cost]
 input = 0.2
 output = 0.4
-
-[[models]]
-id = "google/gemma-4-31b-it:free"
-name = "Gemma 4 31B (free)"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-02"
-
-[models.cost]
-input = 0.0
-output = 0.0

@@ -6,6 +6,21 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "qwen/qwen-plus"
+name = "Qwen Plus"
+context = 1000000
+output = 32768
+input = ["text"]
+produces = ["text"]
+release_date = "2024-01-25"
+
+[models.cost]
+input = 0.26
+output = 0.78
+cache_read = 0.052
+cache_write = 0.325
+
+[[models]]
 id = "qwen/qwen3-14b"
 name = "Qwen3 14B"
 context = 40960
@@ -310,9 +325,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.085
-output = 0.125
-cache_read = 0.0765
+input = 0.079
+output = 0.116
+cache_read = 0.071
 
 [[models]]
 id = "qwen/qwen3.5-flash-02-23"
@@ -376,7 +391,7 @@ cache_write = 0.375
 id = "qwen/qwen3.6-27b"
 name = "Qwen3.6 27B"
 context = 262144
-output = 65536
+output = 81920
 input = [
     "text",
     "image",
@@ -388,9 +403,8 @@ toggle = true
 release_date = "2026-04-22"
 
 [models.cost]
-input = 0.249
-output = 2.43
-cache_read = 0.09462
+input = 0.32
+output = 3.2
 
 [[models]]
 id = "qwen/qwen3.6-27b:tee"
@@ -529,10 +543,10 @@ toggle = true
 release_date = "2026-06-02"
 
 [models.cost]
-input = 0.2208
-output = 0.8808
-cache_read = 0.0448
-cache_write = 0.2752
+input = 0.32
+output = 1.28
+cache_read = 0.064
+cache_write = 0.4
 
 [[models]]
 id = "qwen/qwen3.8-2.4t-a95b"
@@ -575,9 +589,9 @@ efforts = [
 release_date = "2026-08-14"
 
 [models.cost]
-input = 0.06
-output = 1.96
-cache_read = 0.059
+input = 0.035
+output = 1.5
+cache_read = 0.0175
 
 [[models]]
 id = "qwen/qwen3.8-27b:tee"
@@ -754,29 +768,3 @@ release_date = "2026-12-04"
 input = 0.029
 output = 0.175
 cache_read = 0.00145
-
-[[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125

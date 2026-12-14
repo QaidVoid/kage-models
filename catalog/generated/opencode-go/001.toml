@@ -243,6 +243,7 @@ output = 262144
 input = [
     "text",
     "image",
+    "video",
 ]
 produces = ["text"]
 thinks = true
