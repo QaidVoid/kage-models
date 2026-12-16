@@ -6,6 +6,32 @@ name = "Fireworks AI"
 api = "https://api.fireworks.ai/inference/v1/"
 
 [[models]]
+id = "accounts/fireworks/routers/ember-1-spot"
+name = "Ember-1 Spot"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-09-22"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.5
+output = 7.5
+cache_read = 0.15
+
+[[models]]
 id = "accounts/fireworks/routers/glm-5p3-fast"
 name = "GLM 5.3 Fast"
 context = 1048572

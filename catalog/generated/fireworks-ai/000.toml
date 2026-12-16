@@ -660,6 +660,31 @@ output = 0.9
 cache_read = 0.0045
 
 [[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot"
+name = "DeepSeek V4.1 Flash 1214 Spot"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.075
+output = 0.3
+cache_read = 0.0015
+
+[[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast"
 name = "DeepSeek V4.1 Flash 1214 Ultra-fast"
 context = 1048576
@@ -708,6 +733,31 @@ interleaved = "reasoning_content"
 input = 0.1875
 output = 0.75
 cache_read = 0.00375
+
+[[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot"
+name = "DeepSeek V4.1 Flash 1214 Spot (US)"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.09375
+output = 0.375
+cache_read = 0.001875
 
 [[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-spot"
@@ -783,29 +833,3 @@ interleaved = "reasoning_content"
 input = 0.225
 output = 0.9
 cache_read = 0.0045
-
-[[models]]
-id = "accounts/fireworks/routers/ember-1-spot"
-name = "Ember-1 Spot"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-09-22"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.5
-output = 7.5
-cache_read = 0.15

@@ -6,6 +6,32 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125
+
+[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose-27B"
 context = 262144
@@ -190,6 +216,19 @@ output = 6.0
 cache_read = 0.3
 
 [[models]]
+id = "scaledown/toolcall-fast:free"
+name = "Toolcall Fast (free)"
+context = 100000
+output = 90000
+input = ["text"]
+produces = ["text"]
+release_date = "2026-12-15"
+
+[models.cost]
+input = 0.0
+output = 0.0
+
+[[models]]
 id = "scaledown/toolcall:free"
 name = "Toolcall (free)"
 context = 1000000
@@ -232,7 +271,7 @@ id = "stepfun/step-5"
 name = "Step 5"
 context = 1048576
 input_limit = 1000000
-output = 64000
+output = 65536
 input = [
     "text",
     "image",
@@ -401,8 +440,8 @@ release_date = "2026-11-05"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.3
-output = 1.0
+input = 0.15
+output = 0.5
 cache_read = 0.03
 
 [[models]]
@@ -453,9 +492,9 @@ efforts = [
 release_date = "2026-12-03"
 
 [models.cost]
-input = 0.01
-output = 0.04
-cache_read = 0.001
+input = 0.03
+output = 0.12
+cache_read = 0.003
 
 [[models]]
 id = "upstage/solar-pro-4-contributor"
@@ -827,37 +866,3 @@ interleaved = "reasoning_details"
 [models.cost]
 input = 0.0605
 output = 0.4
-
-[[models]]
-id = "z-ai/glm-5"
-name = "GLM-5"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.0
-output = 3.2
-cache_read = 0.2
-
-[[models]]
-id = "z-ai/glm-5-turbo"
-name = "GLM-5-Turbo"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-03-15"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.2
-output = 4.0
-cache_read = 0.24

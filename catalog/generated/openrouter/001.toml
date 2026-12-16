@@ -149,8 +149,8 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.77585
-output = 1.5863
+input = 0.888188
+output = 1.5082
 cache_read = 0.2
 
 [[models]]
@@ -170,9 +170,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.55
-output = 2.0
-cache_read = 0.3
+input = 0.66
+output = 1.98
+cache_read = 0.022
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
@@ -218,9 +218,9 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.036
-output = 0.5
-cache_read = 0.01
+input = 0.045
+output = 0.25
+cache_read = 0.0025
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
