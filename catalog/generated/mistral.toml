@@ -367,6 +367,7 @@ release_date = "2025-07-15"
 [models.cost]
 input = 0.1
 output = 0.3
+cache_read = 0.01
 
 [[models]]
 id = "voxtral-small-latest"
@@ -384,6 +385,7 @@ release_date = "2025-07-15"
 [models.cost]
 input = 0.1
 output = 0.3
+cache_read = 0.01
 
 [[models]]
 id = "zai-glm-5-3"

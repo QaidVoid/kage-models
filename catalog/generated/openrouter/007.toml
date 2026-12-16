@@ -6,23 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-5-turbo"
-name = "GLM-5-Turbo"
-context = 202752
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-03-15"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.2
-output = 4.0
-cache_read = 0.24
-
-[[models]]
 id = "z-ai/glm-5.1"
 name = "GLM-5.1"
 context = 204800
@@ -117,9 +100,9 @@ efforts = [
 release_date = "2026-08-26"
 
 [models.cost]
-input = 0.042
-output = 0.184
-cache_read = 0.041
+input = 0.074
+output = 0.24
+cache_read = 0.02
 
 [[models]]
 id = "z-ai/glm-5.3-flash:tee"
@@ -831,7 +814,7 @@ cache_read = 0.5
 id = "~z-ai/glm-flash-latest"
 name = "GLM Flash Latest"
 context = 1048576
-output = 943718
+output = 131072
 input = [
     "text",
     "image",
@@ -847,9 +830,9 @@ efforts = [
 release_date = "2026-08-27"
 
 [models.cost]
-input = 0.042
-output = 0.184
-cache_read = 0.041
+input = 0.074
+output = 0.24
+cache_read = 0.02
 
 [[models]]
 id = "~z-ai/glm-flash-latest:tee"

@@ -56,6 +56,31 @@ output = 1.2
 cache_read = 0.006
 
 [[models]]
+id = "accounts/fireworks/models/deepseek-v4p1-flash-1214"
+name = "DeepSeek V4.1 Flash 1214"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.15
+output = 0.6
+cache_read = 0.003
+
+[[models]]
 id = "accounts/fireworks/models/ember-1"
 name = "Ember-1"
 context = 1048576
@@ -635,6 +660,56 @@ output = 0.9
 cache_read = 0.0045
 
 [[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast"
+name = "DeepSeek V4.1 Flash 1214 Ultra-fast"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.375
+output = 1.5
+cache_read = 0.0075
+
+[[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us"
+name = "DeepSeek V4.1 Flash 1214 (US)"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.1875
+output = 0.75
+cache_read = 0.00375
+
+[[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-spot"
 name = "DeepSeek V4.1 Flash Spot"
 context = 1000000
@@ -734,24 +809,3 @@ interleaved = "reasoning_content"
 input = 1.5
 output = 7.5
 cache_read = 0.15
-
-[[models]]
-id = "accounts/fireworks/routers/glm-5p3-fast"
-name = "GLM 5.3 Fast"
-context = 1048572
-output = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-14"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 2.1
-output = 6.6
-cache_read = 0.39

@@ -6,32 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125
-
-[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose-27B"
 context = 262144
@@ -87,9 +61,9 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.25
+input = 0.3
 output = 1.0
-cache_read = 0.05
+cache_read = 0.04
 
 [[models]]
 id = "rekaai/reka-edge"
@@ -834,9 +808,9 @@ release_date = "2025-12-22"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 0.6
-output = 2.2
-cache_read = 0.11
+input = 0.4
+output = 1.75
+cache_read = 0.08
 
 [[models]]
 id = "z-ai/glm-4.7-flash"
@@ -870,3 +844,20 @@ interleaved = "reasoning_content"
 input = 1.0
 output = 3.2
 cache_read = 0.2
+
+[[models]]
+id = "z-ai/glm-5-turbo"
+name = "GLM-5-Turbo"
+context = 202752
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-03-15"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.2
+output = 4.0
+cache_read = 0.24

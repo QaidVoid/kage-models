@@ -6,6 +6,27 @@ name = "Fireworks AI"
 api = "https://api.fireworks.ai/inference/v1/"
 
 [[models]]
+id = "accounts/fireworks/routers/glm-5p3-fast"
+name = "GLM 5.3 Fast"
+context = 1048572
+output = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 2.1
+output = 6.6
+cache_read = 0.39
+
+[[models]]
 id = "accounts/fireworks/routers/glm-5p3-flash-flex"
 name = "GLM 5.3 Flash Flex"
 context = 1048573

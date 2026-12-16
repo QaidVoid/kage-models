@@ -6,6 +6,26 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
+id = "grok-4-7"
+name = "Grok 4.7"
+context = 500000
+output = 500000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-09-21"
+
+[[models]]
 id = "hy4"
 name = "Hy4"
 context = 1048576
@@ -34,6 +54,11 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]
 release_date = "2026-11-16"
 
 [[models]]
@@ -47,6 +72,12 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
 release_date = "2026-04-20"
 
 [[models]]
@@ -113,11 +144,18 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
 toggle = true
 release_date = "2026-09-22"
 
 [[models]]
 id = "mimo-v2-6-pro"
+name = "MiMo-V2.6-Pro"
 context = 1048576
 output = 131072
 input = [
@@ -128,6 +166,13 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
+release_date = "2026-09-22"
 
 [[models]]
 id = "minimax-m3"
@@ -141,6 +186,12 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
 release_date = "2026-06-01"
 
 [[models]]
@@ -367,10 +418,17 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
 release_date = "2026-06-02"
 
 [[models]]
 id = "qwen3-8-flash"
+name = "Qwen3.8 Flash"
 context = 1000000
 output = 131072
 input = [
@@ -380,6 +438,13 @@ input = [
 ]
 produces = ["text"]
 thinks = true
+efforts = [
+    "none",
+    "low",
+    "medium",
+    "high",
+]
+release_date = "2026-08-26"
 
 [[models]]
 id = "qwen4-35b-a3b-uncensored"

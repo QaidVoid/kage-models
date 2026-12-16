@@ -81,26 +81,6 @@ output = 0.063
 cache_read = 0.0042
 
 [[models]]
-id = "inclusionai/ling-3.0-flash-vl"
-name = "Ling 3.0 Flash VL"
-context = 131072
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-09-10"
-
-[models.cost]
-input = 0.06
-output = 0.18
-cache_read = 0.012
-
-[[models]]
 id = "inclusionai/ling-3.1-flash"
 name = "Ling 3.1 Flash"
 context = 1048576
@@ -112,9 +92,9 @@ toggle = true
 release_date = "2026-09-29"
 
 [models.cost]
-input = 0.3
-output = 0.9
-cache_read = 0.06
+input = 0.075
+output = 0.225
+cache_read = 0.015
 
 [[models]]
 id = "inclusionai/ling-3.2-air"
@@ -814,3 +794,16 @@ release_date = "2026-04-28"
 [models.cost]
 input = 1.5
 output = 7.5
+
+[[models]]
+id = "mistralai/mistral-nemo"
+name = "Mistral Nemo"
+context = 131072
+output = 16384
+input = ["text"]
+produces = ["text"]
+release_date = "2024-07-18"
+
+[models.cost]
+input = 0.029
+output = 0.03
