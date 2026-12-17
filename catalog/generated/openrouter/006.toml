@@ -6,32 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen4-max"
-name = "Qwen4 Max"
-context = 1000000
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "xhigh",
-]
-release_date = "2026-11-16"
-
-[models.cost]
-input = 1.425
-output = 4.275
-cache_read = 0.07125
-cache_write = 1.78125
-
-[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose-27B"
 context = 262144
@@ -87,7 +61,7 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.3
+input = 0.26
 output = 1.0
 cache_read = 0.04
 
@@ -866,3 +840,20 @@ interleaved = "reasoning_details"
 [models.cost]
 input = 0.0605
 output = 0.4
+
+[[models]]
+id = "z-ai/glm-5"
+name = "GLM-5"
+context = 204800
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-02-12"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.0
+output = 3.2
+cache_read = 0.2

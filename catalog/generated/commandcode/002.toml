@@ -113,19 +113,6 @@ efforts = [
 ]
 
 [[models]]
-id = "subquadratic/subq-savant-1.4:free"
-name = "SubQ Savant 1.4"
-context = 4194304
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-
-[[models]]
 id = "tencent/hy3-paid"
 name = "Tencent Hy3"
 context = 262144

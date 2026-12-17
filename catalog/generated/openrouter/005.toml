@@ -137,20 +137,21 @@ cache_read = 0.07
 id = "qwen/qwen3-next-80b-a3b-instruct"
 name = "Qwen3-Next 80B-A3B Instruct"
 context = 262144
-output = 16384
+output = 32768
 input = ["text"]
 produces = ["text"]
 release_date = "2025-09"
 
 [models.cost]
-input = 0.09
+input = 0.1
 output = 1.1
+cache_read = 0.07
 
 [[models]]
 id = "qwen/qwen3-vl-235b-a22b-instruct"
 name = "Qwen3 VL 235B A22B Instruct"
 context = 262144
-output = 16384
+output = 32768
 input = [
     "text",
     "image",
@@ -159,9 +160,9 @@ produces = ["text"]
 release_date = "2025-09-23"
 
 [models.cost]
-input = 0.2
-output = 0.88
-cache_read = 0.11
+input = 0.21
+output = 1.9
+cache_read = 0.1
 
 [[models]]
 id = "qwen/qwen3-vl-30b-a3b-instruct"
@@ -278,7 +279,7 @@ cache_read = 0.0325
 id = "qwen/qwen3.5-397b-a17b"
 name = "Qwen3.5 397B-A17B"
 context = 262144
-output = 64000
+output = 81920
 input = [
     "text",
     "image",
@@ -290,9 +291,9 @@ toggle = true
 release_date = "2026-02-15"
 
 [models.cost]
-input = 0.6
-output = 3.6
-cache_read = 0.12
+input = 0.45
+output = 3.0
+cache_read = 0.22
 
 [[models]]
 id = "qwen/qwen3.5-9b"
@@ -310,9 +311,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.078
-output = 0.114
-cache_read = 0.07
+input = 0.085
+output = 0.125
+cache_read = 0.0765
 
 [[models]]
 id = "qwen/qwen3.5-flash-02-23"
@@ -628,29 +629,6 @@ cache_read = 0.016
 cache_write = 0.2
 
 [[models]]
-id = "qwen/qwen3.8-flash-next"
-name = "Qwen3.8 Flash Next"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-08-27"
-
-[models.budget]
-min = 0
-
-[models.cost]
-input = 0.15
-output = 0.5
-cache_read = 0.03
-
-[[models]]
 id = "qwen/qwen3.8-max-0902"
 name = "Qwen3.8 Max 0902"
 context = 1000000
@@ -748,9 +726,8 @@ efforts = [
 release_date = "2026-12-04"
 
 [models.cost]
-input = 0.024
-output = 0.144
-cache_read = 0.0012
+input = 0.02
+output = 0.15
 
 [[models]]
 id = "qwen/qwen4-35b-a3b:tee"
@@ -776,3 +753,29 @@ release_date = "2026-12-04"
 input = 0.029
 output = 0.175
 cache_read = 0.00145
+
+[[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125

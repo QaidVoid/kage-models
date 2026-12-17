@@ -266,9 +266,9 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.003
+input = 0.034
+output = 0.46
+cache_read = 0.009
 
 [[models]]
 id = "elorian/glimpse"
