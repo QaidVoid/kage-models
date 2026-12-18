@@ -6,6 +6,31 @@ name = "Fireworks AI"
 api = "https://api.fireworks.ai/inference/v1/"
 
 [[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-us"
+name = "DeepSeek V4.1 Flash (US)"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-09-10"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.45
+output = 1.8
+cache_read = 0.009
+
+[[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot"
 name = "DeepSeek V4.1 Flash Spot (US)"
 context = 1048576

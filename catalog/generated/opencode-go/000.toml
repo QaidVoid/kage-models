@@ -536,7 +536,8 @@ cache_read = 0.042
 [[models]]
 id = "iceman-contributor-free"
 name = "Iceman Contributor Free"
-context = 262144
+context = 1048576
+input_limit = 917504
 output = 131072
 input = ["text"]
 produces = ["text"]

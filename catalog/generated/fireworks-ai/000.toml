@@ -686,6 +686,56 @@ output = 0.9
 cache_read = 0.0045
 
 [[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex"
+name = "DeepSeek V4.1 Flash 1214 Flex"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.075
+output = 0.6
+cache_read = 0.0
+
+[[models]]
+id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot"
+name = "DeepSeek V4.1 Flash 1214 Flex Spot"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+toggle = true
+release_date = "2026-12-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.0375
+output = 0.3
+cache_read = 0.0
+
+[[models]]
 id = "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot"
 name = "DeepSeek V4.1 Flash 1214 Spot"
 context = 1048576
@@ -809,28 +859,3 @@ interleaved = "reasoning_content"
 input = 0.15
 output = 0.6
 cache_read = 0.003
-
-[[models]]
-id = "accounts/fireworks/routers/deepseek-v4p1-flash-us"
-name = "DeepSeek V4.1 Flash (US)"
-context = 1048576
-output = 384000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-09-10"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.45
-output = 1.8
-cache_read = 0.009

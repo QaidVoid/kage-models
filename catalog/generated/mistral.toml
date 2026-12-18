@@ -194,6 +194,54 @@ output = 0.15
 cache_read = 0.015
 
 [[models]]
+id = "mistral-5-flash"
+name = "Mistral 5 Flash"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.21
+output = 0.6
+cache_read = 0.025
+
+[[models]]
+id = "mistral-5-nano"
+name = "Mistral 5 Nano"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.105
+output = 0.3
+cache_read = 0.0125
+
+[[models]]
 id = "mistral-large-2512"
 name = "Mistral Large 3"
 context = 262144
@@ -452,4 +500,4 @@ release_date = "2026-11-23"
 [models.cost]
 input = 1.4
 output = 4.4
-cache_read = 0.14
+cache_read = 0.18

@@ -39,7 +39,7 @@ output = 1.0
 id = "deepseek/deepseek-v3.2"
 name = "DeepSeek V3.2"
 context = 163840
-output = 65536
+output = 64000
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -47,9 +47,9 @@ toggle = true
 release_date = "2025-12-01"
 
 [models.cost]
-input = 0.28
-output = 0.42
-cache_read = 0.028
+input = 0.26
+output = 0.38
+cache_read = 0.13
 
 [[models]]
 id = "deepseek/deepseek-v3.2-exp"
@@ -218,9 +218,9 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.045
-output = 0.25
-cache_read = 0.0025
+input = 0.1
+output = 0.4
+cache_read = 0.002
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
@@ -269,6 +269,30 @@ release_date = "2026-12-14"
 input = 0.034
 output = 0.46
 cache_read = 0.009
+
+[[models]]
+id = "deepseek/deepseek-v4.1-flash-1214:tee"
+name = "DeepSeek V4.1 Flash 1214 (TEE)"
+context = 1048576
+output = 384000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-14"
+
+[models.cost]
+input = 0.6
+output = 1.45
+cache_read = 0.01
 
 [[models]]
 id = "elorian/glimpse"
@@ -874,9 +898,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.09
-output = 0.27
-cache_read = 0.045
+input = 0.032878
+output = 0.120553
+cache_read = 0.009225
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -913,25 +937,6 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.032
-output = 0.117
-cache_read = 0.00864
-
-[[models]]
-id = "google/gemma-4-31b-it"
-name = "Gemma 4 31B IT"
-context = 262144
-output = 16384
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-02"
-
-[models.cost]
-input = 0.2
-output = 0.4
+input = 0.04
+output = 0.146
+cache_read = 0.0108

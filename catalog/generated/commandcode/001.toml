@@ -361,6 +361,32 @@ efforts = [
 ]
 
 [[models]]
+id = "mistral/mistral-5-flash"
+name = "Mistral 5 Flash"
+context = 1048576
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+
+[[models]]
+id = "mistral/mistral-5-nano"
+name = "Mistral 5 Nano"
+context = 1048576
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+
+[[models]]
 id = "mistral/mistral-large-4"
 name = "Mistral Large 4"
 context = 524288
@@ -425,24 +451,4 @@ efforts = [
     "low",
     "high",
     "max",
-]
-
-[[models]]
-id = "nvidia/nemotron-3-ultra-550b-a55b"
-name = "Nemotron 3 Ultra"
-context = 1000000
-input = ["text"]
-produces = ["text"]
-
-[[models]]
-id = "nvidia/nemotron-3.5-super-vl"
-name = "Nemotron 3.5 Super VL"
-context = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
 ]

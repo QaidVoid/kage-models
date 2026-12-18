@@ -6,6 +6,25 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "google/gemma-4-31b-it"
+name = "Gemma 4 31B IT"
+context = 262144
+output = 16384
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-04-02"
+
+[models.cost]
+input = 0.2
+output = 0.4
+
+[[models]]
 id = "google/gemma-4-31b-it:free"
 name = "Gemma 4 31B (free)"
 context = 262144
@@ -40,9 +59,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.096
-output = 0.296
-cache_read = 0.05664
+input = 0.12
+output = 0.37
+cache_read = 0.0708
 
 [[models]]
 id = "ibm-granite/granite-4.2-8b"
@@ -424,33 +443,6 @@ output = 4.25
 cache_read = 0.15
 
 [[models]]
-id = "meta/muse-spark-1.2-contributor"
-name = "Muse Spark 1.2 Contributor"
-context = 1048576
-output = 943718
-input = [
-    "text",
-    "image",
-    "pdf",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-08-21"
-
-[models.cost]
-input = 0.1
-output = 0.2
-cache_read = 0.002
-
-[[models]]
 id = "meta/muse-spark-1.3"
 name = "Muse Spark 1.3"
 context = 1048576
@@ -477,34 +469,6 @@ release_date = "2026-09-02"
 input = 1.25
 output = 4.25
 cache_read = 0.15
-
-[[models]]
-id = "meta/muse-spark-1.3-contributor"
-name = "Muse Spark 1.3 Contributor"
-context = 1048576
-output = 943718
-input = [
-    "text",
-    "image",
-    "pdf",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-02"
-
-[models.cost]
-input = 0.1
-output = 0.2
-cache_read = 0.002
 
 [[models]]
 id = "meta/muse-spark-open"
@@ -641,7 +605,7 @@ cache_read = 0.0075
 [[models]]
 id = "minimax/minimax-m4"
 name = "MiniMax-M4"
-context = 1000000
+context = 1048576
 output = 524288
 input = [
     "text",
@@ -733,6 +697,52 @@ output = 0.15
 cache_read = 0.015
 
 [[models]]
+id = "mistralai/mistral-5-flash"
+name = "Mistral 5 Flash"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.084
+output = 0.24
+cache_read = 0.01
+
+[[models]]
+id = "mistralai/mistral-5-nano"
+name = "Mistral 5 Nano"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.042
+output = 0.12
+cache_read = 0.005
+
+[[models]]
 id = "mistralai/mistral-large-2512"
 name = "Mistral Large 3"
 context = 262144
@@ -794,16 +804,3 @@ release_date = "2026-04-28"
 [models.cost]
 input = 1.5
 output = 7.5
-
-[[models]]
-id = "mistralai/mistral-nemo"
-name = "Mistral Nemo"
-context = 131072
-output = 16384
-input = ["text"]
-produces = ["text"]
-release_date = "2024-07-18"
-
-[models.cost]
-input = 0.029
-output = 0.03

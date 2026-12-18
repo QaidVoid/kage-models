@@ -6,6 +6,32 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "qwen/qwen4-max"
+name = "Qwen4 Max"
+context = 1000000
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-16"
+
+[models.cost]
+input = 1.425
+output = 4.275
+cache_read = 0.07125
+cache_write = 1.78125
+
+[[models]]
 id = "radixark/daisyrose-27b"
 name = "DaisyRose-27B"
 context = 262144
@@ -25,9 +51,9 @@ efforts = [
 release_date = "2026-11-18"
 
 [models.cost]
-input = 0.15
-output = 1.875
-cache_read = 0.0375
+input = 0.2
+output = 2.5
+cache_read = 0.05
 
 [[models]]
 id = "recursive/flint-v1.1:free"
@@ -61,9 +87,9 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.26
-output = 1.0
-cache_read = 0.04
+input = 0.125
+output = 0.4
+cache_read = 0.015
 
 [[models]]
 id = "rekaai/reka-edge"
@@ -362,9 +388,9 @@ release_date = "2026-11-20"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.075
-output = 0.3
-cache_read = 0.015
+input = 0.02475
+output = 0.099
+cache_read = 0.01176
 
 [[models]]
 id = "thinkingmachines/inkling-2-mini:tee"
@@ -388,9 +414,9 @@ efforts = [
 release_date = "2026-11-20"
 
 [models.cost]
-input = 0.0241
-output = 0.0965
-cache_read = 0.011399
+input = 0.06
+output = 0.24
+cache_read = 0.02838
 
 [[models]]
 id = "thinkingmachines/inkling-2-small"
@@ -821,9 +847,9 @@ release_date = "2025-12-22"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 0.4
-output = 1.75
-cache_read = 0.08
+input = 0.6
+output = 2.2
+cache_read = 0.11
 
 [[models]]
 id = "z-ai/glm-4.7-flash"
@@ -840,20 +866,3 @@ interleaved = "reasoning_details"
 [models.cost]
 input = 0.0605
 output = 0.4
-
-[[models]]
-id = "z-ai/glm-5"
-name = "GLM-5"
-context = 204800
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.0
-output = 3.2
-cache_read = 0.2
