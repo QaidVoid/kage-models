@@ -487,8 +487,32 @@ output = 4.5
 cache_read = 0.075
 
 [[models]]
-id = "accounts/fireworks/models/ultramarine-1-flash-us"
+id = "accounts/fireworks/models/ultramarine-1-flash"
 name = "Ultramarine 1 Flash"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-12"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.15
+output = 0.5
+cache_read = 0.03
+
+[[models]]
+id = "accounts/fireworks/models/ultramarine-1-flash-us"
+name = "Ultramarine 1 Flash (legacy -us ID)"
 context = 1048576
 output = 131072
 input = [

@@ -6,6 +6,269 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "minimax/minimax-m2.7"
+name = "MiniMax-M2.7"
+context = 196608
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-03-18"
+
+[models.cost]
+input = 0.6
+output = 1.8
+
+[[models]]
+id = "minimax/minimax-m3"
+name = "MiniMax-M3"
+context = 1048576
+output = 512000
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-06-01"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.06
+
+[[models]]
+id = "minimax/minimax-m3.1-flash"
+name = "MiniMax-M3.1-Flash"
+context = 1048576
+output = 524288
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-10-19"
+
+[models.cost]
+input = 0.075
+output = 0.3
+cache_read = 0.0075
+
+[[models]]
+id = "minimax/minimax-m4"
+name = "MiniMax-M4"
+context = 1048576
+output = 524288
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-03"
+
+[models.cost]
+input = 0.8
+output = 3.1
+cache_read = 0.05
+
+[[models]]
+id = "mistralai/codestral-2508"
+name = "Codestral 25.08"
+context = 256000
+output = 204800
+input = [
+    "text",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2025-07-30"
+
+[models.cost]
+input = 0.3
+output = 0.9
+cache_read = 0.03
+
+[[models]]
+id = "mistralai/ministral-14b-2512"
+name = "Ministral 3 14B 2512"
+context = 262144
+output = 209715
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-12-02"
+
+[models.cost]
+input = 0.2
+output = 0.2
+cache_read = 0.02
+
+[[models]]
+id = "mistralai/ministral-3b-2512"
+name = "Ministral 3 3B 2512"
+context = 131072
+output = 104857
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-12-02"
+
+[models.cost]
+input = 0.1
+output = 0.1
+cache_read = 0.01
+
+[[models]]
+id = "mistralai/ministral-8b-2512"
+name = "Ministral 3 8B 2512"
+context = 262144
+output = 209715
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-12-02"
+
+[models.cost]
+input = 0.15
+output = 0.15
+cache_read = 0.015
+
+[[models]]
+id = "mistralai/mistral-5-flash"
+name = "Mistral 5 Flash"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.084
+output = 0.24
+cache_read = 0.01
+
+[[models]]
+id = "mistralai/mistral-5-nano"
+name = "Mistral 5 Nano"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.042
+output = 0.12
+cache_read = 0.005
+
+[[models]]
+id = "mistralai/mistral-large-2512"
+name = "Mistral Large 3"
+context = 262144
+output = 209715
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2025-12-02"
+
+[models.cost]
+input = 0.5
+output = 1.5
+cache_read = 0.05
+
+[[models]]
+id = "mistralai/mistral-large-4-0"
+name = "Mistral Large 4"
+context = 1048576
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]
+release_date = "2026-10-05"
+
+[models.cost]
+input = 0.7
+output = 2.1
+cache_read = 0.07
+
+[[models]]
+id = "mistralai/mistral-medium-3-5"
+name = "Mistral Medium 3.5"
+context = 262144
+output = 209715
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "high",
+]
+release_date = "2026-04-28"
+
+[models.cost]
+input = 1.5
+output = 7.5
+
+[[models]]
 id = "mistralai/mistral-nemo"
 name = "Mistral Nemo"
 context = 131072
@@ -199,6 +462,32 @@ output = 8.1
 cache_read = 0.155
 
 [[models]]
+id = "moonshotai/kimi-k3:tee"
+name = "Kimi K3 (TEE)"
+context = 1048576
+output = 65535
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-07-16"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 1.85
+output = 9.5
+cache_read = 0.140045
+
+[[models]]
 id = "motif-technologies/motif-3"
 name = "Motif 3"
 context = 262144
@@ -213,6 +502,25 @@ release_date = "2026-11-02"
 input = 0.3
 output = 1.2
 cache_read = 0.06
+
+[[models]]
+id = "nex-agi/nex-ic"
+name = "Nex-IC"
+context = 262144
+output = 235929
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-12-17"
+
+[models.cost]
+input = 0.6
+output = 2.4
+cache_read = 0.012
 
 [[models]]
 id = "nvidia/nemotron-3-nano-30b-a3b"
@@ -308,8 +616,8 @@ output = 0.0
 [[models]]
 id = "nvidia/nemotron-3.5-lightning"
 name = "Nemotron 3.5 Lightning 30B A3B"
-context = 1048576
-output = 262144
+context = 262144
+output = 65536
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -317,9 +625,9 @@ toggle = true
 release_date = "2026-08-11"
 
 [models.cost]
-input = 0.03
-output = 0.15
-cache_read = 0.006
+input = 0.02
+output = 0.096
+cache_read = 0.01
 
 [[models]]
 id = "nvidia/nemotron-3.5-lightning:free"
@@ -392,426 +700,3 @@ release_date = "2025-04-14"
 input = 2.0
 output = 8.0
 cache_read = 0.5
-
-[[models]]
-id = "openai/gpt-4.1-mini"
-name = "GPT-4.1 mini"
-context = 1047576
-output = 32768
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2025-04-14"
-
-[models.cost]
-input = 0.4
-output = 1.6
-cache_read = 0.1
-
-[[models]]
-id = "openai/gpt-4.1-nano"
-name = "GPT-4.1 nano"
-context = 1047576
-output = 32768
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2025-04-14"
-
-[models.cost]
-input = 0.1
-output = 0.4
-cache_read = 0.03
-
-[[models]]
-id = "openai/gpt-4o"
-name = "GPT-4o"
-context = 128000
-output = 16384
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-05-13"
-
-[models.cost]
-input = 2.5
-output = 10.0
-cache_read = 1.25
-
-[[models]]
-id = "openai/gpt-4o-2024-05-13"
-name = "GPT-4o (2024-05-13)"
-context = 128000
-output = 4096
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-05-13"
-
-[models.cost]
-input = 5.0
-output = 15.0
-
-[[models]]
-id = "openai/gpt-4o-2024-08-06"
-name = "GPT-4o (2024-08-06)"
-context = 128000
-output = 16384
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-08-06"
-
-[models.cost]
-input = 2.5
-output = 10.0
-cache_read = 1.25
-
-[[models]]
-id = "openai/gpt-4o-2024-11-20"
-name = "GPT-4o (2024-11-20)"
-context = 128000
-output = 16384
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-11-20"
-
-[models.cost]
-input = 2.5
-output = 10.0
-cache_read = 1.25
-
-[[models]]
-id = "openai/gpt-4o-mini"
-name = "GPT-4o mini"
-context = 128000
-output = 16384
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-07-18"
-
-[models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.075
-
-[[models]]
-id = "openai/gpt-4o-mini-2024-07-18"
-name = "GPT-4o-mini (2024-07-18)"
-context = 128000
-output = 16384
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2024-07-18"
-
-[models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.075
-
-[[models]]
-id = "openai/gpt-5"
-name = "GPT-5"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.125
-
-[[models]]
-id = "openai/gpt-5-mini"
-name = "GPT-5 Mini"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 0.25
-output = 2.0
-cache_read = 0.03
-
-[[models]]
-id = "openai/gpt-5-nano"
-name = "GPT-5 Nano"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-08-07"
-
-[models.cost]
-input = 0.05
-output = 0.4
-cache_read = 0.01
-
-[[models]]
-id = "openai/gpt-5.1"
-name = "GPT-5.1"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-11-13"
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.125
-
-[[models]]
-id = "openai/gpt-5.1-codex"
-name = "GPT-5.1 Codex"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-11-13"
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.13
-
-[[models]]
-id = "openai/gpt-5.1-codex-max"
-name = "GPT-5.1 Codex Max"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2025-11-13"
-
-[models.cost]
-input = 1.25
-output = 10.0
-cache_read = 0.125
-
-[[models]]
-id = "openai/gpt-5.1-codex-mini"
-name = "GPT-5.1 Codex mini"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2025-11-13"
-
-[models.cost]
-input = 0.25
-output = 2.0
-cache_read = 0.03
-
-[[models]]
-id = "openai/gpt-5.2"
-name = "GPT-5.2"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2025-12-11"
-
-[models.cost]
-input = 1.75
-output = 14.0
-cache_read = 0.175
-
-[[models]]
-id = "openai/gpt-5.2-codex"
-name = "GPT-5.2 Codex"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2025-12-11"
-
-[models.cost]
-input = 1.75
-output = 14.0
-cache_read = 0.175
-
-[[models]]
-id = "openai/gpt-5.2-pro"
-name = "GPT-5.2 Pro"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2025-12-11"
-
-[models.cost]
-input = 21.0
-output = 168.0
-
-[[models]]
-id = "openai/gpt-5.3-codex"
-name = "GPT-5.3 Codex"
-context = 400000
-input_limit = 272000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-02-05"
-
-[models.cost]
-input = 1.75
-output = 14.0
-cache_read = 0.175

@@ -582,6 +582,34 @@ output = 2.5
 cache_read = 0.03
 
 [[models]]
+id = "gemini-helium"
+name = "Gemini Helium"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-18"
+
+[models.cost]
+input = 1.5
+output = 7.5
+cache_read = 0.075
+
+[[models]]
 id = "gemini-pro-latest"
 name = "Gemini Pro Latest"
 context = 1048576
