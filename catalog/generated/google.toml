@@ -125,9 +125,9 @@ min = 128
 max = 32768
 
 [models.cost]
-input = 0.75
-output = 3.75
-cache_read = 0.075
+input = 1.5
+output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "gemini-3-flash-preview"
@@ -182,32 +182,6 @@ release_date = "2026-05-07"
 input = 0.25
 output = 1.5
 cache_read = 0.025
-
-[[models]]
-id = "gemini-3.1-flash-lite-image"
-name = "Nano Banana 2 Lite"
-context = 65536
-output = 4096
-input = [
-    "text",
-    "image",
-    "pdf",
-    "video",
-]
-produces = [
-    "text",
-    "image",
-]
-thinks = true
-efforts = [
-    "minimal",
-    "high",
-]
-release_date = "2026-06-30"
-
-[models.cost]
-input = 0.25
-output = 1.5
 
 [[models]]
 id = "gemini-3.1-flash-live-preview"
@@ -366,9 +340,9 @@ efforts = [
 release_date = "2026-07-21"
 
 [models.cost]
-input = 0.75
-output = 3.75
-cache_read = 0.075
+input = 1.5
+output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "gemini-3.7-flash"
@@ -392,9 +366,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.75
-output = 3.75
-cache_read = 0.075
+input = 1.5
+output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "gemini-3.8-flash"
@@ -418,9 +392,9 @@ efforts = [
 release_date = "2026-09-02"
 
 [models.cost]
-input = 0.75
-output = 3.75
-cache_read = 0.075
+input = 1.5
+output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "gemini-4-argon"
@@ -550,9 +524,9 @@ efforts = [
 release_date = "2026-09-02"
 
 [models.cost]
-input = 0.75
-output = 3.75
-cache_read = 0.075
+input = 1.5
+output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "gemini-flash-lite-latest"

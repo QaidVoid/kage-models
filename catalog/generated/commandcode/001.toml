@@ -452,3 +452,10 @@ efforts = [
     "high",
     "max",
 ]
+
+[[models]]
+id = "nvidia/nemotron-3-ultra-550b-a55b"
+name = "Nemotron 3 Ultra"
+context = 1000000
+input = ["text"]
+produces = ["text"]

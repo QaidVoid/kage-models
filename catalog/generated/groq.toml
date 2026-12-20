@@ -5,32 +5,6 @@
 name = "Groq"
 
 [[models]]
-id = "llama-3.1-8b-instant"
-name = "Llama 3.1 8B"
-context = 131072
-output = 131072
-input = ["text"]
-produces = ["text"]
-release_date = "2024-07-23"
-
-[models.cost]
-input = 0.05
-output = 0.08
-
-[[models]]
-id = "llama-3.3-70b-versatile"
-name = "Llama 3.3 70B"
-context = 131072
-output = 32768
-input = ["text"]
-produces = ["text"]
-release_date = "2024-12-06"
-
-[models.cost]
-input = 0.59
-output = 0.79
-
-[[models]]
 id = "openai/gpt-oss-120b"
 name = "GPT OSS 120B"
 context = 131072

@@ -293,6 +293,27 @@ output = 4.4
 cache_read = 0.26
 
 [[models]]
+id = "glm-5.3-fast"
+name = "GLM-5.3 Fast"
+context = 1000000
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-20"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 2.8
+output = 8.8
+cache_read = 0.52
+
+[[models]]
 id = "glm-5.3-flash"
 name = "GLM-5.3-Flash"
 context = 1000000
@@ -599,18 +620,27 @@ cache_read = 0.2
 cache_write = 2.0
 
 [[models]]
-id = "longcat-2.0"
-name = "LongCat-2.0"
-context = 1000000
-output = 131072
-input = ["text"]
+id = "kimi-k3.1-pro-fast"
+name = "Kimi K3.1 Pro Fast"
+context = 1048576
+output = 1048576
+input = [
+    "text",
+    "image",
+    "video",
+]
 produces = ["text"]
 thinks = true
-toggle = true
-release_date = "2026-06-30"
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-20"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.006
+input = 4.0
+output = 20.0
+cache_read = 0.4
+cache_write = 4.0

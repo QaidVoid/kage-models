@@ -130,7 +130,7 @@ output = 0.15
 id = "google/gemma-3-27b-it"
 name = "Gemma 3 27B IT"
 context = 131072
-output = 16384
+output = 131072
 input = [
     "text",
     "image",
@@ -140,7 +140,8 @@ release_date = "2025-03-12"
 
 [models.cost]
 input = 0.08
-output = 0.16
+output = 0.45
+cache_read = 0.04
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it"
@@ -561,6 +562,31 @@ output = 0.35
 cache_read = 0.002
 
 [[models]]
+id = "meta/muse-glimmer-1.5"
+name = "Muse Glimmer 1.5"
+context = 1048576
+output = 1048576
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-18"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.04
+
+[[models]]
 id = "meta/muse-glimmer-30b"
 name = "Muse Glimmer 30B"
 context = 131072
@@ -721,19 +747,3 @@ release_date = "2026-10-12"
 input = 4.0
 output = 20.0
 cache_read = 0.2
-
-[[models]]
-id = "minimax/minimax-m2.5"
-name = "MiniMax-M2.5"
-context = 65536
-output = 65536
-input = ["text"]
-produces = ["text"]
-thinks = true
-release_date = "2026-02-12"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.06

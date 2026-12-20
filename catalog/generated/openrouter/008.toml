@@ -6,6 +6,26 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "z-ai/glm-5.3"
+name = "GLM-5.3"
+context = 1048576
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-14"
+
+[models.cost]
+input = 0.0697
+output = 1.4
+cache_read = 0.0689
+
+[[models]]
 id = "z-ai/glm-5.3-flash"
 name = "GLM-5.3-Flash"
 context = 1048576
@@ -316,7 +336,7 @@ release_date = "2026-09-14"
 
 [models.cost]
 input = 0.034
-output = 0.75
+output = 0.6
 cache_read = 0.0165
 
 [[models]]
