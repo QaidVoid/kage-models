@@ -6,6 +6,27 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "z-ai/glm-5.2"
+name = "GLM-5.2"
+context = 1048576
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "high",
+    "xhigh",
+]
+release_date = "2026-06-16"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.62
+output = 2.42
+cache_read = 0.14
+
+[[models]]
 id = "z-ai/glm-5.3"
 name = "GLM-5.3"
 context = 1048576
@@ -594,7 +615,7 @@ cache_read = 0.140045
 id = "~moonshotai/kimi-pro-latest"
 name = "Kimi Pro Latest"
 context = 1048576
-output = 693000
+output = 943718
 input = [
     "text",
     "image",

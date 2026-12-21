@@ -329,6 +329,32 @@ output = 0.5
 cache_read = 0.03
 
 [[models]]
+id = "thinkingmachines/inkling-2-small:tee"
+name = "Inkling 2 Small (TEE)"
+context = 524288
+output = 262144
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "max",
+]
+release_date = "2026-11-05"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.3
+output = 1.0
+cache_read = 0.03
+
+[[models]]
 id = "thinkingmachines/inkling-small"
 name = "Inkling Small"
 context = 524288
@@ -737,7 +763,7 @@ cache_read = 0.12
 id = "z-ai/glm-5.1"
 name = "GLM-5.1"
 context = 204800
-output = 65535
+output = 128000
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -746,9 +772,9 @@ release_date = "2026-04-07"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.94
-output = 2.95
-cache_read = 0.17014
+input = 0.966
+output = 3.036
+cache_read = 0.1794
 
 [[models]]
 id = "z-ai/glm-5.1:tee"
@@ -763,27 +789,6 @@ release_date = "2026-04-07"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.94
-output = 2.95
-cache_read = 0.17014
-
-[[models]]
-id = "z-ai/glm-5.2"
-name = "GLM-5.2"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-    "xhigh",
-]
-release_date = "2026-06-16"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.62
-output = 2.42
-cache_read = 0.14
+input = 1.25
+output = 4.0
+cache_read = 0.2

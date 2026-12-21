@@ -131,7 +131,7 @@ cache_read = 0.05625
 id = "qwen/qwen3.5-35b-a3b"
 name = "Qwen3.5 35B-A3B"
 context = 262144
-output = 65536
+output = 131072
 input = [
     "text",
     "image",
@@ -143,9 +143,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.15
-output = 1.0
-cache_read = 0.05
+input = 0.065
+output = 0.75
+cache_read = 0.0325
 
 [[models]]
 id = "qwen/qwen3.5-397b-a17b"
@@ -183,9 +183,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.06
-output = 0.088
-cache_read = 0.054
+input = 0.075
+output = 0.11
+cache_read = 0.067
 
 [[models]]
 id = "qwen/qwen3.5-flash-02-23"
@@ -301,9 +301,9 @@ toggle = true
 release_date = "2026-04-17"
 
 [models.cost]
-input = 0.117
-output = 0.878
-cache_read = 0.105
+input = 0.12
+output = 0.9
+cache_read = 0.108
 
 [[models]]
 id = "qwen/qwen3.6-flash"
@@ -473,9 +473,9 @@ efforts = [
 release_date = "2026-08-14"
 
 [models.cost]
-input = 0.075
-output = 1.56
-cache_read = 0.0204
+input = 0.04
+output = 1.25
+cache_read = 0.01632
 
 [[models]]
 id = "qwen/qwen3.8-flash"

@@ -130,7 +130,7 @@ output = 0.15
 id = "google/gemma-3-27b-it"
 name = "Gemma 3 27B IT"
 context = 131072
-output = 131072
+output = 16384
 input = [
     "text",
     "image",
@@ -140,8 +140,7 @@ release_date = "2025-03-12"
 
 [models.cost]
 input = 0.08
-output = 0.45
-cache_read = 0.04
+output = 0.16
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it"
@@ -159,9 +158,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.05625
-output = 0.16875
-cache_read = 0.028125
+input = 0.075
+output = 0.225
+cache_read = 0.0375
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"

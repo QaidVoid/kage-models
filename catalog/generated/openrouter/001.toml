@@ -204,7 +204,7 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.881228
+input = 0.888188
 output = 1.5082
 cache_read = 0.2
 
@@ -249,9 +249,9 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.05
-output = 0.48
-cache_read = 0.018
+input = 0.13
+output = 0.59
+cache_read = 0.002
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017"

@@ -101,9 +101,9 @@ thinks = true
 release_date = "2026-12-01"
 
 [models.cost]
-input = 0.78
-output = 2.34
-cache_read = 0.02574
+input = 1.0
+output = 3.0
+cache_read = 0.03
 
 [[models]]
 id = "amazon/ergo-1.0:tee"

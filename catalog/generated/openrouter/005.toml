@@ -657,8 +657,9 @@ produces = ["text"]
 release_date = "2025-07-21"
 
 [models.cost]
-input = 0.09
-output = 0.55
+input = 0.14
+output = 0.8
+cache_read = 0.05
 
 [[models]]
 id = "qwen/qwen3-30b-a3b"

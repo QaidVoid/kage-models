@@ -373,7 +373,7 @@ cache_read = 0.01
 id = "moonshotai/kimi-k2.5"
 name = "Kimi K2.5"
 context = 262144
-output = 131072
+output = 262144
 input = [
     "text",
     "image",
@@ -387,6 +387,7 @@ interleaved = "reasoning_details"
 [models.cost]
 input = 0.6
 output = 3.0
+cache_read = 0.1
 
 [[models]]
 id = "moonshotai/kimi-k2.6"
@@ -455,7 +456,7 @@ cache_read = 0.182
 id = "moonshotai/kimi-k3.1-pro"
 name = "Kimi K3.1 Pro"
 context = 1048576
-output = 770000
+output = 1048576
 input = [
     "text",
     "image",
@@ -632,7 +633,7 @@ output = 0.0
 id = "nvidia/nemotron-3.5-lightning"
 name = "Nemotron 3.5 Lightning 30B A3B"
 context = 262144
-output = 65536
+output = 262144
 input = ["text"]
 produces = ["text"]
 thinks = true
@@ -640,9 +641,9 @@ toggle = true
 release_date = "2026-08-11"
 
 [models.cost]
-input = 0.02
-output = 0.096
-cache_read = 0.01
+input = 0.025
+output = 0.1
+cache_read = 0.005
 
 [[models]]
 id = "nvidia/nemotron-3.5-lightning:free"
