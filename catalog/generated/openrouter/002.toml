@@ -746,3 +746,19 @@ release_date = "2026-10-12"
 input = 4.0
 output = 20.0
 cache_read = 0.2
+
+[[models]]
+id = "minimax/minimax-m2.5"
+name = "MiniMax-M2.5"
+context = 65536
+output = 65536
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-02-12"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.06

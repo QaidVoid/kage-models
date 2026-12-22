@@ -6,53 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen3-next-80b-a3b-instruct"
-name = "Qwen3-Next 80B-A3B Instruct"
-context = 262144
-output = 32768
-input = ["text"]
-produces = ["text"]
-release_date = "2025-09"
-
-[models.cost]
-input = 0.1
-output = 1.1
-cache_read = 0.07
-
-[[models]]
-id = "qwen/qwen3-vl-235b-a22b-instruct"
-name = "Qwen3 VL 235B A22B Instruct"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-release_date = "2025-09-23"
-
-[models.cost]
-input = 0.21
-output = 1.9
-cache_read = 0.1
-
-[[models]]
-id = "qwen/qwen3-vl-30b-a3b-instruct"
-name = "Qwen3 VL 30B A3B Instruct"
-context = 262144
-output = 16384
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-release_date = "2025-10-04"
-
-[models.cost]
-input = 0.15
-output = 0.6
-
-[[models]]
 id = "qwen/qwen3-vl-8b-instruct"
 name = "Qwen3 VL 8B Instruct"
 context = 262144
@@ -183,9 +136,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.075
-output = 0.11
-cache_read = 0.067
+input = 0.085
+output = 0.125
+cache_read = 0.0765
 
 [[models]]
 id = "qwen/qwen3.5-flash-02-23"
@@ -742,3 +695,97 @@ release_date = "2025-12-08"
 [models.cost]
 input = 1.0
 output = 3.0
+
+[[models]]
+id = "sakana/fugu-max"
+name = "Fugu Max"
+context = 1000000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-09-11"
+
+[models.cost]
+input = 2.0
+output = 6.0
+cache_read = 0.25
+
+[[models]]
+id = "sakana/fugu-ultra"
+name = "Fugu Ultra"
+context = 1000000
+output = 128000
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-06-15"
+
+[models.cost]
+input = 5.0
+output = 30.0
+cache_read = 0.5
+
+[[models]]
+id = "sakana/fugu-ultra-v2"
+name = "Fugu Ultra v2"
+context = 1000000
+output = 128000
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-09-11"
+
+[models.cost]
+input = 5.0
+output = 30.0
+cache_read = 0.5
+
+[[models]]
+id = "sakana/sakana-namazu"
+name = "Sakana Namazu"
+context = 262144
+output = 65536
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "high",
+]
+release_date = "2026-08-03"
+
+[models.cost]
+input = 1.9
+output = 6.0
+cache_read = 0.3

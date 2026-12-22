@@ -6,22 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "minimax/minimax-m2.5"
-name = "MiniMax-M2.5"
-context = 65536
-output = 65536
-input = ["text"]
-produces = ["text"]
-thinks = true
-release_date = "2026-02-12"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.06
-
-[[models]]
 id = "minimax/minimax-m2.7"
 name = "MiniMax-M2.7"
 context = 196608
@@ -85,7 +69,7 @@ cache_read = 0.0075
 id = "minimax/minimax-m4"
 name = "MiniMax-M4"
 context = 1048576
-output = 524288
+output = 262144
 input = [
     "text",
     "image",
@@ -473,9 +457,34 @@ efforts = [
 release_date = "2026-10-23"
 
 [models.cost]
-input = 0.207
-output = 8.1
-cache_read = 0.155
+input = 0.2298
+output = 8.991
+cache_read = 0.17205
+
+[[models]]
+id = "moonshotai/kimi-k3.1-pro:tee"
+name = "Kimi K3.1 Pro (TEE)"
+context = 1048576
+output = 1048576
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-10-23"
+
+[models.cost]
+input = 4.0
+output = 20.0
+cache_read = 0.4
 
 [[models]]
 id = "moonshotai/kimi-k3:tee"
@@ -698,3 +707,21 @@ release_date = "2026-10-15"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "openai/gpt-4.1"
+name = "GPT-4.1"
+context = 1047576
+output = 32768
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2025-04-14"
+
+[models.cost]
+input = 2.0
+output = 8.0
+cache_read = 0.5

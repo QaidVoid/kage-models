@@ -6,96 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-5.2"
-name = "GLM-5.2"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-    "xhigh",
-]
-release_date = "2026-06-16"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.62
-output = 2.42
-cache_read = 0.14
-
-[[models]]
-id = "z-ai/glm-5.3"
-name = "GLM-5.3"
-context = 1048576
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-14"
-
-[models.cost]
-input = 0.0697
-output = 1.4
-cache_read = 0.0689
-
-[[models]]
-id = "z-ai/glm-5.3-flash"
-name = "GLM-5.3-Flash"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-26"
-
-[models.cost]
-input = 0.042
-output = 0.184
-cache_read = 0.041
-
-[[models]]
-id = "z-ai/glm-5.3-flash:tee"
-name = "GLM 5.3 Flash (TEE)"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-26"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.08
-output = 0.5
-cache_read = 0.012
-
-[[models]]
 id = "z-ai/glm-5.3-flashx"
 name = "GLM-5.3-FlashX"
 context = 1048576
@@ -182,6 +92,27 @@ interleaved = "reasoning_content"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "z-ai/glm-5.3:tee"
+name = "GLM 5.3 (TEE)"
+context = 1048576
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-14"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.8
+output = 5.75
+cache_read = 0.45
 
 [[models]]
 id = "z-ai/glm-5.4"
@@ -357,8 +288,8 @@ release_date = "2026-09-14"
 
 [models.cost]
 input = 0.034
-output = 0.6
-cache_read = 0.0165
+output = 0.46
+cache_read = 0.009
 
 [[models]]
 id = "~deepseek/deepseek-flash-latest:tee"
@@ -605,6 +536,7 @@ efforts = [
     "max",
 ]
 release_date = "2026-04-27"
+interleaved = "reasoning_details"
 
 [models.cost]
 input = 1.85
@@ -632,9 +564,34 @@ efforts = [
 release_date = "2026-11-30"
 
 [models.cost]
-input = 0.207
-output = 8.1
-cache_read = 0.155
+input = 0.2298
+output = 8.991
+cache_read = 0.17205
+
+[[models]]
+id = "~moonshotai/kimi-pro-latest:tee"
+name = "Kimi Pro Latest (TEE)"
+context = 1048576
+output = 943718
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-30"
+
+[models.cost]
+input = 4.0
+output = 20.0
+cache_read = 0.4
 
 [[models]]
 id = "~openai/gpt-astra-latest"
@@ -818,9 +775,9 @@ efforts = [
 release_date = "2026-08-27"
 
 [models.cost]
-input = 0.042
-output = 0.184
-cache_read = 0.041
+input = 0.11
+output = 0.6
+cache_read = 0.02
 
 [[models]]
 id = "~z-ai/glm-flash-latest:tee"
@@ -869,3 +826,23 @@ release_date = "2026-08-19"
 input = 1.4
 output = 4.4
 cache_read = 0.26
+
+[[models]]
+id = "~z-ai/glm-latest:tee"
+name = "GLM Latest (TEE)"
+context = 1048576
+output = 943718
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-19"
+
+[models.cost]
+input = 1.8
+output = 5.75
+cache_read = 0.45

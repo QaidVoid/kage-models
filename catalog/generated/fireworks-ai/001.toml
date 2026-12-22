@@ -173,9 +173,9 @@ release_date = "2026-08-26"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.15
-output = 0.5
-cache_read = 0.03
+input = 0.375
+output = 1.25
+cache_read = 0.075
 
 [[models]]
 id = "accounts/fireworks/routers/glm-5p3-flash-us"

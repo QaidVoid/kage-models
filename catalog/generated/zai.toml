@@ -75,7 +75,7 @@ cache_write = 0.0
 [[models]]
 id = "glm-4.5v"
 name = "GLM-4.5V"
-context = 64000
+context = 65536
 output = 16384
 input = [
     "text",

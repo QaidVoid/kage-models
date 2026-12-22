@@ -6,100 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "sakana/fugu-max"
-name = "Fugu Max"
-context = 1000000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-11"
-
-[models.cost]
-input = 2.0
-output = 6.0
-cache_read = 0.25
-
-[[models]]
-id = "sakana/fugu-ultra"
-name = "Fugu Ultra"
-context = 1000000
-output = 128000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-06-15"
-
-[models.cost]
-input = 5.0
-output = 30.0
-cache_read = 0.5
-
-[[models]]
-id = "sakana/fugu-ultra-v2"
-name = "Fugu Ultra v2"
-context = 1000000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-11"
-
-[models.cost]
-input = 5.0
-output = 30.0
-cache_read = 0.5
-
-[[models]]
-id = "sakana/sakana-namazu"
-name = "Sakana Namazu"
-context = 262144
-output = 65536
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "high",
-]
-release_date = "2026-08-03"
-
-[models.cost]
-input = 1.9
-output = 6.0
-cache_read = 0.3
-
-[[models]]
 id = "scaledown/toolcall-fast:free"
 name = "Toolcall Fast (free)"
 context = 100000
@@ -176,6 +82,33 @@ release_date = "2026-12-01"
 input = 1.0
 output = 2.7
 cache_read = 0.1
+
+[[models]]
+id = "subquadratic/subq-savant-1.5"
+name = "SubQ Savant 1.5"
+context = 4194304
+output = 32768
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-21"
+
+[models.cost]
+input = 0.05
+output = 0.25
+cache_read = 0.005
 
 [[models]]
 id = "tencent/hy4"
@@ -792,3 +725,93 @@ interleaved = "reasoning_content"
 input = 1.25
 output = 4.0
 cache_read = 0.2
+
+[[models]]
+id = "z-ai/glm-5.2"
+name = "GLM-5.2"
+context = 1048576
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "high",
+    "xhigh",
+]
+release_date = "2026-06-16"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.62
+output = 2.42
+cache_read = 0.14
+
+[[models]]
+id = "z-ai/glm-5.3"
+name = "GLM-5.3"
+context = 1048576
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-14"
+
+[models.cost]
+input = 0.0774
+output = 1.554
+cache_read = 0.0765
+
+[[models]]
+id = "z-ai/glm-5.3-flash"
+name = "GLM-5.3-Flash"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+
+[models.cost]
+input = 0.11
+output = 0.6
+cache_read = 0.02
+
+[[models]]
+id = "z-ai/glm-5.3-flash:tee"
+name = "GLM 5.3 Flash (TEE)"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.08
+output = 0.5
+cache_read = 0.012

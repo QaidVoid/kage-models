@@ -6,64 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "openai/gpt-6-sol"
-name = "GPT-6 Sol"
-context = 1050000
-input_limit = 922000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-22"
-
-[models.cost]
-input = 2.0
-output = 10.0
-cache_read = 0.2
-cache_write = 2.5
-
-[[models]]
-id = "openai/gpt-6-sol-pro"
-name = "GPT-6 Sol Pro"
-context = 1050000
-input_limit = 922000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-09-22"
-
-[models.cost]
-input = 2.0
-output = 10.0
-cache_read = 0.2
-cache_write = 2.5
-
-[[models]]
 id = "openai/gpt-6.1-sol"
 name = "GPT-6.1 Sol"
 context = 1050000
@@ -389,9 +331,8 @@ efforts = [
 release_date = "2025-08-05"
 
 [models.cost]
-input = 0.037
-output = 0.17
-cache_read = 0.0185
+input = 0.09
+output = 0.36
 
 [[models]]
 id = "openai/gpt-oss-20b"
@@ -760,3 +701,50 @@ release_date = "2026-02-03"
 input = 0.12
 output = 0.8
 cache_read = 0.07
+
+[[models]]
+id = "qwen/qwen3-next-80b-a3b-instruct"
+name = "Qwen3-Next 80B-A3B Instruct"
+context = 262144
+output = 32768
+input = ["text"]
+produces = ["text"]
+release_date = "2025-09"
+
+[models.cost]
+input = 0.1
+output = 1.1
+cache_read = 0.07
+
+[[models]]
+id = "qwen/qwen3-vl-235b-a22b-instruct"
+name = "Qwen3 VL 235B A22B Instruct"
+context = 262144
+output = 32768
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-09-23"
+
+[models.cost]
+input = 0.21
+output = 1.9
+cache_read = 0.1
+
+[[models]]
+id = "qwen/qwen3-vl-30b-a3b-instruct"
+name = "Qwen3 VL 30B A3B Instruct"
+context = 262144
+output = 16384
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-10-04"
+
+[models.cost]
+input = 0.15
+output = 0.6
