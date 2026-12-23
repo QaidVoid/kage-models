@@ -6,20 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "minimax/minimax-m2.7"
-name = "MiniMax-M2.7"
-context = 196608
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-release_date = "2026-03-18"
-
-[models.cost]
-input = 0.6
-output = 1.8
-
-[[models]]
 id = "minimax/minimax-m3"
 name = "MiniMax-M3"
 context = 1048576
@@ -457,9 +443,9 @@ efforts = [
 release_date = "2026-10-23"
 
 [models.cost]
-input = 0.2298
-output = 8.991
-cache_read = 0.17205
+input = 1.41
+output = 7.087
+cache_read = 0.141
 
 [[models]]
 id = "moonshotai/kimi-k3.1-pro:tee"
@@ -545,22 +531,6 @@ release_date = "2026-12-17"
 [models.cost]
 input = 0.6
 output = 2.4
-cache_read = 0.012
-
-[[models]]
-id = "nvidia/nemotron-3-nano-30b-a3b"
-name = "Nemotron 3 Nano 30B A3B"
-context = 262144
-output = 262144
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2025-12-15"
-
-[models.cost]
-input = 0.06
-output = 0.24
 cache_read = 0.012
 
 [[models]]
@@ -725,3 +695,39 @@ release_date = "2025-04-14"
 input = 2.0
 output = 8.0
 cache_read = 0.5
+
+[[models]]
+id = "openai/gpt-4.1-mini"
+name = "GPT-4.1 mini"
+context = 1047576
+output = 32768
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2025-04-14"
+
+[models.cost]
+input = 0.4
+output = 1.6
+cache_read = 0.1
+
+[[models]]
+id = "openai/gpt-4.1-nano"
+name = "GPT-4.1 nano"
+context = 1047576
+output = 32768
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2025-04-14"
+
+[models.cost]
+input = 0.1
+output = 0.4
+cache_read = 0.03

@@ -280,22 +280,6 @@ output = 0.15
 cache_read = 0.015
 
 [[models]]
-id = "inclusionai/ling-3.0-flash"
-name = "Ling 3.0 Flash"
-context = 262144
-output = 32768
-input = ["text"]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-07-23"
-
-[models.cost]
-input = 0.021
-output = 0.063
-cache_read = 0.0042
-
-[[models]]
 id = "inclusionai/ling-3.1-flash"
 name = "Ling 3.1 Flash"
 context = 1048576
@@ -530,6 +514,7 @@ release_date = "2026-11-09"
 input = 0.1
 output = 0.5
 cache_read = 0.004
+cache_write = 0.125
 
 [[models]]
 id = "meta/muse-ember-1.1"
@@ -762,3 +747,17 @@ interleaved = "reasoning_details"
 input = 0.3
 output = 1.2
 cache_read = 0.06
+
+[[models]]
+id = "minimax/minimax-m2.7"
+name = "MiniMax-M2.7"
+context = 196608
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-03-18"
+
+[models.cost]
+input = 0.6
+output = 1.8

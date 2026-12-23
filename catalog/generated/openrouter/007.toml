@@ -6,32 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "scaledown/toolcall-fast:free"
-name = "Toolcall Fast (free)"
-context = 100000
-output = 90000
-input = ["text"]
-produces = ["text"]
-release_date = "2026-12-15"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
-id = "scaledown/toolcall:free"
-name = "Toolcall (free)"
-context = 1000000
-output = 900000
-input = ["text"]
-produces = ["text"]
-release_date = "2026-12-01"
-
-[models.cost]
-input = 0.0
-output = 0.0
-
-[[models]]
 id = "stepfun/step-3.7-flash"
 name = "Step 3.7 Flash"
 context = 256000
@@ -205,9 +179,9 @@ release_date = "2026-11-20"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.02475
-output = 0.099
-cache_read = 0.01176
+input = 0.06
+output = 0.24
+cache_read = 0.012
 
 [[models]]
 id = "thinkingmachines/inkling-2-mini:tee"
@@ -787,9 +761,9 @@ efforts = [
 release_date = "2026-08-26"
 
 [models.cost]
-input = 0.11
-output = 0.6
-cache_read = 0.02
+input = 0.075
+output = 0.25
+cache_read = 0.015
 
 [[models]]
 id = "z-ai/glm-5.3-flash:tee"
@@ -815,3 +789,51 @@ interleaved = "reasoning_details"
 input = 0.08
 output = 0.5
 cache_read = 0.012
+
+[[models]]
+id = "z-ai/glm-5.3-flashx"
+name = "GLM-5.3-FlashX"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-09-18"
+
+[models.cost]
+input = 0.37
+output = 1.25
+cache_read = 0.075
+
+[[models]]
+id = "z-ai/glm-5.3-flashx-legal"
+name = "GLM-5.3-FlashX-Legal"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-02"
+
+[models.cost]
+input = 0.37
+output = 1.25
+cache_read = 0.075

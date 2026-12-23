@@ -318,7 +318,7 @@ cache_read = 0.006
 id = "deepseek/deepseek-v4.1-flash-1214"
 name = "DeepSeek V4.1 Flash 1214"
 context = 1048576
-output = 384000
+output = 393216
 input = [
     "text",
     "image",
@@ -334,9 +334,9 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.034
-output = 0.46
-cache_read = 0.009
+input = 0.15
+output = 0.6
+cache_read = 0.003
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214:tee"

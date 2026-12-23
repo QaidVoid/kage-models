@@ -6,23 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen3-vl-8b-instruct"
-name = "Qwen3 VL 8B Instruct"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-release_date = "2025-10-15"
-
-[models.cost]
-input = 0.25
-output = 0.75
-cache_read = 0.12
-
-[[models]]
 id = "qwen/qwen3.5-122b-a10b"
 name = "Qwen3.5 122B-A10B"
 context = 262144
@@ -84,7 +67,7 @@ cache_read = 0.05625
 id = "qwen/qwen3.5-35b-a3b"
 name = "Qwen3.5 35B-A3B"
 context = 262144
-output = 131072
+output = 65536
 input = [
     "text",
     "image",
@@ -96,9 +79,9 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.065
-output = 0.75
-cache_read = 0.0325
+input = 0.15
+output = 1.0
+cache_read = 0.05
 
 [[models]]
 id = "qwen/qwen3.5-397b-a17b"
@@ -409,7 +392,7 @@ cache_read = 0.059
 id = "qwen/qwen3.8-27b:tee"
 name = "Qwen3.8 27B (TEE)"
 context = 262144
-output = 65536
+output = 131072
 input = [
     "text",
     "image",
@@ -789,3 +772,16 @@ release_date = "2026-08-03"
 input = 1.9
 output = 6.0
 cache_read = 0.3
+
+[[models]]
+id = "scaledown/toolcall:free"
+name = "Toolcall (free)"
+context = 1000000
+output = 900000
+input = ["text"]
+produces = ["text"]
+release_date = "2026-12-01"
+
+[models.cost]
+input = 0.0
+output = 0.0
