@@ -356,6 +356,16 @@ input = 0.0
 output = 0.0
 
 [[models]]
+id = "openrouter/pareto-code"
+name = "Pareto Code Router"
+context = 2000000
+output = 200000
+input = ["text"]
+produces = ["text"]
+thinks = true
+release_date = "2026-04-21"
+
+[[models]]
 id = "particle-ai/particle-1"
 name = "Particle-1"
 context = 1048576
@@ -717,20 +727,3 @@ release_date = "2025-10-04"
 [models.cost]
 input = 0.15
 output = 0.6
-
-[[models]]
-id = "qwen/qwen3-vl-8b-instruct"
-name = "Qwen3 VL 8B Instruct"
-context = 262144
-output = 32768
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-release_date = "2025-10-15"
-
-[models.cost]
-input = 0.25
-output = 0.75
-cache_read = 0.12

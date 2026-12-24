@@ -198,7 +198,7 @@ release_date = "2026-08-21"
 [models.cost]
 input = 0.2156
 output = 0.6468
-cache_read = 0.00686
+cache_read = 0.0069
 
 [[models]]
 id = "deepseek/deepseek-v4-pro"
@@ -217,8 +217,8 @@ release_date = "2026-04-24"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.888188
-output = 1.5082
+input = 0.89
+output = 1.5016
 cache_read = 0.2
 
 [[models]]
@@ -288,13 +288,13 @@ release_date = "2026-10-17"
 [models.cost]
 input = 0.098
 output = 0.294
-cache_read = 0.00294
+cache_read = 0.0029
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
 name = "DeepSeek V4.1 Flash 1017 (TEE)"
 context = 1048576
-output = 384000
+output = 65536
 input = [
     "text",
     "image",
@@ -310,15 +310,15 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.3
-output = 1.2
-cache_read = 0.006
+input = 0.21
+output = 1.1
+cache_read = 0.0021
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214"
 name = "DeepSeek V4.1 Flash 1214"
 context = 1048576
-output = 393216
+output = 384000
 input = [
     "text",
     "image",
@@ -334,15 +334,15 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.003
+input = 0.02
+output = 0.1
+cache_read = 0.018
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214:tee"
 name = "DeepSeek V4.1 Flash 1214 (TEE)"
 context = 1048576
-output = 393216
+output = 65536
 input = [
     "text",
     "image",
@@ -358,9 +358,9 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.55
-output = 1.4
-cache_read = 0.077
+input = 0.21
+output = 1.1
+cache_read = 0.0021
 
 [[models]]
 id = "elorian/glimpse"

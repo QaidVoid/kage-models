@@ -75,26 +75,6 @@ efforts = [
 release_date = "2026-04-24"
 
 [[models]]
-id = "gemini-3-8-flash"
-name = "Gemini 3.8 Flash"
-context = 1048576
-output = 65536
-input = [
-    "text",
-    "image",
-    "pdf",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2026-09-02"
-
-[[models]]
 id = "gemini-4-carbon"
 name = "Gemini 4 Carbon"
 context = 1048576
@@ -158,6 +138,29 @@ efforts = [
     "xhigh",
 ]
 release_date = "2026-11-18"
+
+[[models]]
+id = "gemini-helium"
+name = "Gemini Helium"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-12-18"
 
 [[models]]
 id = "glm-5-3"

@@ -443,9 +443,9 @@ efforts = [
 release_date = "2026-10-23"
 
 [models.cost]
-input = 1.41
-output = 7.087
-cache_read = 0.141
+input = 0.3
+output = 8.0
+cache_read = 0.15
 
 [[models]]
 id = "moonshotai/kimi-k3.1-pro:tee"

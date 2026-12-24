@@ -514,7 +514,6 @@ release_date = "2026-11-09"
 input = 0.1
 output = 0.5
 cache_read = 0.004
-cache_write = 0.125
 
 [[models]]
 id = "meta/muse-ember-1.1"

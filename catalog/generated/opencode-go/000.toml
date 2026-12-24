@@ -512,7 +512,7 @@ cache_read = 0.042
 
 [[models]]
 id = "hy4-flash"
-name = "Hy4 flash"
+name = "Hy4.1 flash"
 context = 1048576
 input_limit = 983040
 output = 65536
@@ -644,3 +644,29 @@ input = 4.0
 output = 20.0
 cache_read = 0.4
 cache_write = 4.0
+
+[[models]]
+id = "kimi-k3.2-flash"
+name = "Kimi K3.2 Flash"
+context = 1048576
+output = 1048576
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-22"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.006
+cache_write = 0.3
