@@ -158,6 +158,7 @@ cache_read = 0.0015
 id = "tencent/hy4.1-flash"
 name = "Hy4.1 flash"
 context = 1048576
+input_limit = 983040
 output = 65536
 input = [
     "text",
@@ -308,34 +309,6 @@ interleaved = "reasoning_content"
 input = 0.3
 output = 1.0
 cache_read = 0.03
-
-[[models]]
-id = "thinkingmachines/inkling-small"
-name = "Inkling Small"
-context = 524288
-output = 262144
-input = [
-    "text",
-    "image",
-    "audio",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "max",
-]
-release_date = "2026-07-30"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.45
-output = 1.2
-cache_read = 0.1
 
 [[models]]
 id = "upstage/solar-mini-4-5"
@@ -785,9 +758,9 @@ efforts = [
 release_date = "2026-08-14"
 
 [models.cost]
-input = 0.0774
-output = 1.554
-cache_read = 0.0765
+input = 0.45
+output = 2.0
+cache_read = 0.0
 
 [[models]]
 id = "z-ai/glm-5.3-flash"
@@ -812,3 +785,28 @@ release_date = "2026-08-26"
 input = 0.075
 output = 0.25
 cache_read = 0.015
+
+[[models]]
+id = "z-ai/glm-5.3-flash:tee"
+name = "GLM 5.3 Flash (TEE)"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.08
+output = 0.5
+cache_read = 0.012

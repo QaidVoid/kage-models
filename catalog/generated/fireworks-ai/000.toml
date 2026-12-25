@@ -153,6 +153,30 @@ output = 0.5
 cache_read = 0.03
 
 [[models]]
+id = "accounts/fireworks/models/glm-5p4"
+name = "GLM-5.4"
+context = 1048573
+output = 131072
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-23"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 1.4
+output = 4.4
+cache_read = 0.26
+
+[[models]]
 id = "accounts/fireworks/models/hy4-flash"
 name = "Hy4 flash"
 context = 524288
@@ -470,7 +494,7 @@ cache_read = 0.25
 [[models]]
 id = "accounts/fireworks/models/qwen4-max"
 name = "Qwen4 Max"
-context = 262144
+context = 1048573
 output = 262144
 input = [
     "text",
@@ -889,28 +913,3 @@ interleaved = "reasoning_content"
 input = 0.15
 output = 0.6
 cache_read = 0.003
-
-[[models]]
-id = "accounts/fireworks/routers/deepseek-v4p1-flash-us"
-name = "DeepSeek V4.1 Flash (US)"
-context = 1048576
-output = 384000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-09-10"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.45
-output = 1.8
-cache_read = 0.009

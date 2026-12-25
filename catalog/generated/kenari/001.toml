@@ -6,26 +6,6 @@ name = "Kenari"
 api = "https://kenari.id/v1"
 
 [[models]]
-id = "grok-4-6"
-name = "Grok 4.6"
-context = 500000
-output = 500000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-]
-release_date = "2026-08-12"
-
-[[models]]
 id = "grok-4-7"
 name = "Grok 4.7"
 context = 500000
@@ -62,6 +42,20 @@ efforts = [
     "high",
 ]
 release_date = "2026-11-04"
+
+[[models]]
+id = "hy4-1-flash"
+name = "Hy4.1 flash"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = ["high"]
+release_date = "2026-12-24"
 
 [[models]]
 id = "hy4-flash"

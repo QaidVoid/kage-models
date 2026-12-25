@@ -426,7 +426,7 @@ cache_read = 0.2
 id = "gemini-4-carbon"
 name = "Gemini 4 Carbon"
 context = 1048576
-output = 32768
+output = 65536
 input = [
     "text",
     "image",

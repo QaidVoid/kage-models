@@ -218,7 +218,7 @@ interleaved = "reasoning_content"
 
 [models.cost]
 input = 0.89
-output = 1.5016
+output = 1.5069
 cache_read = 0.2
 
 [[models]]
@@ -238,9 +238,9 @@ efforts = [
 release_date = "2026-08-13"
 
 [models.cost]
-input = 0.66
-output = 1.98
-cache_read = 0.022
+input = 1.32
+output = 3.96
+cache_read = 0.044
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash"
@@ -318,7 +318,7 @@ cache_read = 0.0021
 id = "deepseek/deepseek-v4.1-flash-1214"
 name = "DeepSeek V4.1 Flash 1214"
 context = 1048576
-output = 384000
+output = 262144
 input = [
     "text",
     "image",
@@ -334,9 +334,9 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.02
-output = 0.1
-cache_read = 0.018
+input = 0.013
+output = 0.21
+cache_read = 0.006
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214:tee"

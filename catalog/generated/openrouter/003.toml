@@ -55,7 +55,7 @@ cache_read = 0.0075
 id = "minimax/minimax-m4"
 name = "MiniMax-M4"
 context = 1048576
-output = 262144
+output = 524288
 input = [
     "text",
     "image",
@@ -494,9 +494,9 @@ release_date = "2026-07-16"
 interleaved = "reasoning_details"
 
 [models.cost]
-input = 1.85
-output = 9.5
-cache_read = 0.140045
+input = 2.3
+output = 12.0
+cache_read = 0.17411
 
 [[models]]
 id = "motif-technologies/motif-3"
