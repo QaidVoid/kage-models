@@ -199,6 +199,28 @@ output = 0.281
 cache_read = 0.003
 
 [[models]]
+id = "accounts/fireworks/models/hy4p1-flash"
+name = "Hy4.1 flash"
+context = 524283
+output = 65536
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+release_date = "2026-12-24"
+interleaved = "reasoning_content"
+
+[models.budget]
+min = 0
+
+[models.cost]
+input = 0.07
+output = 0.281
+cache_read = 0.003
+
+[[models]]
 id = "accounts/fireworks/models/inkling-2-mini"
 name = "Inkling 2 Mini"
 context = 1048576

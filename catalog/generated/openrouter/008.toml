@@ -6,6 +6,55 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
+id = "z-ai/glm-5.3-flash"
+name = "GLM-5.3-Flash"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+
+[models.cost]
+input = 0.075
+output = 0.25
+cache_read = 0.015
+
+[[models]]
+id = "z-ai/glm-5.3-flash:tee"
+name = "GLM 5.3 Flash (TEE)"
+context = 1048576
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-08-26"
+interleaved = "reasoning_details"
+
+[models.cost]
+input = 0.08
+output = 0.5
+cache_read = 0.012
+
+[[models]]
 id = "z-ai/glm-5.3-flashx"
 name = "GLM-5.3-FlashX"
 context = 1048576
@@ -271,7 +320,7 @@ cache_write = 2.5
 id = "~deepseek/deepseek-flash-latest"
 name = "DeepSeek Flash Latest"
 context = 1048576
-output = 262144
+output = 943718
 input = [
     "text",
     "image",
@@ -287,9 +336,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.013
-output = 0.21
-cache_read = 0.006
+input = 0.02
+output = 0.1
+cache_read = 0.018
 
 [[models]]
 id = "~deepseek/deepseek-flash-latest:tee"

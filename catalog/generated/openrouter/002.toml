@@ -158,9 +158,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.075
-output = 0.225
-cache_read = 0.0375
+input = 0.05625
+output = 0.16875
+cache_read = 0.028125
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -218,7 +218,7 @@ release_date = "2026-04-02"
 
 [models.cost]
 input = 0.069
-output = 0.115
+output = 0.116
 cache_read = 0.034
 
 [[models]]
@@ -679,7 +679,7 @@ cache_read = 0.15
 id = "meta/muse-spark-open"
 name = "Muse Spark Open"
 context = 1048576
-output = 131072
+output = 262144
 input = [
     "text",
     "image",
