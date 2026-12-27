@@ -6,55 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-5.3-flash"
-name = "GLM-5.3-Flash"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-26"
-
-[models.cost]
-input = 0.075
-output = 0.25
-cache_read = 0.015
-
-[[models]]
-id = "z-ai/glm-5.3-flash:tee"
-name = "GLM 5.3 Flash (TEE)"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-08-26"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 0.08
-output = 0.5
-cache_read = 0.012
-
-[[models]]
 id = "z-ai/glm-5.3-flashx"
 name = "GLM-5.3-FlashX"
 context = 1048576
@@ -567,32 +518,6 @@ output = 15.9
 cache_read = 0.182
 
 [[models]]
-id = "~moonshotai/kimi-latest:tee"
-name = "Kimi Latest (TEE)"
-context = 1048576
-output = 65535
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "none",
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-04-27"
-interleaved = "reasoning_details"
-
-[models.cost]
-input = 2.3
-output = 12.0
-cache_read = 0.17411
-
-[[models]]
 id = "~moonshotai/kimi-pro-latest"
 name = "Kimi Pro Latest"
 context = 1048576
@@ -621,7 +546,7 @@ cache_read = 0.15
 id = "~moonshotai/kimi-pro-latest:tee"
 name = "Kimi Pro Latest (TEE)"
 context = 1048576
-output = 943718
+output = 65535
 input = [
     "text",
     "image",
@@ -638,9 +563,9 @@ efforts = [
 release_date = "2026-11-30"
 
 [models.cost]
-input = 4.0
-output = 20.0
-cache_read = 0.4
+input = 2.7
+output = 13.5
+cache_read = 0.27
 
 [[models]]
 id = "~openai/gpt-astra-latest"

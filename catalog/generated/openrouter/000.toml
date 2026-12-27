@@ -116,9 +116,9 @@ thinks = true
 release_date = "2026-12-01"
 
 [models.cost]
-input = 0.85
-output = 2.65
-cache_read = 0.028475
+input = 1.6
+output = 5.05
+cache_read = 0.0544
 
 [[models]]
 id = "amazon/nova-2-lite-v1"
@@ -805,3 +805,16 @@ release_date = "2024-08-30"
 [models.cost]
 input = 0.15
 output = 0.6
+
+[[models]]
+id = "cohere/command-r-plus-08-2024"
+name = "Command R+"
+context = 128000
+output = 4000
+input = ["text"]
+produces = ["text"]
+release_date = "2024-08-30"
+
+[models.cost]
+input = 2.5
+output = 10.0

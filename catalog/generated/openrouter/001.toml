@@ -6,19 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "cohere/command-r-plus-08-2024"
-name = "Command R+"
-context = 128000
-output = 4000
-input = ["text"]
-produces = ["text"]
-release_date = "2024-08-30"
-
-[models.cost]
-input = 2.5
-output = 10.0
-
-[[models]]
 id = "cohere/command-r7b-12-2024"
 name = "Command R7B"
 context = 128000
@@ -133,6 +120,22 @@ release_date = "2025-09-29"
 [models.cost]
 input = 0.27
 output = 0.41
+
+[[models]]
+id = "deepseek/deepseek-v3.2:tee"
+name = "DeepSeek V3.2 (TEE)"
+context = 163840
+output = 65536
+input = ["text"]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2025-12-01"
+
+[models.cost]
+input = 1.42
+output = 4.7
+cache_read = 0.2982
 
 [[models]]
 id = "deepseek/deepseek-v4-flash"
@@ -262,9 +265,9 @@ efforts = [
 release_date = "2026-09-10"
 
 [models.cost]
-input = 0.13
-output = 0.59
-cache_read = 0.002
+input = 0.05
+output = 0.24
+cache_read = 0.018
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017"
@@ -286,15 +289,15 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.045
-output = 0.25
-cache_read = 0.0025
+input = 0.04
+output = 0.3
+cache_read = 0.0111
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
 name = "DeepSeek V4.1 Flash 1017 (TEE)"
 context = 1048576
-output = 65536
+output = 384000
 input = [
     "text",
     "image",
@@ -310,9 +313,9 @@ efforts = [
 release_date = "2026-10-17"
 
 [models.cost]
-input = 0.21
-output = 1.1
-cache_read = 0.0021
+input = 0.3
+output = 1.2
+cache_read = 0.006
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214"
@@ -836,3 +839,30 @@ release_date = "2026-11-12"
 input = 1.5
 output = 7.5
 cache_read = 0.075
+
+[[models]]
+id = "google/gemini-4-neon"
+name = "Gemini 4 Neon"
+context = 1048576
+output = 65536
+input = [
+    "text",
+    "image",
+    "pdf",
+    "audio",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+]
+release_date = "2026-11-18"
+
+[models.cost]
+input = 3.0
+output = 15.0
+cache_read = 0.15
