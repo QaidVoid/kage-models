@@ -407,13 +407,6 @@ input = ["text"]
 produces = ["text"]
 
 [[models]]
-id = "moonshotai/Kimi-K2.6"
-name = "Kimi K2.6"
-context = 256000
-input = ["text"]
-produces = ["text"]
-
-[[models]]
 id = "moonshotai/Kimi-K2.7-Code"
 name = "Kimi K2.7 Code"
 context = 256000
@@ -459,3 +452,16 @@ name = "Nemotron 3 Ultra"
 context = 1000000
 input = ["text"]
 produces = ["text"]
+
+[[models]]
+id = "nvidia/nemotron-3.5-super-vl"
+name = "Nemotron 3.5 Super VL"
+context = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]

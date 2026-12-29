@@ -358,6 +358,30 @@ output = 3.3
 cache_read = 0.195
 
 [[models]]
+id = "accounts/fireworks/routers/glm-5p4-spot"
+name = "GLM-5.4 Spot"
+context = 1048573
+output = 131072
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-23"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.7
+output = 2.2
+cache_read = 0.13
+
+[[models]]
 id = "accounts/fireworks/routers/glm-fast-latest"
 name = "GLM 5.3 Fast (Latest)"
 context = 1048572

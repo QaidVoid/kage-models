@@ -785,7 +785,6 @@ input = [
 ]
 produces = ["text"]
 thinks = true
-toggle = true
 release_date = "2026-05-20"
 
 [models.cost]

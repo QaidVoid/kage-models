@@ -6,7 +6,6 @@
 "deepseek/deepseek-v4-flash-vision-exp" = "reasoning_content"
 "deepseek/deepseek-v4-pro" = "reasoning_content"
 "moonshotai/Kimi-K2.5" = "reasoning_content"
-"moonshotai/Kimi-K2.6" = "reasoning_content"
 "moonshotai/Kimi-K2.7-Code" = "reasoning_content"
 "moonshotai/Kimi-K2.7-Code-Highspeed" = "reasoning_content"
 "moonshotai/Kimi-K3" = "reasoning_content"

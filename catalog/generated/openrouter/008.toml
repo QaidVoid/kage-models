@@ -6,54 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-5.3-flashx"
-name = "GLM-5.3-FlashX"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-09-18"
-
-[models.cost]
-input = 0.37
-output = 1.25
-cache_read = 0.075
-
-[[models]]
-id = "z-ai/glm-5.3-flashx-legal"
-name = "GLM-5.3-FlashX-Legal"
-context = 1048576
-output = 131072
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-11-02"
-
-[models.cost]
-input = 0.37
-output = 1.25
-cache_read = 0.075
-
-[[models]]
 id = "z-ai/glm-5.3-prime"
 name = "GLM 5.3 Prime"
 context = 1000000
@@ -271,7 +223,7 @@ cache_write = 2.5
 id = "~deepseek/deepseek-flash-latest"
 name = "DeepSeek Flash Latest"
 context = 1048576
-output = 943718
+output = 393216
 input = [
     "text",
     "image",
@@ -287,9 +239,9 @@ efforts = [
 release_date = "2026-09-14"
 
 [models.cost]
-input = 0.02
-output = 0.1
-cache_read = 0.018
+input = 0.015
+output = 0.06
+cache_read = 0.0003
 
 [[models]]
 id = "~deepseek/deepseek-flash-latest:tee"

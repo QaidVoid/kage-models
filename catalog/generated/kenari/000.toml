@@ -13,6 +13,7 @@ output = 384000
 input = [
     "text",
     "image",
+    "pdf",
 ]
 produces = ["text"]
 thinks = true
@@ -32,6 +33,7 @@ output = 384000
 input = [
     "text",
     "image",
+    "pdf",
 ]
 produces = ["text"]
 thinks = true
@@ -48,7 +50,10 @@ id = "deepseek-v4-flash-0731"
 name = "DeepSeek V4 Flash 0731"
 context = 1000000
 output = 384000
-input = ["text"]
+input = [
+    "text",
+    "pdf",
+]
 produces = ["text"]
 thinks = true
 efforts = [
@@ -64,7 +69,10 @@ id = "deepseek-v4-pro"
 name = "DeepSeek V4 Pro"
 context = 1000000
 output = 393216
-input = ["text"]
+input = [
+    "text",
+    "pdf",
+]
 produces = ["text"]
 thinks = true
 efforts = [
@@ -167,7 +175,10 @@ id = "glm-5-3"
 name = "GLM-5.3"
 context = 1000000
 output = 128000
-input = ["text"]
+input = [
+    "text",
+    "pdf",
+]
 produces = ["text"]
 thinks = true
 efforts = [
@@ -185,6 +196,7 @@ output = 128000
 input = [
     "text",
     "image",
+    "pdf",
     "video",
 ]
 produces = ["text"]
@@ -204,6 +216,7 @@ output = 128000
 input = [
     "text",
     "image",
+    "pdf",
     "video",
 ]
 produces = ["text"]
@@ -353,7 +366,6 @@ input = [
     "text",
     "image",
     "pdf",
-    "audio",
 ]
 produces = ["text"]
 thinks = true
@@ -436,7 +448,10 @@ id = "gpt-oss-120b"
 name = "GPT OSS 120B"
 context = 128000
 output = 131072
-input = ["text"]
+input = [
+    "text",
+    "pdf",
+]
 produces = ["text"]
 thinks = true
 efforts = [

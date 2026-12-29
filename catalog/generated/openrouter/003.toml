@@ -6,58 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "minimax/minimax-m3.1-flash"
-name = "MiniMax-M3.1-Flash"
-context = 1048576
-output = 524288
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-10-19"
-
-[models.cost]
-input = 0.075
-output = 0.3
-cache_read = 0.0075
-
-[[models]]
-id = "minimax/minimax-m4"
-name = "MiniMax-M4"
-context = 1048576
-output = 524288
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-12-03"
-
-[models.cost]
-input = 0.8
-output = 3.1
-cache_read = 0.05
-
-[[models]]
 id = "mistralai/codestral-2508"
 name = "Codestral 25.08"
 context = 256000
@@ -613,9 +561,9 @@ toggle = true
 release_date = "2026-08-11"
 
 [models.cost]
-input = 0.025
-output = 0.1
-cache_read = 0.005
+input = 0.05
+output = 0.16
+cache_read = 0.01
 
 [[models]]
 id = "nvidia/nemotron-3.5-lightning:free"
@@ -737,6 +685,41 @@ input = [
 ]
 produces = ["text"]
 release_date = "2024-05-13"
+
+[models.cost]
+input = 2.5
+output = 10.0
+cache_read = 1.25
+
+[[models]]
+id = "openai/gpt-4o-2024-05-13"
+name = "GPT-4o (2024-05-13)"
+context = 128000
+output = 4096
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2024-05-13"
+
+[models.cost]
+input = 5.0
+output = 15.0
+
+[[models]]
+id = "openai/gpt-4o-2024-08-06"
+name = "GPT-4o (2024-08-06)"
+context = 128000
+output = 16384
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2024-08-06"
 
 [models.cost]
 input = 2.5

@@ -6,62 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "openai/gpt-6.2-astra"
-name = "GPT-6.2 Astra"
-context = 1050000
-input_limit = 922000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-11-17"
-
-[models.cost]
-input = 8.0
-output = 40.0
-cache_read = 0.4
-cache_write = 10.0
-
-[[models]]
-id = "openai/gpt-6.2-astra-pro"
-name = "GPT-6.2 Astra Pro"
-context = 1050000
-input_limit = 922000
-output = 128000
-input = [
-    "text",
-    "image",
-    "pdf",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max",
-]
-release_date = "2026-11-17"
-
-[models.cost]
-input = 8.0
-output = 40.0
-cache_read = 0.4
-cache_write = 10.0
-
-[[models]]
 id = "openai/gpt-6.2-sol"
 name = "GPT-6.2 Sol"
 context = 1050000
@@ -541,9 +485,8 @@ produces = ["text"]
 release_date = "2025-07-21"
 
 [models.cost]
-input = 0.14
-output = 0.8
-cache_read = 0.05
+input = 0.09
+output = 0.55
 
 [[models]]
 id = "qwen/qwen3-30b-a3b"
@@ -626,8 +569,8 @@ produces = ["text"]
 release_date = "2025-07-31"
 
 [models.cost]
-input = 0.15
-output = 0.6
+input = 0.07
+output = 0.28
 
 [[models]]
 id = "qwen/qwen3-coder-flash"
@@ -717,3 +660,37 @@ release_date = "2025-10-04"
 [models.cost]
 input = 0.15
 output = 0.6
+
+[[models]]
+id = "qwen/qwen3-vl-30b-a3b-instruct:tee"
+name = "Qwen3 VL 30B A3B Instruct (TEE)"
+context = 262144
+output = 16384
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-10-04"
+
+[models.cost]
+input = 0.17
+output = 0.65
+cache_read = 0.085
+
+[[models]]
+id = "qwen/qwen3-vl-8b-instruct"
+name = "Qwen3 VL 8B Instruct"
+context = 262144
+output = 32768
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+release_date = "2025-10-15"
+
+[models.cost]
+input = 0.25
+output = 0.75
+cache_read = 0.12
