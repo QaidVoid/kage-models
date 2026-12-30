@@ -337,9 +337,9 @@ efforts = [
 release_date = "2026-12-14"
 
 [models.cost]
-input = 0.015
-output = 0.06
-cache_read = 0.0003
+input = 0.15
+output = 0.6
+cache_read = 0.003
 
 [[models]]
 id = "deepseek/deepseek-v4.1-flash-1214:tee"

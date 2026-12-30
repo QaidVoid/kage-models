@@ -124,9 +124,9 @@ toggle = true
 release_date = "2026-11-16"
 
 [models.cost]
-input = 0.035
-output = 0.1405
-cache_read = 0.0015
+input = 0.05
+output = 0.2
+cache_read = 0.003
 
 [[models]]
 id = "tencent/hy4.1-flash"
@@ -259,7 +259,7 @@ cache_read = 0.02838
 id = "thinkingmachines/inkling-2-small"
 name = "Inkling 2 Small"
 context = 1048576
-output = 262144
+output = 40960
 input = [
     "text",
     "image",
@@ -277,9 +277,8 @@ release_date = "2026-11-05"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.15
-output = 0.5
-cache_read = 0.03
+input = 0.19
+output = 1.5
 
 [[models]]
 id = "thinkingmachines/inkling-2-small:tee"
@@ -735,9 +734,9 @@ release_date = "2026-06-16"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.62
-output = 2.42
-cache_read = 0.14
+input = 0.065
+output = 5.2
+cache_read = 0.055
 
 [[models]]
 id = "z-ai/glm-5.3"
@@ -755,9 +754,9 @@ efforts = [
 release_date = "2026-08-14"
 
 [models.cost]
-input = 0.45
-output = 2.0
-cache_read = 0.0
+input = 0.0774
+output = 1.554
+cache_read = 0.0765
 
 [[models]]
 id = "z-ai/glm-5.3-flash"

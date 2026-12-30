@@ -138,9 +138,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.063
-output = 0.106
-cache_read = 0.032
+input = 0.079
+output = 0.132
+cache_read = 0.039
 
 [[models]]
 id = "google/gemma-4-31b-it:free"

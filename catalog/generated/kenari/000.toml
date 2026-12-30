@@ -65,8 +65,7 @@ efforts = [
 release_date = "2026-07-31"
 
 [[models]]
-id = "deepseek-v4-pro"
-name = "DeepSeek V4 Pro"
+id = "deepseek-v4-pro-0813"
 context = 1000000
 output = 393216
 input = [
@@ -76,11 +75,11 @@ input = [
 produces = ["text"]
 thinks = true
 efforts = [
+    "none",
     "low",
     "high",
     "max",
 ]
-release_date = "2026-04-24"
 
 [[models]]
 id = "gemini-4-carbon"
