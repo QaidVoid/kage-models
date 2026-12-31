@@ -328,6 +328,31 @@ output = 10.0
 cache_read = 0.2
 
 [[models]]
+id = "accounts/fireworks/models/kimi-k3p2-flash"
+name = "Kimi K3.2 Flash"
+context = 1048573
+output = 1048573
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-12-22"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.3
+output = 1.2
+cache_read = 0.006
+
+[[models]]
 id = "accounts/fireworks/models/minimax-m3"
 name = "MiniMax-M3"
 context = 512000
@@ -449,6 +474,30 @@ interleaved = "reasoning_content"
 input = 0.6
 output = 2.4
 cache_read = 0.12
+
+[[models]]
+id = "accounts/fireworks/models/nemotron-3p5-super-vl"
+name = "Nemotron 3.5 Super VL 120B A12B"
+context = 1048573
+output = 8192
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+toggle = true
+release_date = "2026-10-15"
+interleaved = "reasoning_content"
+
+[models.budget]
+min = 1024
+
+[models.cost]
+input = 0.2
+output = 0.5
+cache_read = 0.04
 
 [[models]]
 id = "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b"
@@ -584,6 +633,34 @@ interleaved = "reasoning_content"
 [models.cost]
 input = 0.15
 output = 0.5
+cache_read = 0.03
+
+[[models]]
+id = "accounts/fireworks/models/ultramarine-1p5-flash"
+name = "Ultramarine 1.5 Flash"
+context = 1048576
+output = 1048576
+input = [
+    "text",
+    "image",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max",
+]
+release_date = "2026-12-17"
+interleaved = "reasoning_content"
+
+[models.cost]
+input = 0.3
+output = 1.0
 cache_read = 0.03
 
 [[models]]
@@ -910,53 +987,3 @@ interleaved = "reasoning_content"
 input = 0.09375
 output = 0.375
 cache_read = 0.001875
-
-[[models]]
-id = "accounts/fireworks/routers/deepseek-v4p1-flash-spot"
-name = "DeepSeek V4.1 Flash Spot"
-context = 1048576
-output = 384000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-09-10"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.15
-output = 0.6
-cache_read = 0.003
-
-[[models]]
-id = "accounts/fireworks/routers/deepseek-v4p1-flash-us"
-name = "DeepSeek V4.1 Flash (US)"
-context = 1048576
-output = 384000
-input = [
-    "text",
-    "image",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-toggle = true
-release_date = "2026-09-10"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.45
-output = 1.8
-cache_read = 0.009

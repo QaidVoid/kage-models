@@ -507,14 +507,15 @@ output = 0.5
 id = "qwen/qwen3-30b-a3b-instruct-2507"
 name = "Qwen3 30B-A3B Instruct 2507"
 context = 262144
-output = 16384
+output = 65536
 input = ["text"]
 produces = ["text"]
 release_date = "2025-07-28"
 
 [models.cost]
-input = 0.09
-output = 0.3
+input = 0.1
+output = 0.32
+cache_read = 0.05
 
 [[models]]
 id = "qwen/qwen3-30b-a3b-instruct-2507:tee"

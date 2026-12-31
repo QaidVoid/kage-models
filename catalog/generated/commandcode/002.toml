@@ -6,6 +6,19 @@ name = "Command Code"
 api = "https://api.commandcode.ai/provider/v1"
 
 [[models]]
+id = "nvidia/nemotron-3.5-super-vl"
+name = "Nemotron 3.5 Super VL"
+context = 262144
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]
+
+[[models]]
 id = "ornith/ornith-1.5-122b"
 name = "Ornith 1.5 122B"
 context = 262144
@@ -167,6 +180,16 @@ efforts = [
     "medium",
     "high",
 ]
+
+[[models]]
+id = "tencent/hy4.1-flash"
+name = "Tencent Hy4.1 Flash"
+context = 1024000
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = ["high"]
+toggle = true
 
 [[models]]
 id = "thinkingmachines/inkling"

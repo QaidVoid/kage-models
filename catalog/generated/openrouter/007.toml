@@ -259,7 +259,7 @@ cache_read = 0.02838
 id = "thinkingmachines/inkling-2-small"
 name = "Inkling 2 Small"
 context = 1048576
-output = 40960
+output = 262144
 input = [
     "text",
     "image",
@@ -277,8 +277,9 @@ release_date = "2026-11-05"
 interleaved = "reasoning_content"
 
 [models.cost]
-input = 0.19
-output = 1.5
+input = 0.3
+output = 1.0
+cache_read = 0.03
 
 [[models]]
 id = "thinkingmachines/inkling-2-small:tee"
