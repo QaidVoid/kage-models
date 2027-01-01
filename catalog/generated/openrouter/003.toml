@@ -6,23 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "mistralai/codestral-2508"
-name = "Codestral 25.08"
-context = 256000
-output = 204800
-input = [
-    "text",
-    "pdf",
-]
-produces = ["text"]
-release_date = "2025-07-30"
-
-[models.cost]
-input = 0.3
-output = 0.9
-cache_read = 0.03
-
-[[models]]
 id = "mistralai/ministral-14b-2512"
 name = "Ministral 3 14B 2512"
 context = 262144
@@ -720,6 +703,24 @@ input = [
 ]
 produces = ["text"]
 release_date = "2024-08-06"
+
+[models.cost]
+input = 2.5
+output = 10.0
+cache_read = 1.25
+
+[[models]]
+id = "openai/gpt-4o-2024-11-20"
+name = "GPT-4o (2024-11-20)"
+context = 128000
+output = 16384
+input = [
+    "text",
+    "image",
+    "pdf",
+]
+produces = ["text"]
+release_date = "2024-11-20"
 
 [models.cost]
 input = 2.5

@@ -79,9 +79,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.0455
-output = 0.221
-cache_read = 0.02275
+input = 0.032878
+output = 0.120553
+cache_read = 0.009225
 
 [[models]]
 id = "google/gemma-4-26b-a4b-it:free"
@@ -138,9 +138,9 @@ toggle = true
 release_date = "2026-04-02"
 
 [models.cost]
-input = 0.076
-output = 0.127
-cache_read = 0.038
+input = 0.059
+output = 0.098
+cache_read = 0.029
 
 [[models]]
 id = "google/gemma-4-31b-it:free"

@@ -6,8 +6,8 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "qwen/qwen3.5-122b-a10b"
-name = "Qwen3.5 122B-A10B"
+id = "qwen/qwen3.5-27b"
+name = "Qwen3.5 27B"
 context = 262144
 output = 65536
 input = [
@@ -21,27 +21,8 @@ toggle = true
 release_date = "2026-02-23"
 
 [models.cost]
-input = 0.26
-output = 2.08
-
-[[models]]
-id = "qwen/qwen3.5-27b"
-name = "Qwen3.5 27B"
-context = 262144
-output = 81920
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-02-23"
-
-[models.cost]
-input = 0.26
-output = 2.6
+input = 0.195
+output = 1.56
 
 [[models]]
 id = "qwen/qwen3.5-27b:tee"
@@ -186,7 +167,7 @@ cache_write = 0.375
 id = "qwen/qwen3.6-27b"
 name = "Qwen3.6 27B"
 context = 262144
-output = 32768
+output = 81920
 input = [
     "text",
     "image",
@@ -198,9 +179,8 @@ toggle = true
 release_date = "2026-04-22"
 
 [models.cost]
-input = 0.45
+input = 0.32
 output = 3.2
-cache_read = 0.1
 
 [[models]]
 id = "qwen/qwen3.6-27b:tee"
@@ -538,9 +518,8 @@ efforts = [
 release_date = "2026-12-04"
 
 [models.cost]
-input = 0.06
-output = 0.36
-cache_read = 0.003
+input = 0.02
+output = 0.15
 
 [[models]]
 id = "qwen/qwen4-35b-a3b:tee"
@@ -649,9 +628,9 @@ efforts = [
 release_date = "2026-10-05"
 
 [models.cost]
-input = 0.125
-output = 0.4
-cache_read = 0.015
+input = 0.26
+output = 1.0
+cache_read = 0.04
 
 [[models]]
 id = "rekaai/reka-edge"
@@ -802,3 +781,28 @@ release_date = "2026-12-01"
 [models.cost]
 input = 0.0
 output = 0.0
+
+[[models]]
+id = "stepfun/step-3.7-flash"
+name = "Step 3.7 Flash"
+context = 256000
+input_limit = 256000
+output = 256000
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "medium",
+    "high",
+]
+release_date = "2026-05-29"
+
+[models.cost]
+input = 0.2
+output = 1.15
+cache_read = 0.04

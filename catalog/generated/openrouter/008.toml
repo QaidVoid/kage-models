@@ -6,26 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "z-ai/glm-5.3-prime"
-name = "GLM 5.3 Prime"
-context = 1000000
-output = 131072
-input = ["text"]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "high",
-    "max",
-]
-release_date = "2026-09-23"
-
-[models.cost]
-input = 1.68
-output = 5.28
-cache_read = 0.336
-
-[[models]]
 id = "z-ai/glm-5.3:free"
 name = "GLM 5.3 (free)"
 context = 1048576
@@ -89,6 +69,30 @@ release_date = "2026-11-23"
 input = 1.4
 output = 4.4
 cache_read = 0.26
+
+[[models]]
+id = "z-ai/glm-5.4:tee"
+name = "GLM 5.4 (TEE)"
+context = 262144
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-11-23"
+
+[models.cost]
+input = 1.4
+output = 4.4
+cache_read = 0.25998
 
 [[models]]
 id = "z-ai/glm-5v-turbo"
@@ -756,9 +760,13 @@ cache_read = 0.26
 [[models]]
 id = "~z-ai/glm-latest:tee"
 name = "GLM Latest (TEE)"
-context = 1048576
-output = 943718
-input = ["text"]
+context = 262144
+output = 131072
+input = [
+    "text",
+    "image",
+    "video",
+]
 produces = ["text"]
 thinks = true
 efforts = [
@@ -769,6 +777,6 @@ efforts = [
 release_date = "2026-08-19"
 
 [models.cost]
-input = 1.8
-output = 5.75
-cache_read = 0.45
+input = 1.4
+output = 4.4
+cache_read = 0.25998

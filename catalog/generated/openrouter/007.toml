@@ -6,31 +6,6 @@ name = "OpenRouter"
 api = "https://openrouter.ai/api/v1"
 
 [[models]]
-id = "stepfun/step-3.7-flash"
-name = "Step 3.7 Flash"
-context = 256000
-input_limit = 256000
-output = 256000
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-efforts = [
-    "low",
-    "medium",
-    "high",
-]
-release_date = "2026-05-29"
-
-[models.cost]
-input = 0.2
-output = 1.15
-cache_read = 0.04
-
-[[models]]
 id = "stepfun/step-5"
 name = "Step 5"
 context = 1048576
@@ -855,3 +830,23 @@ release_date = "2026-11-02"
 input = 0.37
 output = 1.25
 cache_read = 0.075
+
+[[models]]
+id = "z-ai/glm-5.3-prime"
+name = "GLM 5.3 Prime"
+context = 1000000
+output = 131072
+input = ["text"]
+produces = ["text"]
+thinks = true
+efforts = [
+    "low",
+    "high",
+    "max",
+]
+release_date = "2026-09-23"
+
+[models.cost]
+input = 1.68
+output = 5.28
+cache_read = 0.336

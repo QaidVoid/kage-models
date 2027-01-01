@@ -6,67 +6,6 @@ name = "Moonshot AI"
 api = "https://api.moonshot.ai/v1"
 
 [[models]]
-id = "kimi-k2.6"
-name = "Kimi K2.6"
-context = 262144
-output = 262144
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-toggle = true
-release_date = "2026-04-20"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.95
-output = 4.0
-cache_read = 0.16
-
-[[models]]
-id = "kimi-k2.7-code"
-name = "Kimi K2.7 Code"
-context = 262144
-output = 262144
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-release_date = "2026-06-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 0.95
-output = 4.0
-cache_read = 0.19
-
-[[models]]
-id = "kimi-k2.7-code-highspeed"
-name = "Kimi K2.7 Code HighSpeed"
-context = 262144
-output = 262144
-input = [
-    "text",
-    "image",
-    "video",
-]
-produces = ["text"]
-thinks = true
-release_date = "2026-06-12"
-interleaved = "reasoning_content"
-
-[models.cost]
-input = 1.9
-output = 8.0
-cache_read = 0.38
-
-[[models]]
 id = "kimi-k3"
 name = "Kimi K3"
 context = 1048576
