@@ -428,7 +428,7 @@ interleaved = "reasoning_content"
 [models.cost]
 input = 0.15
 output = 0.6
-cache_read = 0.0
+cache_read = 0.003
 
 [[models]]
 id = "accounts/fireworks/routers/kimi-k3p2-flash-spot"

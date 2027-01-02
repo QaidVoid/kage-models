@@ -541,8 +541,8 @@ produces = ["text"]
 release_date = "2025-07-31"
 
 [models.cost]
-input = 0.07
-output = 0.28
+input = 0.15
+output = 0.6
 
 [[models]]
 id = "qwen/qwen3-coder-flash"

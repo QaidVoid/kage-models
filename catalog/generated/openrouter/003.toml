@@ -75,9 +75,9 @@ efforts = [
 release_date = "2026-12-17"
 
 [models.cost]
-input = 0.084
-output = 0.24
-cache_read = 0.01
+input = 0.168
+output = 0.48
+cache_read = 0.02
 
 [[models]]
 id = "mistralai/mistral-5-nano"
@@ -98,9 +98,9 @@ efforts = [
 release_date = "2026-12-17"
 
 [models.cost]
-input = 0.042
-output = 0.12
-cache_read = 0.005
+input = 0.084
+output = 0.24
+cache_read = 0.01
 
 [[models]]
 id = "mistralai/mistral-large-2512"
@@ -118,6 +118,7 @@ release_date = "2025-12-02"
 [models.cost]
 input = 0.5
 output = 1.5
+cache_read = 0.05
 
 [[models]]
 id = "mistralai/mistral-large-4-0"
@@ -163,6 +164,7 @@ release_date = "2026-04-28"
 [models.cost]
 input = 1.5
 output = 7.5
+cache_read = 0.15
 
 [[models]]
 id = "mistralai/mistral-nemo"
